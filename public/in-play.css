@@ -55,6 +55,13 @@ body.in-play{--muted:#62666e;--border:#d7dad2;--line:#d7dad2;--soft:#edefe7;marg
  .in-play .detail-layout,.in-play .organizer-submission-layout{grid-template-columns:1fr;gap:24px}.in-play .detail-layout .booking-panel,.in-play .organizer-submission-preview{position:static}.in-play .detail-layout>article,.in-play .booking-panel,.in-play .form-card{padding:19px}.in-play .ip-detail-cover{height:160px}.in-play .ip-detail-cover .ip-art>.ip-display{font-size:36px}.in-play .event-facts{grid-template-columns:1fr}.in-play .form-card .form-grid{grid-template-columns:1fr}.in-play .public-how-intro{padding-top:26px}.in-play .public-how-grid{grid-template-columns:1fr;padding:24px}.in-play .organizer-funnel{padding:24px}.in-play .ip-doc,.in-play .prose{margin-top:30px}.in-play footer{margin:40px 16px 0;padding-bottom:30px;gap:20px}.in-play footer>div{gap:15px}.in-play .web-section-heading .text-link{font-size:13px}.in-play .web-section-heading h2{font-size:27px}
 }
 @media(max-width:420px){.in-play .event-grid,.in-play .explore-page .event-grid,.in-play #featured-grid{grid-template-columns:1fr}.in-play .web-sport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.in-play .ip-hero h1{font-size:49px}.in-play .ip-hero-copy{padding:26px}.in-play .results-heading{align-items:flex-start}.in-play .ip-banner.explore-intro{padding:18px}.in-play .ip-banner h1{font-size:34px}.in-play .ip-detail-heading h1{font-size:35px}.in-play .web-search select{font-size:14px}}
+@media(max-width:420px) {
+  .in-play .explore-page .explore-sports {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 4px 4px 8px;
+  }
+}
 @media(prefers-reduced-motion:reduce){.in-play *,.in-play *:before,.in-play *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .in-play .photo-card-link>.ip-art,.in-play .photo-card-link>.ip-cover-photo{aspect-ratio:16/9;height:auto;min-height:0;flex:none}
 .in-play .organizer-public-actions .button.primary{background:var(--lime);color:var(--ink)}
