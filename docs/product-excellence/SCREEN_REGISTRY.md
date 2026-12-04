@@ -1,6 +1,6 @@
 # Mercury screen registry — initial static baseline
 
-Baseline: 4b03753fa43d290b0d9f03f62e054e7546fe997a. This is a provisional inventory, not an exhaustive audit. 43 entries include page families, workspace tabs, fallback, and auth transition; demo scope and nested variants require review. Each entry has pending evidence fields in `screen-registry.json`.
+Baseline: 4b03753fa43d290b0d9f03f62e054e7546fe997a. This is a provisional inventory, not an exhaustive audit. 49 entries include page families, workspace tabs, fallback, and auth transition; demo scope and nested variants require review. Each entry has pending evidence fields in `screen-registry.json`.
 
 | ID | Route | Source | Intended roles (provisional) | Verification |
 |---|---|---|---|---|
@@ -47,5 +47,11 @@ Baseline: 4b03753fa43d290b0d9f03f62e054e7546fe997a. This is a provisional invent
 | host-tab-finance | /host/event/:id?tab=finance | public/organizer-workspace.js | organizer | Pending |
 | host-tab-insights | /host/event/:id?tab=insights | public/organizer-workspace.js | organizer | Pending |
 | host-tab-sponsors | /host/event/:id?tab=sponsors | public/organizer-workspace.js | organizer | Pending |
+| roster-eventday | /roster/:id?tab=eventday | public/organizer-workspace.js; public/live.js | organizer | Pending |
+| location-dialog | interaction:#location-button | app/shell.ts; public/app.js | guest, athlete | Pending |
+| action-sheet | interaction:#action-sheet | app/shell.ts; public/app.js; public/live.js | athlete, organizer | Pending |
+| website-menu | interaction:.website-menu | app/shell.ts; public/app.js | guest, athlete | Pending |
+| organizer-profile | interaction:.ow-profile | public/organizer-workspace.js | organizer | Pending |
+| organizer-more | interaction:.ow-more | public/organizer-workspace.js | organizer | Pending |
 
 Next: enumerate each conditional branch, modal, form, permission and transition from the source; compare direct URL and SPA navigation; assign state applicability and screenshot/test evidence. Never equate static discovery with verification.
