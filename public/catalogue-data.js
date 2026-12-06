@@ -574,7 +574,7 @@ export const listings = [
     "endDate": "2026-12-13",
     "timeNote": "Starts at 9 am IST. The event page lists a 6 pm finish and the poster lists 7 pm. Confirm the finish time with BASCH.",
     "venue": "Pawar Public School, 7th floor, Chandivali, Powai, Mumbai",
-    "host": "BASCH",
+    "host": "BASCH tournament team",
     "eligibility": "Open U13 and U15 singles, men’s open and 35+ singles, women’s 35+ singles, and men’s open doubles.",
     "level": "Open and age divisions",
     "priceLabel": "₹800–1,500",
