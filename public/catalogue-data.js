@@ -486,6 +486,67 @@ export const listings = [
     "checkedOn": "2026-12-07"
   },
   {
+    "id": "pinkathon-mumbai-2026",
+    "title": "Zydus Pinkathon Mumbai · 11th Edition",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Santacruz",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "timeNote": "Public 3 km, 5 km and 10 km races from 5:30 am IST. Longer-distance starts are confirmed by the organizer.",
+    "venue": "University Sports Ground, Vidyanagari, Kalina, Santacruz East, Mumbai",
+    "host": "Pinkathon",
+    "eligibility": "Women and girls. The public form lists birth-date cutoffs of 20 December 2011 for 10 km and 20 December 2025 for 3 km and 5 km. Girls under 12 must enter with a female guardian aged 18+ in the same order and race category. Ultra and relay entries are for women aged 18+ who meet organizer qualifications.",
+    "level": "Open and qualification-based divisions",
+    "priceLabel": "₹800–4,500",
+    "priceNote": "₹800 per runner for 3 km, 5 km or 10 km, with ₹200 extra for a ranking chip. One female nominee can join the same order at no entry charge, with a separate ₹200 chip if selected. Ultras cost ₹2,500–4,500 per runner and the 100 km relay costs ₹4,000 per team.",
+    "description": "Women’s race with individual and relay divisions. A timing chip is required for official ranking in the public 3 km, 5 km and 10 km categories.",
+    "categories": [
+      {
+        "name": "3 km",
+        "fee": "₹800 per runner + ₹200 for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+      },
+      {
+        "name": "5 km",
+        "fee": "₹800 per runner + ₹200 for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+      },
+      {
+        "name": "10 km",
+        "fee": "₹800 per runner + ₹200 for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2011."
+      },
+      {
+        "name": "50 km",
+        "fee": "₹2,500 per runner",
+        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Timing included."
+      },
+      {
+        "name": "75 km",
+        "fee": "₹3,500 per runner",
+        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Timing included."
+      },
+      {
+        "name": "100 km",
+        "fee": "₹4,500 per runner",
+        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Timing included."
+      },
+      {
+        "name": "100 km relay",
+        "fee": "₹4,000 per team",
+        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Four runners cover 25 km each."
+      }
+    ],
+    "deadline": "2026-12-11T18:00:00+05:30",
+    "deadlineLabel": "11 December 2026, 6 pm IST on the organizer site. The sign-up page shows 11:59 pm IST. Slots may fill sooner.",
+    "sourceName": "Pinkathon Mumbai organizer and registration portal",
+    "sourceUrl": "https://pinkathon.life/mumbai/",
+    "registrationUrl": "https://pinkathon.eventsignuphub.com/register/mumbai-2026",
+    "registrationNote": "Use the public sign-up for 3 km, 5 km or 10 km. For ultras or the relay, email a valid timing certificate to info@pinkathon.life for an access code. Use the earlier published closing time.",
+    "checkedOn": "2026-12-07"
+  },
+  {
     "id": "trigon-2-sports-2026",
     "title": "Trigon 2.0 Sports Tournaments",
     "sport": "Multi-sport",
