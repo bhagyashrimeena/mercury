@@ -375,6 +375,92 @@ export const listings = [
     ]
   },
   {
+    "id": "khasdar-khel-mahotsav-mumbai-2026-27",
+    "title": "Khasdar Khel Mahotsav 2026–27",
+    "sport": "Multi-sport",
+    "type": "Tournament",
+    "area": "Western Suburbs",
+    "date": "2026-12-19",
+    "endDate": "2027-01-20",
+    "timeNote": "Competition dates and reporting times vary by sport. See the schedule below.",
+    "venue": "Andheri Sports Club and Children Welfare Centre High School, Andheri West; Matoshri Sports Complex and Turf, Andheri East; Nandadeep High School, Goregaon East",
+    "host": "Matoshri Arts & Sports Trust",
+    "eligibility": "Entries are for participants from the Mumbai North West Lok Sabha constituency. Age, team and affiliation rules vary by sport. Check the applicable organizer form.",
+    "level": "Youth, adult and open divisions by sport",
+    "priceLabel": "See organizer",
+    "priceNote": "Entry fees are not published for these competitions.",
+    "description": "The second Mumbai North West edition lists separate entry forms for these verified competitions. Each sport below has its own dates, venue and divisions.",
+    "categories": [
+      {
+        "name": "Carrom",
+        "fee": "Not published",
+        "notes": "19–20 December 2026 · Children Welfare Centre High School, Versova, Andheri West. Individual entry through the school or club form. Age and skill divisions not published."
+      },
+      {
+        "name": "Yoga",
+        "fee": "Not published",
+        "notes": "19 December 2026, from 4 pm IST · Matoshri Sports Complex, JVLR, Andheri East. Male and female categories listed as ages 5–7, 7–9, U12, U18, U45 and 45+."
+      },
+      {
+        "name": "Swimming",
+        "fee": "Not published",
+        "notes": "20 December 2026 · Andheri Sports Club, Andheri West. Boys’ and girls’ U8, U10, U12, U14 and U17, plus adult men’s and women’s groups. Entries through a GMAAA-affiliated pool, club or institution for GMAAA-registered swimmers. Check birth-year bands on the form."
+      },
+      {
+        "name": "Gymnastics",
+        "fee": "Not published",
+        "notes": "20 December 2026 · Andheri Sports Club, Andheri West. Boys’ and girls’ U8, U10 and U14. School or club teams of five."
+      },
+      {
+        "name": "Women’s Box Cricket",
+        "fee": "Not published",
+        "notes": "20 December 2026 · Matoshri Turf, JVLR, Andheri East. Women’s teams of nine, with all players 18 or older. Players represent their own ward. Up to eight teams per assembly constituency, first come, first served."
+      },
+      {
+        "name": "Kho-Kho",
+        "fee": "Not published",
+        "notes": "25–27 December 2026 · Nandadeep High School, Goregaon East. Boys’ and girls’ teams for birth dates from 1 January 2013 and from 1 January 2009, plus adult men’s and women’s teams. Eligible local institutions may enter students who live outside the constituency. Use the birth-date rules since the older youth label differs between the form and rules."
+      },
+      {
+        "name": "Badminton",
+        "fee": "Not published",
+        "notes": "8–10 January 2027 · Matoshri Sports Complex, JVLR, Andheri East. Men’s and women’s singles, women’s and mixed doubles, boys’ and girls’ U15 singles, men’s 45+ singles, and men’s doubles at combined ages 75+, 90+ and 110+. Minimum individual ages for the latter two groups are 40 and 45 respectively."
+      },
+      {
+        "name": "Kickboxing",
+        "fee": "Not published",
+        "notes": "8–10 January 2027 · Andheri Sports Club, Andheri West. Male and female divisions for ages 5–6, 7–9, 10–12, 13–15, 16–18 and 19–40. Junior and senior entries have separate tatami and ring categories."
+      },
+      {
+        "name": "Chess",
+        "fee": "Not published",
+        "notes": "9–10 January 2027 · Children Welfare Centre High School, Versova, Andheri West. U11 (born from 1 January 2016), U15 (from 1 January 2012), U19 (from 1 January 2008) and Open with no age limit."
+      },
+      {
+        "name": "Pickleball",
+        "fee": "Not published",
+        "notes": "9–10 January 2027 · Matoshri Sports Club, JVLR, Andheri East. Boys’ and girls’ U20 and Open doubles, plus men’s and women’s 40+ and 50+ doubles."
+      },
+      {
+        "name": "Boxing",
+        "fee": "Not published",
+        "notes": "10 January 2027 · Matoshri Sports Club, JVLR, Andheri East. Boys’ and girls’ U15, U17 and U19, men’s and women’s Elite (19–40) and Masters (40+), with age and weight classes. Medical and weigh-in are on 9 January."
+      },
+      {
+        "name": "Rope Skipping",
+        "fee": "Not published",
+        "notes": "19–20 January 2027, from 9 am IST · Andheri Sports Club (Shahji Raje Bhosle Sports Complex), Andheri West. Male and female U10, U12, U14, U17, U19, above 19 and above 30. Individual speed hop, sprint, double under and endurance, plus four-person speed and double-under relays."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Khasdar Khel Mahotsav official organizer",
+    "sourceUrl": "https://ravindrawaikar.com/",
+    "registrationUrl": "https://ravindrawaikar.com/#register",
+    "registrationNote": "Open the sport’s Register Now form for eligibility, document requirements and organizer contact. Entry fees and closing dates were not published when checked.",
+    "checkedOn": "2026-12-07"
+  },
+  {
     "id": "trigon-2-sports-2026",
     "title": "Trigon 2.0 Sports Tournaments",
     "sport": "Multi-sport",
