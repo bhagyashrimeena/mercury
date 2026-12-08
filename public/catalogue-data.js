@@ -338,6 +338,57 @@ export const listings = [
     "checkedOn": "2026-11-10"
   },
   {
+    "id": "goodbye-2pad-mumbai-2026",
+    "title": "Goodbye 2Pad Mumbai 2026",
+    "sport": "Speedcubing",
+    "type": "Tournament",
+    "area": "Vile Parle",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "See the official schedule for each event. Arrive 20 minutes before your event starts.",
+    "venue": "Lecture Theater 4, third floor, HBT Medical College and Dr. R.N. Cooper General Municipal Hospital, Vile Parle West, Mumbai 400056",
+    "host": "Goodbye 2Pad Mumbai organizing team",
+    "eligibility": "Individual competitors of all ages, including first-time entrants. Bring your own puzzles. New competitors need government ID showing their date of birth. Returning competitors must link their WCA ID.",
+    "level": "Open to all ages and skill levels",
+    "priceLabel": "₹700",
+    "priceNote": "₹700 per competitor, covering all entered events.",
+    "description": "World Cube Association speedcubing competition with five puzzle events and a cap of 70 competitors.",
+    "categories": [
+      {
+        "name": "3×3×3 Cube",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
+      },
+      {
+        "name": "2×2×2 Cube",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
+      },
+      {
+        "name": "Clock",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "First-round cutoff of under 25 seconds in either of two attempts."
+      },
+      {
+        "name": "Pyraminx",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
+      },
+      {
+        "name": "Skewb",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
+      }
+    ],
+    "deadline": "2026-12-23T23:59:00+05:30",
+    "deadlineLabel": "23 December 2026, 11:59 pm IST, subject to capacity",
+    "sourceName": "World Cube Association",
+    "sourceUrl": "https://www.worldcubeassociation.org/competitions/Goodbye2PadMumbai2026",
+    "registrationUrl": "https://www.worldcubeassociation.org/competitions/Goodbye2PadMumbai2026/register",
+    "registrationNote": "Sign in to the WCA registration page and follow the organizer’s instructions for paying the entry fee. No on-the-spot registration.",
+    "checkedOn": "2026-12-08"
+  },
+  {
     "id": "rotary-queen-city-half-marathon-2026",
     "title": "Rotary Queen City Half Marathon 2026",
     "sport": "Running",
