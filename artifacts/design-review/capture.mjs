@@ -350,7 +350,7 @@ try {
     process.stdout.write(output+' no-login organizer event submission passed\n');
   } else if (scope === 'kinetic-explore') {
     const reading=await send('Runtime.evaluate',{
-      expression:'JSON.stringify({arena:!!document.querySelector(".ip-banner"),paths:document.querySelectorAll(".ip-velocity path").length,'+
+      expression:'JSON.stringify({arena:!!document.querySelector(".ip-banner"),court:!!document.querySelector(".ip-banner .court-lines"),'+
         'ticker:document.querySelector(".arena-ticker-track")?getComputedStyle(document.querySelector(".arena-ticker-track")).animationName:null,'+
         'photoCards:document.querySelectorAll("#directory-results .photo-card").length,'+
         'firstTop:document.querySelector("#directory-results .photo-card")?.getBoundingClientRect().top,'+
@@ -360,15 +360,15 @@ try {
       returnByValue:true
     });
     const state=JSON.parse(reading.result.value);
-    if(!state.arena||state.paths<2||state.photoCards<5||
+    if(!state.arena||!state.court||state.photoCards<5||
       !(state.firstTop<height)||state.cardHeight >= (width > 700 ? 600 : 650)||state.overflow)
       throw Error('Kinetic Explore UI failed: '+reading.result.value);
     await writeFile(output,JSON.stringify(state,null,2));
-    process.stdout.write(output+' wavy Explore motion and compact card layout passed\n');
+    process.stdout.write(output+' Explore court artwork and compact card layout passed\n');
   } else if (scope === 'kinetic-detail') {
     const reading=await send('Runtime.evaluate',{
       expression:'JSON.stringify({path:location.pathname,stripe:!!document.querySelector(".ip-detail-cover"),'+
-        'line:!!document.querySelector(".ip-detail-cover svg path"),'+
+        'line:!!document.querySelector(".ip-detail-cover .court-lines"),'+
         'title:document.querySelector(".listing-page .ip-detail-heading h1, .listing-page .detail-title")?.textContent,'+
         'facts:document.querySelectorAll(".listing-page .event-facts>div").length,'+
         'action:!!document.querySelector(".listing-page .booking-panel .button.primary"),'+
@@ -380,7 +380,7 @@ try {
        state.facts<4||!state.action||state.overflow)
        throw Error('Kinetic listing page failed: '+reading.result.value);
     await writeFile(output,JSON.stringify(state,null,2));
-    process.stdout.write(output+' event detail motion and facts passed\n');
+    process.stdout.write(output+' event detail court artwork and facts passed\n');
   } else if (scope === 'kinetic-home') {
     const reading=await send('Runtime.evaluate',{
       expression:'JSON.stringify({photo:!!document.querySelector(".ip-hero-photo img"),'+
