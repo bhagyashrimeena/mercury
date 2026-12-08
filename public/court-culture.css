@@ -282,6 +282,7 @@ body.in-play .organizer-workspace .ow-start.blue :is(p, span, b) { color: var(--
 body.in-play .organizer-workspace .ow-start.lime { background: var(--color-accent-subtle); color: var(--color-text); }
 body.in-play .organizer-workspace :is(.ow-card, .ow-start, .ow-event-card, .os-service-card) { border-radius: var(--radius-panel); }
 body.in-play .organizer-workspace .ow-event-cover { background: var(--color-surface); color: var(--color-text); }
+body.in-play .organizer-workspace .ow-event-cover > p { color: var(--color-accent-strong); }
 body.in-play .organizer-workspace .ow-event-cover h2 { font-family: var(--font-display); font-style: normal; text-transform: none; }
 body.in-play .organizer-workspace .ow-event-cover::after { border-color: var(--mercury-clay); opacity: .6; }
 
