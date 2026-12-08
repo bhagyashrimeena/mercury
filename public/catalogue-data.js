@@ -760,16 +760,52 @@ export const listings = [
     "host": "UCAN Sports",
     "eligibility": "Open category. Team entry for 5-a-side play.",
     "level": "Open",
-    "priceLabel": "₹4,000",
+    "priceLabel": "₹3,000",
     "priceNote": "Per team.",
     "description": "The organizer lists three guaranteed 20-minute games with qualified referees.",
     "deadline": null,
     "deadlineLabel": "Not published",
     "sourceName": "UCAN Sports",
-    "sourceUrl": "https://www.ucanfootball.in/",
-    "registrationUrl": "https://www.ucanfootball.in/",
+    "sourceUrl": "https://www.ucanfootball.in/programs/31/details",
+    "registrationUrl": "https://www.ucanfootball.in/#register",
     "registrationNote": "Select the 16 December Wednesday Night Tournament in Borivali and register as a team.",
-    "checkedOn": "2026-12-05"
+    "checkedOn": "2026-12-08"
+  },
+  {
+    "id": "ucan-sunday-night-league-bandra-jan-2027",
+    "title": "UCAN Sunday Night League 8v8 · Bandra",
+    "sport": "Football",
+    "type": "League",
+    "area": "Bandra",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "Kickoff on 31 January, with Sunday matches from 6 to 10 pm IST. Final fixture date not published.",
+    "venue": "Astro Turf, Bandra West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Open category for players over 16 under the published rules. Enter as an individual or as a team of up to 12. Teams are graded for skill divisions.",
+    "level": "Open, with graded divisions",
+    "priceLabel": "₹2,200–22,000",
+    "priceNote": "₹2,200 per individual player or ₹22,000 per team.",
+    "description": "An 8-a-side football league with two 25-minute matches per Sunday and eight games listed by the organizer.",
+    "categories": [
+      {
+        "name": "Individual",
+        "fee": "₹2,200 per player",
+        "notes": "UCAN assigns individual registrants to teams."
+      },
+      {
+        "name": "Team",
+        "fee": "₹22,000 per team",
+        "notes": "Enter a squad of up to 12. UCAN assigns teams to skill divisions after grading."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "UCAN Sports · Bandra Sunday Night League",
+    "sourceUrl": "https://www.ucanfootball.in/programs/22/details",
+    "registrationUrl": "https://www.ucanfootball.in/#register",
+    "registrationNote": "Select Sunday Night League 8v8 — Bandra and choose team or individual entry. The organizer’s Key dates tab shows current registration as open. Confirm remaining fixtures and roster dates with UCAN.",
+    "checkedOn": "2026-12-08"
   },
   {
     "id": "ucan-andheri-pickleball-dec-2026",
