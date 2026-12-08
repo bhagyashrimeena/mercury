@@ -1,3 +1,4 @@
+import { brand, brandLoading } from '../../public/brand.js';
 import { aboutMarkup } from '../../public/in-play.js';
 import { siteOrigin, publicLaunch } from '../../lib/site-config';
 import { findListing, listingDate, listingStatus } from '../../public/catalogue.js';
@@ -57,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title, description, alternates: { canonical: siteOrigin() + '/listing/' + listing.id },
       robots: { index, follow: index },
-      openGraph: { title, description, type: 'website', images: ['/opengraph-image'] }
+      openGraph: { title, description, type: 'website', images: [brand.socialImage] }
     };
   }
   const event = await eventFor(path);
@@ -68,7 +69,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title, description, alternates: { canonical: siteOrigin() + '/event/' + event.id },
       robots: { index, follow: index },
-      openGraph: { title, description, type: 'website', images: ['/opengraph-image'] }
+      openGraph: { title, description, type: 'website', images: [brand.socialImage] }
     };
   }
   const segment = path[0] || '';
@@ -84,7 +85,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title, description, robots: { index, follow: index },
     alternates: { canonical: siteOrigin() + '/' + path.join('/') },
-    openGraph: { title, description, type: 'website', images: ['/opengraph-image'] }
+    openGraph: { title, description, type: 'website', images: [brand.socialImage] }
   };
 }
 
@@ -105,7 +106,7 @@ export default async function Page({ params }: Props) {
             ? howItWorksMarkup()
             : path.length === 0 || path[0] === 'explore'
               ? await discoveryFallback(path[0] === 'explore' ? 'explore' : 'home')
-        : '<section class="page-width page-intro"><p class="eyebrow blue">MERCURY</p><h1>Your next game starts here.</h1><p role="status">Loading your page…</p><noscript>JavaScript is needed to manage your account and bookings.</noscript></section>';
+        : brandLoading('Loading your page…') + '<noscript>JavaScript is needed to manage your account and bookings.</noscript>';
   const routePath = '/' + path.join('/');
   const markedFallback = `<div data-server-path="${esc(routePath)}">${fallback}</div>`;
   return <><div dangerouslySetInnerHTML={{ __html: shell.replace('__SERVER_CONTENT__', markedFallback) }}/><Script src="/app.js" type="module" strategy="afterInteractive"/></>;

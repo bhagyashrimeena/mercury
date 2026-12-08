@@ -22,8 +22,8 @@ test('event hero uses one safe title, the approved graphic cover without implyin
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
   assert.match(html, /Rotary Queen City Half Marathon 2026/);
   assert.match(html, /ip-detail-cover/);
-  assert.match(html, /MERCURY \/ SPORT COVER/);
-  assert.doesNotMatch(html, /<img/);
+  assert.match(html, /class="court-lines"/);
+  assert.match(html, /src="\/assets\/brand\/symbol-sand.svg"[^>]*alt=""/);
   assert.doesNotMatch(html, /Confirmed registration|Last 10 spots|Book now/i);
 });
 

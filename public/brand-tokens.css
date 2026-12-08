@@ -1,0 +1,88 @@
+@font-face {
+  font-family: Manrope;
+  src: url('/assets/brand/fonts/manrope.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Archivo;
+  src: url('/assets/brand/fonts/archivo.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Archivo;
+  src: url('/assets/brand/fonts/archivo-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  --mercury-clay: #C77959;
+  --mercury-sand: #EDE5D6;
+  --mercury-ink: #292D28;
+
+  --color-canvas: var(--mercury-sand);
+  --color-paper: #F8F4EC;
+  --color-raised: #FFFCF6;
+  --color-surface: #E5DAC8;
+  --color-surface-hover: #DED0BB;
+  --color-line: #C9BBA6;
+  --color-control-border: #958570;
+  --color-text: var(--mercury-ink);
+  --color-text-muted: #60574C;
+  --color-inverse: var(--mercury-sand);
+  --color-inverse-muted: #D8CBB7;
+  --color-ink-raised: #3B4036;
+  --color-ink-line: #53594D;
+
+  --color-action: var(--mercury-ink);
+  --color-action-hover: #41473D;
+  --color-accent: var(--mercury-clay);
+  --color-accent-strong: #85462F;
+  --color-accent-hover: #6E3825;
+  --color-accent-light: #E9AF94;
+  --color-accent-subtle: #F1DED0;
+  --color-disabled: #DFD4C2;
+  --color-on-disabled: #695F51;
+  --color-focus: var(--color-accent-strong);
+  --color-on-focus: var(--color-raised);
+
+  --color-success: #315E47;
+  --color-success-bg: #E4EEE2;
+  --color-warning: #744C14;
+  --color-warning-bg: #FAEDCF;
+  --color-danger: #8B352E;
+  --color-danger-bg: #F8E4DE;
+
+  --font-body: Manrope, Arial, sans-serif;
+  --font-display: Archivo, 'Arial Black', Arial, sans-serif;
+  --font-editorial: 'Georgia', serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-section: clamp(40px, 5vw, 76px);
+  --radius-control: 5px;
+  --radius-panel: 8px;
+  --radius-round: 50%;
+  --shadow-menu: 0 8px 24px color-mix(in srgb, var(--mercury-ink) 15%, transparent);
+  --duration-quick: 150ms;
+  --duration-normal: 220ms;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --wordmark-nav-size: 158px;
+  --wordmark-footer-size: 160px;
+  --symbol-state-size: 42px;
+  --icon-pin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16%208c0%204.1-6%2010-6%2010S4%2012.1%204%208a6%206%200%201%201%2012%200Z%22%2F%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%228%22%20r%3D%222%22%2F%3E%3C%2Fsvg%3E");
+  --icon-calendar: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%222.5%22%20y%3D%224.5%22%20width%3D%2215%22%20height%3D%2213%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M6%202.5v4M14%202.5v4M2.5%208.5h15%22%2F%3E%3C%2Fsvg%3E");
+  --icon-eligibility: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2210%22%20r%3D%223%22%2F%3E%3C%2Fsvg%3E");
+}

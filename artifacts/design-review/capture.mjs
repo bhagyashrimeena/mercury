@@ -299,7 +299,7 @@ try {
       returnByValue: true
     });
     const state=JSON.parse(reading.result.value);
-    if(state.path!=='/for-organizers'||!state.head?.includes('YOU BRING')||state.list!=='/list-event'||!state.host||state.overflow||state.loading)
+    if(state.path!=='/for-organizers'||!state.head?.toLowerCase().includes('you bring')||state.list!=='/list-event'||!state.host||state.overflow||state.loading)
       throw Error('Public organizer landing failed: '+reading.result.value);
     await writeFile(output, JSON.stringify(state,null,2));
     process.stdout.write(output+' public organizer landing passed\n');

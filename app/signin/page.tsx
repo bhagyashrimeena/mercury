@@ -1,3 +1,4 @@
+import { brand } from '../../public/brand.js';
 import Image from 'next/image';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
@@ -71,7 +72,7 @@ export default async function SignIn({ searchParams }: { searchParams: Promise<S
       <div className="signin-layout">
         <section className="signin-intro">
           <Link href="/" className="signin-brand" aria-label="Mercury home">
-            <Image src="/assets/mercury-wordmark.png" alt="" width={180} height={64} priority />
+            <Image {...brand.inverseWordmark} alt="" unoptimized preload />
           </Link>
           <p className="eyebrow">MUMBAI, IN PLAY</p>
           <h1>Keep your next game <em>close.</em></h1>

@@ -1,7 +1,7 @@
 import { brandHero, sportCover } from './in-play.js';
 import { findListing } from './catalogue.js';
 const LANDING = '<div class="page-width organizer-public-page">' + brandHero({
-  kicker: 'Calling the game-makers', heading: 'YOU BRING<br>THE <span>GAME.</span>',
+  kicker: 'Calling the game-makers', heading: 'You bring<br>the <span>game.</span>',
   description: 'We help the right players find it. Reach Mumbai’s sports community while keeping your existing registration platform.',
   image: 'running', extraClass: 'organizer-public-hero',
   action: '<div class="organizer-public-actions"><a class="button primary" href="/list-event">List your event for review ↗</a><a class="button outline" href="/host">Open organizer studio ↗</a></div>',
