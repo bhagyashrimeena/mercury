@@ -1,6 +1,6 @@
 import { sportCover, cardSaveButton } from './in-play.js';
 import { listingDate, listingStatus } from './catalogue.js';
-import { shortPrice } from './sport-media.js';
+import { featuredListingCover, shortPrice } from './sport-media.js';
 import { trackMetric } from './metrics.js';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const areaLabel = area => /mumbai/i.test(String(area || '')) ? String(area) : String(area || '') + ', Mumbai';
@@ -12,6 +12,14 @@ const cardStatus = code => ({
   withdrawn: 'Listing withdrawn',
   started: 'Event started'
 })[code] || '';
+
+function listingCover(event) {
+  const media = featuredListingCover(event);
+  if (!media) return sportCover(event);
+  return '<div class="ip-cover-photo featured-listing-cover featured-listing-cover--' + esc(media.fit) + '">' +
+    '<img src="' + esc(media.src) + '" alt="' + esc(media.alt) + '" width="' + media.width + '" height="' + media.height +
+    '" loading="lazy" decoding="async"><span>' + esc(media.label) + '</span></div>';
+}
 
 export function listingCard(e, saved = false) {
   const status = e.availability || listingStatus(e);
@@ -25,7 +33,7 @@ export function listingCard(e, saved = false) {
     : '';
   return '<article class="event-card directory-card photo-card ' + sportClass + '">' +
     '<a class="photo-card-link" href="' + href + '" aria-label="View ' + esc(e.title) + ' event details">' +
-    sportCover(e) +
+    listingCover(e) +
     '<div class="photo-card-copy">' +
     '<div class="photo-card-top"><span class="photo-sport">' + esc(e.sport) + ' <span aria-hidden="true">·</span> ' + esc(e.type) + '</span>' +
     (warning ? '<span class="photo-status ' + esc(status.code) + '">' + esc(warning) + '</span>' : '') +
@@ -41,7 +49,7 @@ export function listingCard(e, saved = false) {
 
 // Shared by server-rendered and interactive event pages.
 export function listingHero(e) {
-  return '<section class="ip-detail-heading" aria-labelledby="listing-stage-title"><p class="ip-eyebrow">' + esc(e.sport) + ' · ' + esc(e.type) + '</p><h1 id="listing-stage-title">' + esc(e.title) + '</h1><p>' + esc(listingDate(e)) + ' · ' + esc(areaLabel(e.area)) + '</p></section><div class="ip-detail-cover">' + sportCover(e) + '</div>';
+  return '<section class="ip-detail-heading" aria-labelledby="listing-stage-title"><p class="ip-eyebrow">' + esc(e.sport) + ' · ' + esc(e.type) + '</p><h1 id="listing-stage-title">' + esc(e.title) + '</h1><p>' + esc(listingDate(e)) + ' · ' + esc(areaLabel(e.area)) + '</p></section><div class="ip-detail-cover">' + listingCover(e) + '</div>';
 }
 
 export async function renderListing(id, { main, api, session, go, toast, openSheet }) {

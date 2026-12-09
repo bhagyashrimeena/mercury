@@ -38,6 +38,33 @@ const isApprovedCover = event => {
   } catch { return false; }
 };
 
+// Curated assets from the official event sites or a specifically credited stock source.
+const FEATURED_COVERS = new Map([
+  ['goodbye-2pad-mumbai-2026', {
+    src: '/assets/event-covers/speedcubing.webp',
+    alt: 'Hands holding a speedcubing puzzle',
+    label: 'Illustrative photo',
+    width: 960, height: 540, fit: 'photo'
+  }],
+  ['khasdar-khel-mahotsav-mumbai-2026-27', {
+    src: '/assets/event-covers/khasdar-khel-mahotsav.webp',
+    alt: 'Khasdar Khel Mahotsav 2026–27 Mumbai North West festival graphic',
+    label: 'Official event artwork',
+    width: 1120, height: 560, fit: 'poster'
+  }],
+  ['trigon-2-sports-2026', {
+    src: '/assets/event-covers/trigon-2.webp',
+    alt: 'Rajasthani Sammelan Education Trust’s Trigon 2.0 2026 wordmark',
+    label: 'Official festival artwork',
+    width: 850, height: 258, fit: 'wordmark'
+  }]
+]);
+
+export function featuredListingCover(event) {
+  // An organizer-supplied, reviewed upload takes priority over an editorial cover.
+  return isApprovedCover(event) ? null : FEATURED_COVERS.get(event?.id);
+}
+
 function chosenPhoto(event) {
   const options = PHOTOS[event?.sport] || PHOTOS.Tennis;
   // Stable variation reduces repetitive imagery across events of the same sport.

@@ -91,3 +91,24 @@ body.in-play .explore-page .results-heading h2:after{display:none}
 body.in-play .page-width .booking-panel .button{border-radius:8px;box-shadow:none;transform:none}
 body.in-play .page-width .booking-panel .button.primary{background:var(--blue);color:#fff}
 @media(max-width:800px){body.in-play .header{display:flex}body.in-play .web-how>.ip-display{font-size:32px}body.in-play .explore-page #directory-filters .directory-extra{padding:16px}}
+
+/* Keep organizer artwork legible across cards and the event detail masthead. */
+.featured-listing-cover {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--color-text, var(--ink));
+}
+.featured-listing-cover--poster img,
+.featured-listing-cover--wordmark img { object-fit: contain; }
+.featured-listing-cover--wordmark img { padding: clamp(18px, 4vw, 50px); max-width: 720px; }
+.featured-listing-cover--photo img { object-fit: cover; }
+.featured-listing-cover > span { z-index: 1; }
+
+@media (max-width: 420px) {
+  .in-play .directory-card.photo-card .photo-card-copy {
+    min-height: 0;
+    gap: 6px;
+  }
+  .in-play .directory-card.photo-card .photo-card-foot { padding-top: 3px; }
+}

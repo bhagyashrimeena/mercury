@@ -42,3 +42,13 @@ The repository does **not yet implement an organizer-facing photo uploader**. Do
 ## External dependencies
 
 Images are served from `https://images.pexels.com` (not uploaded into the repository). This requires browser access to Pexels, a permissive site CSP and a functioning third-party CDN. An outage should not block event text, links or booking. Before full public launch, consider downloading, resizing and hosting approved fallback imagery on Mercury's own controlled storage to reduce reliance on a third-party CDN and improve Core Web Vitals.
+
+## Curated featured listing covers
+
+These exact event IDs share the same image on Home, Explore and listing details. The local WebP files are resized copies of the source assets.
+
+| Listing | Display label | Original source |
+| --- | --- | --- |
+| Goodbye 2Pad Mumbai 2026 | Illustrative photo | [Tima Miroshnichenko / Pexels](https://www.pexels.com/photo/photo-of-a-person-s-hands-holding-a-solved-rubik-s-cube-6254929/). The [official WCA listing](https://www.worldcubeassociation.org/competitions/Goodbye2PadMumbai2026) did not provide verifiable event artwork. |
+| Khasdar Khel Mahotsav 2026–27 | Official event artwork | [Festival website's share image](https://ravindrawaikar.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-12.53.06-PM.jpeg) |
+| Trigon 2.0 Sports Tournaments | Official festival artwork | [Trigon 2.0's homepage title graphic](https://trigon.org.in/cdn/shop/t/53/assets/trigon-logo-about.webp?v=83589035527156371231795852949) |
