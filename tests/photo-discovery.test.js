@@ -44,7 +44,7 @@ test('each listing uses one event-details action, not an unconfirmed direct regi
   const html = listingCard(item);
   assert.match(html, /photo-card/);
   assert.match(html, /View event/);
-  assert.match(html, /MERCURY \/ SPORT COVER/);
+  assert.match(html, /class="court-lines"/);
   assert.match(html, /<\/a><button type="button" class="ip-heart"/);
   assert.match(html, /data-card-kind="listing"/);
   assert.doesNotMatch(html, /Register with organizer/);

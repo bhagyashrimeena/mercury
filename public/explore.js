@@ -1,3 +1,4 @@
+import { brandSymbol } from './brand.js';
 import { indiaDay, listingStatus } from './catalogue.js';
 import { listingCard } from './discovery.js';
 import { trackMetric } from './metrics.js';
@@ -101,7 +102,7 @@ export function renderExploreLoading(main) {
       Array.from({ length: 6 }, () => '<span></span>').join('') +
     '</div></section>' +
     '<div class="results-heading"><div><h2>Explore events</h2>' +
-    '<p role="status">Loading upcoming sports opportunities…</p></div></div>' +
+    brandSymbol() + '<p role="status">Loading upcoming sports opportunities…</p></div></div>' +
     '<div class="event-grid explore-skeleton-results" aria-hidden="true">' +
       Array.from({ length: 4 }, () =>
         '<div class="explore-skeleton-card"><div class="explore-skeleton-photo"></div>' +
@@ -173,7 +174,7 @@ export function renderExplore({ main, events, listings, gameCard, getSavedListin
     '<div class="results-heading">',
     '<div><h2>Explore events</h2>',
     '<p id="directory-count" role="status" aria-live="polite"></p></div>',
-    '<div class="results-tools"><label><span>Sort</span><select id="sort-results" name="sort" form="directory-filters"><option>Soonest first</option><option>Entry status first</option><option>Price: low to high</option></select></label>',
+    '<div class="results-tools"><label><span>Sort</span><select id="sort-results" aria-label="Sort events" name="sort" form="directory-filters"><option>Soonest first</option><option>Entry status first</option><option>Price: low to high</option></select></label>',
     '<button type="button" class="text-link" id="clear-filters">Reset</button></div>',
     '</div>',
     '<div id="active-filters" class="active-filters" role="group" aria-label="Active filters"></div>',
@@ -245,7 +246,7 @@ export function renderExplore({ main, events, listings, gameCard, getSavedListin
       name === 'solo' || (value && value !== defaults[name]));
     main.querySelector('#directory-results').innerHTML = result.length
       ? result.map(event => event.external ? listingCard(event, getSavedListings().includes(event.id)) : gameCard(event)).join('')
-      : '<div class="empty explore-empty"><span aria-hidden="true">✳</span><h3>No games match those filters.</h3>' +
+      : '<div class="empty explore-empty">' + brandSymbol() + '<h3>No games match those filters.</h3>' +
         '<p>' + (widened.length
           ? widened.length + ' opportunities match when the area, dates and search are widened.'
           : upcoming.length

@@ -1,3 +1,4 @@
+import { brandLoading, brandSymbol } from './brand.js';
 import { renderOrganizerWorkspace, workspaceFrame, bindEventSwitch, organizerSignIn } from './organizer-workspace.js';
 import { renderAccount, renderSupport, renderAdmin, renderPolicy } from './service-ui.js';
 import { listingCard, renderListing } from './discovery.js';
@@ -64,7 +65,7 @@ document.addEventListener('click', async event => {
 const btn = (text, url, kind = 'primary') => `<a class="button ${kind}" href="${url}">${text} ↗</a>`;
 const heading = (label, title, sub = '') => `<section class="page-intro"><p class="eyebrow blue">${label}</p><h1>${title}</h1><p>${sub}</p></section>`;
 const notice = t => `<div class="inline-notice">${t}</div>`;
-const empty = (title, body, action = '') => `<div class="empty"><span>✳</span><h2>${title}</h2><p>${body}</p>${action}</div>`;
+const empty = (title, body, action = '') => `<div class="empty">${brandSymbol()}<h2>${title}</h2><p>${body}</p>${action}</div>`;
 const stamp = status => `<span class="state state-${status}">${esc(status.replaceAll('_', ' '))}</span>`;
 const bookingStamp = status => `<span class="state state-${esc(status)}">${esc(({ event_cancelled: 'Cancelled by organizer', cancelled: 'You cancelled' })[status] || status.replaceAll('_', ' '))}</span>`;
 function page(html) { ctx.main.innerHTML = `<div class="page-width">${html}</div>`; }
@@ -507,7 +508,7 @@ export async function liveRoute(path, context) {
     // Keep useful server-rendered public content visible while session/API data loads.
     // Never trade a real event card for an empty loading screen on first paint.
     if (!initialFallback)
-        page('<section class="page-intro"><p class="eyebrow blue">MERCURY</p><h1>Getting your game ready.</h1><p role="status">Just a moment…</p></section>');
+        ctx.main.innerHTML = brandLoading('Just a moment…');
     try {
         if (route === 'privacy' || route === 'terms') { renderPolicy(path, ctx); return true; }
         if (route === 'how-it-works') { ctx.main.innerHTML = howItWorksMarkup(); return true; }

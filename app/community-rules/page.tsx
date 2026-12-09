@@ -1,3 +1,4 @@
+import { brand } from '../../public/brand.js';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
@@ -14,7 +15,7 @@ export default function CommunityRulesPage() {
       <header className="header">
         <Link className="brand" href="/" aria-label="Mercury home">
           {/* eslint-disable-next-line @next/next/no-img-element -- the existing site wordmark is served as a static asset */}
-          <img src="/assets/mercury-wordmark.png" alt="" width="154" height="55" />
+          <img {...brand.wordmark} alt="" />
         </Link>
       </header>
       <main id="main" tabIndex={-1}>

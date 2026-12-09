@@ -1,3 +1,4 @@
+import { brandSymbol } from '../public/brand.js';
 import { homeMarkup } from '../public/home.js';
 import { getDatabase } from '../db/vercel';
 import { currentListings, indiaDay, listingDate, listingStatus } from '../public/catalogue.js';
@@ -48,7 +49,7 @@ export async function discoveryFallback(view: 'home' | 'explore') {
       '<div class="event-grid">' +
       (display.length
         ? display.map(compactDiscoveryCard).join('')
-        : '<div class="empty explore-empty"><h3>Upcoming event details are being checked.</h3>' +
+        : '<div class="empty explore-empty">' + brandSymbol() + '<h3>Upcoming event details are being checked.</h3>' +
           '<p>Explore all upcoming events or return when organizers have confirmed details.</p>' +
           '<a class="button outline" href="/explore?availability=All%20upcoming">See all upcoming ↗</a></div>') +
       '</div>' + '<p class="fine explore-fine">Organizer listings are source-backed, not live inventory. Confirm final fees and eligibility before entering.</p>' +

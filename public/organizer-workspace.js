@@ -1,3 +1,4 @@
+import { brand, brandSymbol, brandWordmark } from './brand.js';
 import { servicesView, bindServices } from './organizer-services.js';
 export { ORGANIZER_SERVICES, serviceRequestMessage } from './organizer-services.js';
 // Website-first organizer workspace. All event/participant/request records come
@@ -9,7 +10,7 @@ const link = (label, url, kind = '') => `<a class="ow-btn ${kind}" href="${E(url
 const status = value => `<span class="ow-pill ${['published','confirmed','checked_in','resolved'].includes(value) ? 'green' : value === 'cancelled' ? 'red' : ''}">${E(String(value || 'draft').replaceAll('_',' '))}</span>`;
 const heading = (kicker, title, sub = '', actions = '') => `<div class="ow-page-heading"><div><p class="ow-eyebrow">${E(kicker)}</p><h1>${E(title)}</h1>${sub ? `<p class="ow-subtitle">${E(sub)}</p>` : ''}</div><div class="ow-actions">${actions}</div></div>`;
 const note = text => `<div class="ow-notice">${text}</div>`;
-const empty = (title, text, action = '') => `<div class="ow-empty"><span aria-hidden="true">✳</span><h2>${E(title)}</h2><p>${E(text)}</p>${action}</div>`;
+const empty = (title, text, action = '') => `<div class="ow-empty">${brandSymbol()}<h2>${E(title)}</h2><p>${E(text)}</p>${action}</div>`;
 const date = event => event.date ? new Date(event.date + 'T12:00:00+05:30').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'}) : 'Date to be set';
 export function eventStatus(event, now = Date.now()) { return event.status === 'published' && Number(event.startsAt) <= now ? 'completed' : event.status; }
 export function filterOrganizerEvents(events, query = '', state = 'all', sport = '') {
@@ -28,7 +29,7 @@ export function workspaceHeader({session, tab = 'home'}) {
   const name = org?.name || 'Your organizer account';
   const initials = name.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
   const nav = [['Home','home'],['My events','events'],['Services','services'],['My requests','requests']].map(([label,key])=>menuLink(label,href(key),tab===key)).join('')+menuLink('Explore ↗','/explore',false);
-  return `<header class="ow-header"><div class="ow-header-inner"><a class="ow-brand" href="/host" aria-label="Mercury organizer home"><span class="ow-brand-mark">M</span><span>MERCURY<small>FOR ORGANIZERS</small></span></a><nav class="ow-desktop-nav" aria-label="Organizer navigation">${nav}</nav><div class="ow-header-actions">${link('+ Create event','/host/new','lime')}<details class="ow-profile"><summary aria-label="Organization and account options"><span>${E(initials)}</span>⌄</summary><div class="ow-profile-panel"><b>${E(name)}</b>${link('Organization settings','/host/settings')}${link('Your account','/account')}${link('Help & support','/support')}</div></details></div></div><nav class="ow-mobile-nav" aria-label="Mobile organizer navigation">${nav}</nav></header>`;
+  return `<header class="ow-header"><div class="ow-header-inner"><a class="ow-brand" href="/host" aria-label="Mercury organizer home"><span>${brandWordmark({ inverse: true })}<small>For organizers</small></span></a><nav class="ow-desktop-nav" aria-label="Organizer navigation">${nav}</nav><div class="ow-header-actions">${link('+ Create event','/host/new','lime')}<details class="ow-profile"><summary aria-label="Organization and account options"><span>${E(initials)}</span>⌄</summary><div class="ow-profile-panel"><b>${E(name)}</b>${link('Organization settings','/host/settings')}${link('Your account','/account')}${link('Help & support','/support')}</div></details></div></div><nav class="ow-mobile-nav" aria-label="Mobile organizer navigation">${nav}</nav></header>`;
 }
 export function eventContext(event, events, active = 'overview') {
   if (!event) return '';
@@ -37,7 +38,7 @@ export function eventContext(event, events, active = 'overview') {
   return `<section class="ow-event-context" aria-label="Selected event workspace"><div class="ow-context-inner"><div class="ow-context-top"><a href="/host/events">← Back to my events</a>${status(eventStatus(event))}</div><div class="ow-context-title"><div><p class="ow-eyebrow">MANAGING THIS EVENT</p><h2>${E(event.title)}</h2><p>${E(event.sport)} · ${E(date(event))} · ${E(event.area)}, Mumbai</p></div><label>Switch event<select id="ow-event-switch" aria-label="Switch current event">${events.map(e=>`<option value="${E(e.id)}" ${e.id===event.id?'selected':''}>${E(e.title)}</option>`).join('')}</select></label></div><nav class="ow-event-tabs" aria-label="Event management sections">${tabs.map(([label,url],i)=>menuLink(label,url,active===keys[i]||(keys[i]==='promote'&&active==='creative'))).join('')}<details class="ow-more"><summary class="ow-nav-link ${['finance','insights','sponsors'].includes(active)?'selected':''}">More ⌄</summary><div>${[['Finances','finance'],['Insights','insights'],['Sponsorships','sponsors']].map(([label,key])=>menuLink(label,href(key,event.id),active===key)).join('')}</div></details></nav></div></section>`;
 }
 export function workspaceFrame(content, options) {
-  return `<div class="organizer-workspace">${workspaceHeader(options)}${eventContext(options.event,options.events||[],options.eventTab)}<div class="ow-content" id="organizer-content" tabindex="-1">${content}<div class="ow-footer"><span>© Mercury · NextPlay Sports · Organizer workspace</span><span>${link('Support','/support')} ${link('Privacy','/privacy')} ${link('Public website','/')}</span></div></div></div>`;
+  return `<div class="organizer-workspace">${workspaceHeader(options)}${eventContext(options.event,options.events||[],options.eventTab)}<div class="ow-content" id="organizer-content" tabindex="-1">${content}<div class="ow-footer"><span class="ow-footer-brand">${brandSymbol()} © Mercury · NextPlay Sports</span><span>${link('Support','/support')} ${link('Privacy','/privacy')} ${link('Public website','/')}</span></div></div></div>`;
 }
 export function bindEventSwitch(root, go, tab = 'overview') {
   const select = root.querySelector('#ow-event-switch');
@@ -45,7 +46,7 @@ export function bindEventSwitch(root, go, tab = 'overview') {
 }
 export function organizerSignIn(session) {
   const account='/account?return_to='+encodeURIComponent(location.pathname+location.search);
-  return `<div class="ow-auth"><div><a class="ow-brand" href="/for-organizers"><span class="ow-brand-mark">M</span><span>MERCURY<small>FOR ORGANIZERS</small></span></a><div><p class="ow-eyebrow">FOR THE PEOPLE WHO MAKE SPORT HAPPEN</p><h1>YOUR GAME.<br><em>YOUR STAGE.</em></h1><p>Create an event, welcome your players and bring your community together.</p></div>${link('← Back to Mercury','/')}</div><section><div><p class="ow-eyebrow">ORGANIZER WORKSPACE</p><h2>${session?.user?'Finish setting up your account.':'Welcome back to Mercury.'}</h2><p>Use your Mercury account to manage your events and participants.</p>${link(session?.user?'Complete account setup ↗':'Sign in to continue ↗',account,'primary')}<p class="ow-fine">Already accepting registrations elsewhere?</p>${link('Submit your existing event link ↗','/list-event')}</div></section></div>`;
+  return `<div class="ow-auth"><div><a class="ow-brand" href="/for-organizers" aria-label="Mercury for organizers"><span>${brandWordmark({ inverse: true })}<small>For organizers</small></span></a><div><p class="ow-eyebrow">FOR THE PEOPLE WHO MAKE SPORT HAPPEN</p><h1>YOUR GAME.<br><em>YOUR STAGE.</em></h1><p>Create an event, welcome your players and bring your community together.</p></div>${link('← Back to Mercury','/')}</div><section><div><p class="ow-eyebrow">ORGANIZER WORKSPACE</p><h2>${session?.user?'Finish setting up your account.':'Welcome back to Mercury.'}</h2><p>Use your Mercury account to manage your events and participants.</p>${link(session?.user?'Complete account setup ↗':'Sign in to continue ↗',account,'primary')}<p class="ow-fine">Already accepting registrations elsewhere?</p>${link('Submit your existing event link ↗','/list-event')}</div></section></div>`;
 }
 function eventCard(e) {
   return `<article class="ow-event-card"><div class="ow-event-cover"><p>${E(e.sport)} / ${E(e.type || e.draft?.format || 'Sport')}</p><h2>${E(e.title)}</h2></div><div class="ow-event-body">${status(eventStatus(e))}<p>${E(date(e))} · ${E(e.time)} IST</p><p>${E(e.venue)} · ${E(e.area)}</p><div class="ow-card-bottom"><b>${E(e.registered)} / ${E(e.capacity)} players</b>${link('Manage ↗',href('overview',e.id),'primary')}</div></div></article>`;
@@ -95,7 +96,7 @@ function requestsView(requests) {
     (requests.length?`<div class="ow-request-list">${requests.map(r=>`<article class="ow-card"><div class="ow-section-title"><div><p class="ow-eyebrow">${E(r.category)}</p><h2>Request ${E(r.id.slice(0,8))}</h2></div>${status(r.status)}</div><p class="ow-fine">Submitted ${E(new Date(Number(r.created_at)).toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata'}))}</p><pre>${E(r.message)}</pre><p class="ow-fine">Reference: ${E(r.id)}</p></article>`).join('')}</div>`:empty('No requests yet.','Requests you send while signed in appear here.',link('Explore services','/host/services','primary')));
 }
 function promote(e,creative=false) {
-  if(creative)return heading('PROMOTE / CREATIVE STUDIO','Make something worth sharing.','Use your saved event information to export a poster. Drafts are visibly marked.',link('Back to promote',href('promote',e.id)))+`<div class="ow-creative-layout"><section class="ow-card"><h2>Event poster</h2><label>Template<select id="ow-poster-style"><option value="dark">After Dark · Ink & Lime</option><option value="blue">Electric · Blue & Lime</option><option value="light">Chalk · Minimal</option></select></label><label>Headline<input id="ow-poster-title" maxlength="100" value="${E(e.title)}"></label><label>Supporting line<input id="ow-poster-subtitle" maxlength="120" value="${E(e.level||'Everyone’s game.')} "></label><p class="ow-fine">Edits here only affect this export. Event details stay unchanged.</p><button class="ow-btn primary" id="ow-export-poster" type="button">Export PNG ↓</button><p role="status" id="ow-poster-status"></p></section><div class="ow-poster"><canvas id="ow-poster" width="1080" height="1350" role="img" aria-label="Preview of your event poster"></canvas></div></div>`;
+  if(creative)return heading('PROMOTE / CREATIVE STUDIO','Make something worth sharing.','Use your saved event information to export a poster. Drafts are visibly marked.',link('Back to promote',href('promote',e.id)))+`<div class="ow-creative-layout"><section class="ow-card"><h2>Event poster</h2><label>Template<select id="ow-poster-style"><option value="dark">Evening Court · Ink</option><option value="clay">Terracotta · Clay</option><option value="light">Heritage · Sand</option></select></label><label>Headline<input id="ow-poster-title" maxlength="100" value="${E(e.title)}"></label><label>Supporting line<input id="ow-poster-subtitle" maxlength="120" value="${E(e.level||'Everyone’s game.')} "></label><p class="ow-fine">Edits here only affect this export. Event details stay unchanged.</p><button class="ow-btn primary" id="ow-export-poster" type="button">Export PNG ↓</button><p role="status" id="ow-poster-status"></p></section><div class="ow-poster"><canvas id="ow-poster" width="1080" height="1350" role="img" aria-label="Preview of your event poster"></canvas></div></div>`;
   return heading('GROW / PROMOTE','Bring your community together.','Make a poster and share the event yourself. Mercury does not send messages or run paid campaigns.',link('Open Creative Studio ↗',href('creative',e.id),'primary'))+
     `<div class="ow-main-aside"><section class="ow-card"><p class="ow-eyebrow">EVENT LINK</p><h2>${E(e.title)}</h2>${e.status==='published'?`<p>Send this player page to your community. Registrations are confirmed on Mercury.</p><label>Public event link<input id="ow-share-url" readonly value="${E(location.origin+'/event/'+encodeURIComponent(e.id))}"></label><button type="button" class="ow-btn primary" id="ow-copy-link">Copy event link ↗</button>`:note('Publish this event before sharing a registration link. You can export a clearly marked draft poster now.') }<hr><h3>A simple promotion checklist</h3><ul><li>Check your date, venue, capacity and player eligibility.</li><li>Export a poster in your preferred style.</li><li>Share your published event link with your community.</li><li>Review registrations in the Participants tab.</li></ul></section><aside class="ow-card"><p class="ow-eyebrow">MERCURY ASSISTANCE</p><h2>Need a hand reaching players?</h2><p>Discuss a promotion plan or creative brief. Campaign delivery and pricing are confirmed separately.</p>${link('Request promotion help ↗','/host/services?service=promotion&event='+encodeURIComponent(e.id))}</aside></div>`;
 }
@@ -103,9 +104,81 @@ function bindPoster(root,e,toast) {
   const canvas=root.querySelector('#ow-poster');if(!canvas)return;
   const context=canvas.getContext('2d');if(!context){root.querySelector('#ow-poster-status').textContent='Canvas export is unavailable in this browser.';root.querySelector('#ow-export-poster').disabled=true;return;}
   const wrap=(text,x,y,width,size,max=5)=>{const words=String(text).split(/\s+/);let line='',lines=[];for(const word of words){const next=line?line+' '+word:word;if(context.measureText(next).width>width&&line){lines.push(line);line=word;}else line=next;}if(line)lines.push(line);lines.slice(0,max).forEach((s,i)=>context.fillText(s,x,y+i*size,width));return y+Math.min(lines.length,max)*size;};
-  const draw=()=>{const style=root.querySelector('#ow-poster-style').value,light=style==='light';context.fillStyle=light?'#f7f8f2':style==='blue'?'#3156f5':'#10131a';context.fillRect(0,0,1080,1350);context.save();context.strokeStyle=light?'#3156f5':'#d9ff38';context.lineWidth=68;context.beginPath();context.ellipse(1030,830,390,280,-.5,0,Math.PI*2);context.stroke();context.restore();context.fillStyle=light?'#10131a':'#fff';context.font='bold 28px Arial';context.fillText('MERCURY / '+String(e.sport).toUpperCase(),70,95);context.font='italic 900 86px Arial';const y=wrap(root.querySelector('#ow-poster-title').value.toUpperCase(),70,290,920,88);context.font='bold 32px Arial';wrap(root.querySelector('#ow-poster-subtitle').value,70,y+60,800,44,3);context.font='bold 34px Arial';context.fillText(date(e)+' · '+e.time+' IST',70,1045);context.font='28px Arial';wrap(e.venue+' · '+e.area,70,1100,900,38,2);context.font='bold 30px Arial';context.fillText(Number(e.price)===0?'FREE ENTRY':'₹'+e.price+' / player',70,1220);context.font='24px Arial';context.fillText(e.status==='published'?'playonmercury.com/event/'+e.id:'DRAFT · NOT OPEN FOR REGISTRATION',70,1280,930);if(e.status==='cancelled'){context.fillStyle='#c63847';context.fillRect(0,630,1080,100);context.fillStyle='#fff';context.font='bold 48px Arial';context.fillText('CANCELLED',70,696);}};
-  root.querySelector('#ow-poster-style').onchange=draw;root.querySelector('#ow-poster-title').oninput=draw;root.querySelector('#ow-poster-subtitle').oninput=draw;draw();
-  root.querySelector('#ow-export-poster').onclick=()=>canvas.toBlob(blob=>{if(!blob){toast('The poster could not be exported. Try again.');return;}const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='mercury-event-poster.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);root.querySelector('#ow-poster-status').textContent='PNG downloaded. Nothing has been posted or sent.';},'image/png');
+  const controls = {
+    style: root.querySelector('#ow-poster-style'),
+    title: root.querySelector('#ow-poster-title'),
+    subtitle: root.querySelector('#ow-poster-subtitle'),
+  };
+  const tokens = getComputedStyle(canvas);
+  const token = name => tokens.getPropertyValue(name).trim();
+  const ink = token('--mercury-ink');
+  const sand = token('--mercury-sand');
+  const clay = token('--mercury-clay');
+  const variants = {
+    dark: { background: ink, foreground: sand, court: clay, logo: brand.inverseWordmark },
+    clay: { background: clay, foreground: ink, court: ink, logo: brand.wordmark },
+    light: { background: sand, foreground: ink, court: clay, logo: brand.wordmark },
+  };
+  const logos = new Map();
+  for (const logo of [brand.wordmark, brand.inverseWordmark]) {
+    const image = new Image();
+    image.addEventListener('load', () => draw(), { once: true });
+    image.src = logo.src;
+    logos.set(logo.src, image);
+  }
+  function draw() {
+    const variant = variants[controls.style.value];
+    context.fillStyle = variant.background;
+    context.fillRect(0, 0, 1080, 1350);
+    context.save();
+    context.translate(1040, 690);
+    context.rotate(-Math.PI / 12);
+    context.globalAlpha = .32;
+    context.strokeStyle = variant.court;
+    context.lineWidth = 5;
+    context.strokeRect(-285, -270, 570, 540);
+    context.strokeRect(-215, -270, 430, 540);
+    context.beginPath();
+    context.moveTo(-285, 0);
+    context.lineTo(285, 0);
+    context.stroke();
+    context.restore();
+
+    context.fillStyle = variant.foreground;
+    const image = logos.get(variant.logo.src);
+    if (image?.naturalWidth) context.drawImage(image, 70, 64, 240, 240 * variant.logo.height / variant.logo.width);
+    context.font = 'bold 24px Arial';
+    context.fillText(String(e.sport).toUpperCase(), 70, 165);
+    context.font = 'bold 84px Arial';
+    const y = wrap(controls.title.value, 70, 302, 930, 88);
+    context.font = 'bold 32px Arial';
+    wrap(controls.subtitle.value, 70, y + 40, 800, 44, 3);
+    context.font = 'bold 34px Arial';
+    context.fillText(date(e) + ' · ' + e.time + ' IST', 70, 1045);
+    context.font = '28px Arial';
+    wrap(e.venue + ' · ' + e.area, 70, 1100, 900, 38, 2);
+    context.font = 'bold 30px Arial';
+    context.fillText(Number(e.price) === 0 ? 'FREE ENTRY' : '₹' + e.price + ' / player', 70, 1220);
+    context.font = '24px Arial';
+    context.fillText(e.status === 'published' ? 'playonmercury.com/event/' + e.id : 'DRAFT · NOT OPEN FOR REGISTRATION', 70, 1280, 930);
+    if (e.status === 'cancelled') {
+      context.fillStyle = token('--color-danger');
+      context.fillRect(0, 630, 1080, 100);
+      context.fillStyle = sand;
+      context.font = 'bold 48px Arial';
+      context.fillText('CANCELLED', 70, 696);
+    }
+  }
+  controls.style.onchange = draw;
+  controls.title.oninput = draw;
+  controls.subtitle.oninput = draw;
+  draw();
+  root.querySelector('#ow-export-poster').onclick=async()=>{
+    const logo = logos.get(variants[controls.style.value].logo.src);
+    await logo.decode().catch(() => {});
+    draw();
+    canvas.toBlob(blob=>{if(!blob){toast('The poster could not be exported. Try again.');return;}const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='mercury-event-poster.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);root.querySelector('#ow-poster-status').textContent='PNG downloaded. Nothing has been posted or sent.';},'image/png');
+  };
 }
 function insights(e,people) {
   const active=people.filter(p=>['confirmed','checked_in'].includes(p.status));const checked=people.filter(p=>p.status==='checked_in').length;
