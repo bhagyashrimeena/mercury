@@ -20,7 +20,8 @@ test('service requests validate known services and preserve a bounded actionable
 });
 test('organizer shell escapes account names and isolates contextual navigation',()=>{
  const html=workspaceFrame('<p>Owned content</p>',{session:{organizer:{name:'<img src=x onerror=alert(1)>'}},events:[]});
- assert.ok(!html.includes('<img'));assert.ok(html.includes('&lt;img'));
+ assert.deepEqual(html.match(/<img\b[^>]*>/g), ['<img src="/assets/brand/wordmark-sand.svg" width="1848" height="420" alt="">']);
+ assert.ok(html.includes('&lt;img src=x onerror=alert(1)&gt;'));
  assert.ok(html.includes('aria-label="Organizer navigation"'));assert.ok(html.includes('Mobile organizer navigation'));
  assert.ok(!html.includes('sidebar'));assert.ok(!html.includes('LOCAL DEMO'));
 });
