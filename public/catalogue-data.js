@@ -727,6 +727,144 @@ export const listings = [
     "checkedOn": "2026-12-04"
   },
   {
+    "id": "picklepro-monday-dupr-nite-2026-12-14",
+    "title": "PicklePro Monday DUPR Nite 14.12",
+    "sport": "Pickleball",
+    "type": "Tournament",
+    "area": "Khar",
+    "date": "2026-12-14",
+    "endDate": "2026-12-14",
+    "timeNote": "8 to 11 pm IST as listed by BASCH.",
+    "venue": "PicklePro Club, Khar Education Society, S. V. Road, near Khar Police Station, Khar West, Mumbai 400052",
+    "host": "PicklePro Club",
+    "eligibility": "Open men’s individual entries for Americano play. Minimum age and DUPR cutoff not published.",
+    "level": "Open men’s Americano",
+    "priceLabel": "₹500",
+    "priceNote": "₹500 per individual player.",
+    "description": "PicklePro’s one-night Americano pickleball tournament uses rally scoring to 15.",
+    "categories": [
+      {
+        "name": "Open men’s Americano",
+        "fee": "₹500 per player",
+        "notes": "Individual entry. Americano games use rally scoring to 15."
+      }
+    ],
+    "deadline": "2026-12-14",
+    "deadlineLabel": "14 December 2026 (closing time not published)",
+    "sourceName": "PicklePro tournament page on BASCH",
+    "sourceUrl": "https://basch.in/tournaments/pickleball/mumbai/monday-dupr-nite-1412",
+    "registrationUrl": "https://basch.in/tournaments/pickleball/mumbai/monday-dupr-nite-1412",
+    "registrationNote": "Open Monday DUPR Nite 14.12 in the BASCH app to enter.",
+    "checkedOn": "2026-12-09"
+  },
+  {
+    "id": "vptta-weekend-christmas-special-2026",
+    "title": "VPTTA Weekend Christmas Special",
+    "sport": "Table Tennis",
+    "type": "Tournament",
+    "area": "Borivali",
+    "date": "2026-12-19",
+    "endDate": "2026-12-20",
+    "timeNote": "12 noon to 5 pm IST as listed by BASCH.",
+    "venue": "Vaibhav Pawar Table Tennis Academy, Rodrigues Compound, Holy Cross Road, near Bombay YMCA Grounds, IC Colony, Borivali West, Mumbai 400103",
+    "host": "Vaibhav Pawar Table Tennis Academy",
+    "eligibility": "Open men’s singles. Minimum age and rating requirements not published.",
+    "level": "Open men’s singles",
+    "priceLabel": "₹200",
+    "priceNote": "₹200 per player for the singles division.",
+    "description": "VPTTA’s pre-Christmas table tennis tournament uses round-robin play with best-of-three matches and 11-point games.",
+    "categories": [
+      {
+        "name": "Open men’s singles",
+        "fee": "₹200 per player",
+        "notes": "Round robin, best of three 11-point games."
+      }
+    ],
+    "deadline": "2026-12-18",
+    "deadlineLabel": "18 December 2026 (closing time not published)",
+    "sourceName": "VPTTA tournament page on BASCH",
+    "sourceUrl": "https://basch.in/tournaments/table-tennis/mumbai/weekend-christmas-special",
+    "registrationUrl": "https://basch.in/tournaments/table-tennis/mumbai/weekend-christmas-special",
+    "registrationNote": "Open the tournament in the BASCH app to enter men’s singles.",
+    "checkedOn": "2026-12-09"
+  },
+  {
+    "id": "amateur-olympia-india-bodybuilding-2026",
+    "title": "NPC Worldwide Amateur Olympia India",
+    "sport": "Bodybuilding",
+    "type": "Tournament",
+    "area": "Goregaon",
+    "date": "2026-12-18",
+    "endDate": "2026-12-20",
+    "timeNote": "Confirm reporting time with the organizer",
+    "venue": "Bombay Exhibition Centre, Nesco Center, Goregaon East, Mumbai",
+    "host": "Amateur Olympia India · Sheru Classic and IHFF",
+    "eligibility": "Eligible amateur athletes aged 18 or older with the required member number and IFBB Professional League pro-qualifier credentials. Athletes aged 18 or 19 must show proof of age.",
+    "level": "NPC Worldwide pro qualifier",
+    "priceLabel": "See organizer",
+    "priceNote": "Entry fee not published on the public athlete form.",
+    "description": "An IFBB Professional League pro qualifier with four men’s and six women’s categories.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Amateur Olympia India",
+    "sourceUrl": "https://www.amateurolympiaindia.org/index.php",
+    "registrationUrl": "https://www.muscleware.com/contests/2026-INDOLYMAM-PROQ/register",
+    "registrationNote": "Use the athlete registration form and check the qualification requirements for the selected class.",
+    "checkedOn": "2026-12-09",
+    "categories": [
+      {
+        "name": "Men’s Bodybuilding",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Men’s Classic Physique",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Men’s Physique",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Men’s Wheelchair Amateur",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Bikini",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Wellness",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Figure",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Physique",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Fitness",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Fit Model",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      }
+    ]
+  },
+  {
     "id": "basch-table-tennis-powai-2026",
     "title": "BASCH Table Tennis Tournament",
     "sport": "Table Tennis",
