@@ -21,7 +21,7 @@ test('service requests validate known services and preserve a bounded actionable
 test('organizer shell escapes account names and isolates contextual navigation',()=>{
  const html=workspaceFrame('<p>Owned content</p>',{session:{organizer:{name:'<img src=x onerror=alert(1)>'}},events:[]});
  assert.ok(!html.includes('<img src=x'));assert.ok(html.includes('&lt;img'));
- assert.match(html, /wordmark-sand-clay\.webp/);
+ assert.match(html, /wordmark-sand\.svg/);
  assert.ok(html.includes('aria-label="Organizer navigation"'));assert.ok(html.includes('Mobile organizer navigation'));
  assert.ok(!html.includes('sidebar'));assert.ok(!html.includes('LOCAL DEMO'));
 });

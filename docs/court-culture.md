@@ -21,13 +21,13 @@ The supplied icon archive has six colourways: Heritage, Dark Athletic, Terracott
 
 | Asset | Source | Usage |
 | --- | --- | --- |
-| `wordmark-ink.webp` | Mercury Winged Wordmark | Light navigation, account information and the sand or clay poster |
-| `wordmark-sand-clay.webp` | Mercury with Clay Wings | Footer, sign-in, organizer header and ink poster |
-| `wordmark-share.png` | Ink wordmark, PNG encoding | Server-rendered 1200 × 630 Open Graph and Twitter card |
+| `wordmark-ink.svg` | Court Culture wordmark ZIP, transparent Ink | Light navigation, account information and the sand or clay poster |
+| `wordmark-sand.svg` | Court Culture wordmark ZIP, transparent Sand | Footer, sign-in, organizer header and ink poster |
+| `wordmark-social.png` | Court Culture wordmark ZIP, transparent Ink PNG resized for preview | Server-rendered 1200 × 630 Open Graph and Twitter card |
 | `favicon.svg`, `apple-touch-icon.png`, `/favicon.ico` | Heritage | Browser and device icons |
 | `symbol-ink.svg`, `symbol-sand.svg`, `symbol-clay.svg` | Transparent archive masters | Loading, empty states, then promotional and cover artwork according to contrast |
 
-The two supplied wordmark WebPs have opaque colour backgrounds. The website versions remove those backgrounds and preserve the letter and wing shapes through raster extraction, transparent edges and a uniform resize. Give the wordmark clear space, keep its intrinsic aspect ratio, and use a home-link accessible name when it functions as navigation. State and cover symbols are decorative when adjacent text carries their meaning. The winged ball is the compact mark supplied in this brief.
+Use the supplied transparent SVGs as-is. Give the wordmark clear space, keep its intrinsic aspect ratio, and use a home-link accessible name when it functions as navigation. State and cover symbols are decorative when adjacent text carries their meaning. The winged ball is the compact mark supplied in this brief.
 
 Approved organizer images take precedence on listing covers. Existing illustrative sports photos keep their disclosure and licensing context. Generic covers use court markings without implying event photography, confirmed registration or inventory.
 

@@ -1,8 +1,8 @@
 const asset = (name) => '/assets/brand/' + name;
 
 export const brand = Object.freeze({
-  wordmark: Object.freeze({ src: asset('wordmark-ink.webp'), width: 900, height: 180 }),
-  inverseWordmark: Object.freeze({ src: asset('wordmark-sand-clay.webp'), width: 900, height: 186 }),
+  wordmark: Object.freeze({ src: asset('wordmark-ink.svg'), width: 1848, height: 420 }),
+  inverseWordmark: Object.freeze({ src: asset('wordmark-sand.svg'), width: 1848, height: 420 }),
   symbol: asset('symbol-ink.svg'),
   inverseSymbol: asset('symbol-sand.svg'),
   icon: asset('favicon.svg'),
