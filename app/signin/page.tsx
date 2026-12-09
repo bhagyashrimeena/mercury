@@ -10,6 +10,7 @@ import { EMAIL_PENDING_COOKIE } from '../../lib/email-auth';
 import { requestEmailCode, verifyEmailCode } from './email-actions';
 import { getDatabase } from '../../db/vercel';
 import { recordMetric } from '../../server/metrics.js';
+import { brand } from '../../public/brand.js';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Sign in — Mercury', description: 'Sign in to Mercury to save games and manage free bookings.' };
@@ -71,7 +72,7 @@ export default async function SignIn({ searchParams }: { searchParams: Promise<S
       <div className="signin-layout">
         <section className="signin-intro">
           <Link href="/" className="signin-brand" aria-label="Mercury home">
-            <Image src="/assets/mercury-wordmark.png" alt="" width={180} height={64} priority />
+            <Image {...brand.inverseWordmark} alt="" preload unoptimized />
           </Link>
           <p className="eyebrow">MUMBAI, IN PLAY</p>
           <h1>Keep your next game <em>close.</em></h1>

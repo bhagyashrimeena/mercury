@@ -1,3 +1,4 @@
+import { brandSymbol, brandWordmark } from './brand.js';
 import { servicesView, bindServices } from './organizer-services.js';
 export { ORGANIZER_SERVICES, serviceRequestMessage } from './organizer-services.js';
 // Website-first organizer workspace. All event/participant/request records come
@@ -9,7 +10,7 @@ const link = (label, url, kind = '') => `<a class="ow-btn ${kind}" href="${E(url
 const status = value => `<span class="ow-pill ${['published','confirmed','checked_in','resolved'].includes(value) ? 'green' : value === 'cancelled' ? 'red' : ''}">${E(String(value || 'draft').replaceAll('_',' '))}</span>`;
 const heading = (kicker, title, sub = '', actions = '') => `<div class="ow-page-heading"><div><p class="ow-eyebrow">${E(kicker)}</p><h1>${E(title)}</h1>${sub ? `<p class="ow-subtitle">${E(sub)}</p>` : ''}</div><div class="ow-actions">${actions}</div></div>`;
 const note = text => `<div class="ow-notice">${text}</div>`;
-const empty = (title, text, action = '') => `<div class="ow-empty"><span aria-hidden="true">✳</span><h2>${E(title)}</h2><p>${E(text)}</p>${action}</div>`;
+const empty = (title, text, action = '') => `<div class="ow-empty">${brandSymbol()}<h2>${E(title)}</h2><p>${E(text)}</p>${action}</div>`;
 const date = event => event.date ? new Date(event.date + 'T12:00:00+05:30').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'}) : 'Date to be set';
 export function eventStatus(event, now = Date.now()) { return event.status === 'published' && Number(event.startsAt) <= now ? 'completed' : event.status; }
 export function filterOrganizerEvents(events, query = '', state = 'all', sport = '') {
@@ -28,7 +29,7 @@ export function workspaceHeader({session, tab = 'home'}) {
   const name = org?.name || 'Your organizer account';
   const initials = name.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
   const nav = [['Home','home'],['My events','events'],['Services','services'],['My requests','requests']].map(([label,key])=>menuLink(label,href(key),tab===key)).join('')+menuLink('Explore ↗','/explore',false);
-  return `<header class="ow-header"><div class="ow-header-inner"><a class="ow-brand" href="/host" aria-label="Mercury organizer home"><span class="ow-brand-mark">M</span><span>MERCURY<small>FOR ORGANIZERS</small></span></a><nav class="ow-desktop-nav" aria-label="Organizer navigation">${nav}</nav><div class="ow-header-actions">${link('+ Create event','/host/new','lime')}<details class="ow-profile"><summary aria-label="Organization and account options"><span>${E(initials)}</span>⌄</summary><div class="ow-profile-panel"><b>${E(name)}</b>${link('Organization settings','/host/settings')}${link('Your account','/account')}${link('Help & support','/support')}</div></details></div></div><nav class="ow-mobile-nav" aria-label="Mobile organizer navigation">${nav}</nav></header>`;
+  return `<header class="ow-header"><div class="ow-header-inner"><a class="ow-brand" href="/host" aria-label="Mercury organizer home">${brandWordmark({ inverse: true })}<small>FOR ORGANIZERS</small></a><nav class="ow-desktop-nav" aria-label="Organizer navigation">${nav}</nav><div class="ow-header-actions">${link('+ Create event','/host/new','lime')}<details class="ow-profile"><summary aria-label="Organization and account options"><span>${E(initials)}</span>⌄</summary><div class="ow-profile-panel"><b>${E(name)}</b>${link('Organization settings','/host/settings')}${link('Your account','/account')}${link('Help & support','/support')}</div></details></div></div><nav class="ow-mobile-nav" aria-label="Mobile organizer navigation">${nav}</nav></header>`;
 }
 export function eventContext(event, events, active = 'overview') {
   if (!event) return '';
@@ -45,7 +46,7 @@ export function bindEventSwitch(root, go, tab = 'overview') {
 }
 export function organizerSignIn(session) {
   const account='/account?return_to='+encodeURIComponent(location.pathname+location.search);
-  return `<div class="ow-auth"><div><a class="ow-brand" href="/for-organizers"><span class="ow-brand-mark">M</span><span>MERCURY<small>FOR ORGANIZERS</small></span></a><div><p class="ow-eyebrow">FOR THE PEOPLE WHO MAKE SPORT HAPPEN</p><h1>YOUR GAME.<br><em>YOUR STAGE.</em></h1><p>Create an event, welcome your players and bring your community together.</p></div>${link('← Back to Mercury','/')}</div><section><div><p class="ow-eyebrow">ORGANIZER WORKSPACE</p><h2>${session?.user?'Finish setting up your account.':'Welcome back to Mercury.'}</h2><p>Use your Mercury account to manage your events and participants.</p>${link(session?.user?'Complete account setup ↗':'Sign in to continue ↗',account,'primary')}<p class="ow-fine">Already accepting registrations elsewhere?</p>${link('Submit your existing event link ↗','/list-event')}</div></section></div>`;
+  return `<div class="ow-auth"><div><a class="ow-brand" href="/for-organizers" aria-label="Mercury for organizers">${brandWordmark({ inverse: true })}<small>FOR ORGANIZERS</small></a><div><p class="ow-eyebrow">FOR THE PEOPLE WHO MAKE SPORT HAPPEN</p><h1>YOUR GAME.<br><em>YOUR STAGE.</em></h1><p>Create an event, welcome your players and bring your community together.</p></div>${link('← Back to Mercury','/')}</div><section><div><p class="ow-eyebrow">ORGANIZER WORKSPACE</p><h2>${session?.user?'Finish setting up your account.':'Welcome back to Mercury.'}</h2><p>Use your Mercury account to manage your events and participants.</p>${link(session?.user?'Complete account setup ↗':'Sign in to continue ↗',account,'primary')}<p class="ow-fine">Already accepting registrations elsewhere?</p>${link('Submit your existing event link ↗','/list-event')}</div></section></div>`;
 }
 function eventCard(e) {
   return `<article class="ow-event-card"><div class="ow-event-cover"><p>${E(e.sport)} / ${E(e.type || e.draft?.format || 'Sport')}</p><h2>${E(e.title)}</h2></div><div class="ow-event-body">${status(eventStatus(e))}<p>${E(date(e))} · ${E(e.time)} IST</p><p>${E(e.venue)} · ${E(e.area)}</p><div class="ow-card-bottom"><b>${E(e.registered)} / ${E(e.capacity)} players</b>${link('Manage ↗',href('overview',e.id),'primary')}</div></div></article>`;

@@ -1,7 +1,9 @@
+import { brandWordmark } from '../public/brand.js';
+
 export const shell = `
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
-    <a href="/" class="brand" aria-label="Mercury home"><img src="/assets/mercury-wordmark.png" alt="" width="154" height="55"></a>
+    <a href="/" class="brand" aria-label="Mercury home">${brandWordmark()}</a>
     <nav aria-label="Main navigation">
       <a href="/explore" data-nav="explore">Explore</a>
       <a href="/my-games" data-nav="my-games">My games</a>
@@ -18,7 +20,7 @@ export const shell = `
   <dialog id="action-sheet" aria-labelledby="sheet-title"></dialog>
   <main id="main" tabindex="-1">__SERVER_CONTENT__</main>
   <footer>
-    <a href="/" class="brand" aria-label="Mercury home"><img src="/assets/mercury-wordmark.png" alt="" width="136" height="49" loading="lazy"></a>
+    <a href="/" class="brand" aria-label="Mercury home">${brandWordmark({ lazy: true })}</a>
     <p>More playing. Less planning.</p>
     <div>
       <a href="/about">About</a>

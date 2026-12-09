@@ -2682,6 +2682,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 [aria-invalid="true"]{border-color:#9b3838!important;box-shadow:0 0 0 2px #f7d9d2}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+.mercury-symbol{width:38px;height:auto;vertical-align:middle}
+
 /* Sign-in is a full page so it still works before the client app loads. */
 .signin-page{min-height:100dvh;display:grid;place-items:center;padding:28px;background:var(--chalk)}
 .signin-layout{width:min(100%,1040px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:white;border:1px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px #10131a0d}
