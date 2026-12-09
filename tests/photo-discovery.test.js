@@ -58,7 +58,9 @@ test('featured listings use the same accurately labeled cover on cards and detai
   for (const [id, asset, label] of [
     ['goodbye-2pad-mumbai-2026', 'speedcubing', 'Illustrative photo'],
     ['khasdar-khel-mahotsav-mumbai-2026-27', 'khasdar-khel-mahotsav', 'Official event artwork'],
-    ['trigon-2-sports-2026', 'trigon-2', 'Official festival artwork']
+    ['trigon-2-sports-2026', 'trigon-2', 'Official festival artwork'],
+    ['basch-table-tennis-powai-2026', 'basch-table-tennis', 'Official event artwork'],
+    ['odd-cup-pickleball-churchgate-2026', 'oceans-edge-pickleball', 'Venue photo']
   ]) {
     const event = listings.find(listing => listing.id === id);
     for (const render of [listingCard, listingHero]) {

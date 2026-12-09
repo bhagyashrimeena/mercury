@@ -57,6 +57,18 @@ const FEATURED_COVERS = new Map([
     alt: 'Rajasthani Sammelan Education Trust’s Trigon 2.0 2026 wordmark',
     label: 'Official festival artwork',
     width: 850, height: 258, fit: 'wordmark'
+  }],
+  ['basch-table-tennis-powai-2026', {
+    src: '/assets/event-covers/basch-table-tennis.webp',
+    alt: 'BASCH Table Tennis Tournament poster for 13 December at Pawar Public School',
+    label: 'Official event artwork',
+    width: 1024, height: 576, fit: 'poster'
+  }],
+  ['odd-cup-pickleball-churchgate-2026', {
+    src: '/assets/event-covers/oceans-edge-pickleball.webp',
+    alt: 'Indoor pickleball courts at Ocean’s Edge Pickleball Club, Jai Hind College',
+    label: 'Venue photo',
+    width: 922, height: 519, fit: 'photo'
   }]
 ]);
 

@@ -52,3 +52,5 @@ These exact event IDs share the same image on Home, Explore and listing details.
 | Goodbye 2Pad Mumbai 2026 | Illustrative photo | [Tima Miroshnichenko / Pexels](https://www.pexels.com/photo/photo-of-a-person-s-hands-holding-a-solved-rubik-s-cube-6254929/). The [official WCA listing](https://www.worldcubeassociation.org/competitions/Goodbye2PadMumbai2026) did not provide verifiable event artwork. |
 | Khasdar Khel Mahotsav 2026–27 | Official event artwork | [Festival website's share image](https://ravindrawaikar.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-12.53.06-PM.jpeg) |
 | Trigon 2.0 Sports Tournaments | Official festival artwork | [Trigon 2.0's homepage title graphic](https://trigon.org.in/cdn/shop/t/53/assets/trigon-logo-about.webp?v=83589035527156371231795852949) |
+| BASCH Table Tennis Tournament | Official event artwork | [BASCH's event listing](https://basch.in/tournaments/table-tennis/mumbai/basch-table-tennis-tournament) |
+| The ODD Cup | Venue photo | [Ocean's Edge Pickleball Club's gallery on Hudle](https://hudle.in/venues/oceans-edge-pickleball-club-jai-hind-college/677644). The photo shows the Jai Hind College venue. |
