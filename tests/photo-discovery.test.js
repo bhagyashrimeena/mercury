@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sportPhoto, shortPrice } from '../public/sport-media.js';
-import { listingCard } from '../public/discovery.js';
+import { listingCard, listingHero } from '../public/discovery.js';
 import { filterLineup, sortForDiscovery } from '../public/explore.js';
 import { listings, listingStatus } from '../public/catalogue.js';
 
@@ -52,6 +52,34 @@ test('each listing uses one event-details action, not an unconfirmed direct regi
   assert.doesNotMatch(html, /data-outbound=/);
   assert.match(html, /Student entry/);
   assert.match(html, /\/listing\/nirmal-bang-malad-walkathon-2026/);
+});
+
+test('featured listings use the same accurately labeled cover on cards and details', () => {
+  for (const [id, asset, label] of [
+    ['goodbye-2pad-mumbai-2026', 'speedcubing', 'Illustrative photo'],
+    ['khasdar-khel-mahotsav-mumbai-2026-27', 'khasdar-khel-mahotsav', 'Official event artwork'],
+    ['trigon-2-sports-2026', 'trigon-2', 'Official festival artwork']
+  ]) {
+    const event = listings.find(listing => listing.id === id);
+    for (const render of [listingCard, listingHero]) {
+      const html = render(event);
+      assert.ok(html.includes('/assets/event-covers/' + asset + '.webp'), id);
+      assert.ok(html.includes('>' + label + '</span>'), id);
+    }
+  }
+});
+
+test('a reviewed organizer upload takes precedence over a curated listing cover', () => {
+  const event = listings.find(listing => listing.id === 'goodbye-2pad-mumbai-2026');
+  const html = listingCard({
+    ...event,
+    approvedCover: {
+      url: 'https://demo.supabase.co/storage/v1/object/public/event-media/official.jpg',
+      reviewed: true
+    }
+  });
+  assert.match(html, /event-media\/official\.jpg/);
+  assert.doesNotMatch(html, /speedcubing\.webp/);
 });
 
 test('This weekend, Free, INR fee ceilings and chronology work without inventing availability', () => {
