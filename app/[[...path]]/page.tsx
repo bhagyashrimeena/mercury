@@ -1,4 +1,5 @@
 import { aboutMarkup } from '../../public/in-play.js';
+import { brandSymbol } from '../../public/brand.js';
 import { siteOrigin, publicLaunch } from '../../lib/site-config';
 import { findListing, listingDate, listingStatus } from '../../public/catalogue.js';
 import { discoveryFallback, listingFallback } from '../server-fallback';
@@ -105,7 +106,7 @@ export default async function Page({ params }: Props) {
             ? howItWorksMarkup()
             : path.length === 0 || path[0] === 'explore'
               ? await discoveryFallback(path[0] === 'explore' ? 'explore' : 'home')
-        : '<section class="page-width page-intro"><p class="eyebrow blue">MERCURY</p><h1>Your next game starts here.</h1><p role="status">Loading your page…</p><noscript>JavaScript is needed to manage your account and bookings.</noscript></section>';
+        : `<section class="page-width page-intro">${brandSymbol()}<h1>Your next game starts here.</h1><p role="status">Loading your page…</p><noscript>JavaScript is needed to manage your account and bookings.</noscript></section>`;
   const routePath = '/' + path.join('/');
   const markedFallback = `<div data-server-path="${esc(routePath)}">${fallback}</div>`;
   return <><div dangerouslySetInnerHTML={{ __html: shell.replace('__SERVER_CONTENT__', markedFallback) }}/><Script src="/app.js" type="module" strategy="afterInteractive"/></>;
