@@ -953,5 +953,48 @@ export const listings = [
     "registrationUrl": "https://www.district.in/events/mercedes-benz-indian-padel-tour-grand-slam-130-mumbai-edition-jan7-2027-buy-tickets",
     "registrationNote": "Use the District participant booking and choose your team’s category.",
     "checkedOn": "2026-12-05"
+  },
+  {
+    "id": "sail-india-yai-senior-nationals-2027",
+    "title": "Sail India 2027 · YAI Senior National Championship",
+    "sport": "Sailing",
+    "type": "Tournament",
+    "area": "South Mumbai",
+    "date": "2027-01-27",
+    "endDate": "2027-02-02",
+    "timeNote": "Check the Notice of Race for measurement and racing schedules. The official notice board carries updates.",
+    "venue": "Girgaon Chowpatty, Marine Drive, Mumbai 400004. Racing is off Raj Bhavan.",
+    "host": "Army Yachting Node, Mumbai · Yachting Association of India",
+    "eligibility": "YAI membership or club affiliation as specified in the Notice of Race. The entry form requires a club stamp and signature. Bring a class-legal boat and proof of membership. One event per sailor. Under-18 sailors must submit parental consent.",
+    "level": "National championship and non-ranking classes",
+    "priceLabel": "Free–₹20,000",
+    "priceNote": "Standard entry per boat: free for Optimist and Wing Foil, ₹10,000 for a one-person boat and ₹20,000 for a two-person boat. Women’s classes receive a 50% standard-fee concession. Late rates are ₹12,000 per one-person boat, ₹24,000 per two-person boat and ₹2,000 per Optimist or Wing Foil entry. Support staff and team leaders pay ₹5,000 per person, or ₹7,000 late.",
+    "description": "A fleet-racing regatta at Girgaon Chowpatty with men’s, women’s, mixed and non-ranking classes.",
+    "categories": [
+      {
+        "name": "Men",
+        "notes": "49er, iQFOiL, ILCA 7 and Formula Kite."
+      },
+      {
+        "name": "Women",
+        "notes": "49er FX, iQFOiL, ILCA 6 and Formula Kite."
+      },
+      {
+        "name": "Mixed",
+        "notes": "470 and NACRA 17."
+      },
+      {
+        "name": "Non-ranking",
+        "fee": "Free standard entry",
+        "notes": "Optimist and Wing Foil. The Notice of Race lists ₹2,000 for a late entry."
+      }
+    ],
+    "deadline": "2027-01-09",
+    "deadlineLabel": "9 Jan 2027",
+    "sourceName": "Yachting Association of India · Notice of Race",
+    "sourceUrl": "https://www.yai.org.in/news/other-news/item/274-notice-of-race-for-the-sail-india-2027-yai-senior-nationals-2027-scheduled-from-27-jan-02-feb-2027-at-girgaon-chowpatty-mumbai.html",
+    "registrationUrl": "https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf",
+    "registrationNote": "Complete Addendum A and send it to the Army Yachting Node at the email published in section 4.2. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January.",
+    "checkedOn": "2026-12-09"
   }
 ];
