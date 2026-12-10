@@ -1,37 +1,6 @@
 // Reviewed event records. Update with scripts/import-listings.mjs.
 export const listings = [
   {
-    "id": "architects-avengers-series-s4-mumbai-2026",
-    "title": "Architects Avengers Series · Season 4",
-    "sport": "Cricket",
-    "type": "League",
-    "area": "Across Mumbai",
-    "date": "2026-12-11",
-    "endDate": "2026-12-20",
-    "timeNote": "Match days are 11–13 and 19–20 December from 8 am IST. No matches are listed for 14–18 December.",
-    "venue": "Air India Ground, Kalina, Santacruz East (11–13 Dec) and BPCL Ground, Chembur (19–20 Dec), Mumbai",
-    "host": "The Avengers League",
-    "eligibility": "Individual applications for the open team pool. The series is for the architecture, design and allied industry community. The form requires a minimum age of 10. Teams are assigned by the organizer.",
-    "level": "Open team pool",
-    "priceLabel": "₹3,000",
-    "priceNote": "Per individual player application.",
-    "description": "Five competition days for the fourth Architects Avengers cricket series, with group play and playoffs.",
-    "categories": [
-      {
-        "name": "Open team player pool",
-        "fee": "₹3,000 per individual application",
-        "notes": "The organizer uses a player auction to assign teams."
-      }
-    ],
-    "deadline": null,
-    "deadlineLabel": "Not published",
-    "sourceName": "The Avengers League · Season 4",
-    "sourceUrl": "https://www.avengersallstars.com/leagues/architects-avengers",
-    "registrationUrl": "https://www.avengersallstars.com/register?league=architects-avengers",
-    "registrationNote": "The organizer lists Season 4 as open. The form places applicants in the open team pool and the published auction date was tentative. Confirm team placement with the league before paying.",
-    "checkedOn": "2026-12-10"
-  },
-  {
     "id": "bombay-gymkhana-state-2026",
     "title": "Bombay Gymkhana Maharashtra Open State Badminton Tournament",
     "sport": "Badminton",
@@ -894,6 +863,37 @@ export const listings = [
         "notes": "Check the athlete form for class options and qualification requirements."
       }
     ]
+  },
+  {
+    "id": "architects-avengers-series-s4-mumbai-2026",
+    "title": "Architects Avengers Series · Season 4",
+    "sport": "Cricket",
+    "type": "League",
+    "area": "Across Mumbai",
+    "date": "2026-12-11",
+    "endDate": "2026-12-20",
+    "timeNote": "Match days are 11–13 and 19–20 December from 8 am IST. No matches are listed for 14–18 December.",
+    "venue": "Air India Ground, Kalina, Santacruz East (11–13 Dec) and BPCL Ground, Chembur (19–20 Dec), Mumbai",
+    "host": "The Avengers League",
+    "eligibility": "Individual applications for the open team pool. The series is for the architecture, design and allied industry community. The form requires a minimum age of 10. Teams are assigned by the organizer.",
+    "level": "Open team pool",
+    "priceLabel": "₹3,000",
+    "priceNote": "Per individual player application.",
+    "description": "Five competition days for the fourth Architects Avengers cricket series, with group play and playoffs.",
+    "categories": [
+      {
+        "name": "Open team player pool",
+        "fee": "₹3,000 per individual application",
+        "notes": "The organizer uses a player auction to assign teams."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "The Avengers League · Season 4",
+    "sourceUrl": "https://www.avengersallstars.com/leagues/architects-avengers",
+    "registrationUrl": "https://www.avengersallstars.com/register?league=architects-avengers",
+    "registrationNote": "The organizer lists Season 4 as open. The form places applicants in the open team pool and the published auction date was tentative. Confirm team placement with the league before paying.",
+    "checkedOn": "2026-12-10"
   },
   {
     "id": "basch-table-tennis-powai-2026",
