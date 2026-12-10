@@ -875,7 +875,7 @@ export const listings = [
     "timeNote": "Match days are 11–13 and 19–20 December from 8 am IST. No matches are listed for 14–18 December.",
     "venue": "Air India Ground, Kalina, Santacruz East (11–13 Dec) and BPCL Ground, Chembur (19–20 Dec), Mumbai",
     "host": "The Avengers League",
-    "eligibility": "Individual applications for the open team pool. The series is for the architecture, design and allied industry community. The form requires a minimum age of 10. Teams are assigned by the organizer.",
+    "eligibility": "The registration form accepts architects, associate architects, interior designers and associate interior designers, as professionals or students aged 10 or older. Enter as an individual in the open team pool. The organizer assigns teams.",
     "level": "Open team pool",
     "priceLabel": "₹3,000",
     "priceNote": "Per individual player application.",
