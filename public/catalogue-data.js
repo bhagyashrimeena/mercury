@@ -1134,5 +1134,47 @@ export const listings = [
     "registrationUrl": "https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf",
     "registrationNote": "Complete Addendum A and send it to the Army Yachting Node at the email published in section 4.2. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January.",
     "checkedOn": "2026-12-09"
+  },
+  {
+    "id": "last-one-standing-mumbai-2026",
+    "title": "Last One Standing · Mumbai 2026",
+    "sport": "Fitness",
+    "type": "Tournament",
+    "area": "Goregaon",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "timeNote": "Start time not published.",
+    "venue": "Hall 4, Bombay Exhibition Centre, NESCO, Goregaon East, Mumbai",
+    "host": "Jerai Fitness",
+    "eligibility": "Medically fit adults aged 18 and older. Open to beginners and experienced athletes. Men’s singles below and above age 30 and women’s singles below and above age 25. The organizer does not specify where athletes aged exactly 30 or 25 are placed.",
+    "level": "Open, age divisions",
+    "priceLabel": "₹2,999",
+    "priceNote": "Per athlete, including GST.",
+    "description": "The inaugural strength and endurance championship from Jerai Fitness. Individual athletes compete in six scored stations.",
+    "categories": [
+      {
+        "name": "Men’s singles · Below 30",
+        "fee": "₹2,999 per athlete"
+      },
+      {
+        "name": "Men’s singles · Above 30",
+        "fee": "₹2,999 per athlete"
+      },
+      {
+        "name": "Women’s singles · Below 25",
+        "fee": "₹2,999 per athlete"
+      },
+      {
+        "name": "Women’s singles · Above 25",
+        "fee": "₹2,999 per athlete"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Jerai Fitness · Last One Standing",
+    "sourceUrl": "https://lastonestanding.in/",
+    "registrationUrl": "https://lastonestanding.in/",
+    "registrationNote": "Select Register Now on the official page to open the athlete form. The organizer lists 100 entries and requires an ID and participant photo.",
+    "checkedOn": "2026-12-10"
   }
 ];
