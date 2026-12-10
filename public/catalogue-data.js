@@ -1134,5 +1134,102 @@ export const listings = [
     "registrationUrl": "https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf",
     "registrationNote": "Complete Addendum A and send it to the Army Yachting Node at the email published in section 4.2. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January.",
     "checkedOn": "2026-12-09"
+  },
+  {
+    "id": "saquib-rizvi-cancer-awareness-marathon-2026",
+    "title": "Saquib Rizvi Memorial Cancer Awareness Marathon",
+    "sport": "Running",
+    "type": "Race",
+    "area": "BKC",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "Event window 5–10:30 am IST. Confirm the reporting time for your category with the organizer.",
+    "venue": "Parinee Ground, near ONGC, Bandra Kurla Complex, Mumbai",
+    "host": "Rizvi Group’s Rumi Care · Help Yourself Foundation",
+    "eligibility": "Individual entries for the 21 km half marathon, timed 10 km and 5 km, and the 3 km fun run, walk and wheelchair race. Minimum ages are not published.",
+    "level": "Multiple distances",
+    "priceLabel": "₹750–2,100",
+    "priceNote": "Per participant: ₹750 for 3 km, ₹950 for 5 km, ₹1,100 for 10 km and ₹2,100 for 21 km.",
+    "description": "The eighth edition of the cancer awareness race, with four distances and a 3 km wheelchair option.",
+    "categories": [
+      {
+        "name": "3 km fun run, walk and wheelchair race",
+        "fee": "₹750 per participant",
+        "notes": "KonfHub shows availability until 8 am IST on 27 December."
+      },
+      {
+        "name": "5 km timed",
+        "fee": "₹950 per participant",
+        "notes": "KonfHub shows availability until 10:30 am IST on 27 December."
+      },
+      {
+        "name": "10 km timed",
+        "fee": "₹1,100 per participant",
+        "notes": "KonfHub shows availability until 10:30 am IST on 27 December."
+      },
+      {
+        "name": "21 km half marathon",
+        "fee": "₹2,100 per participant",
+        "notes": "KonfHub shows availability until 10:30 am IST on 27 December."
+      }
+    ],
+    "deadline": "2026-12-27T08:00:00+05:30",
+    "deadlineLabel": "27 Dec, 8 am or 10:30 am IST by category",
+    "sourceName": "Rizvi Mumbai Marathon · 2026 organizer announcement",
+    "sourceUrl": "https://rizvimumbaimarathon.com/marathon-2026.html",
+    "registrationUrl": "https://konfhub.com/saquib-rizvi-memorial-cancer-awareness-marathon",
+    "registrationNote": "Use the organizer’s KonfHub page and choose a distance. The displayed ticket sale times extend into race day. Confirm your start and bib collection times and register before reporting.",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "id": "run2cure-ghatkopar-marathon-2027",
+    "title": "Run2Cure Ghatkopar Marathon · 6th Edition",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "Starts in IST: 21 km at 5:30 am, 10 km at 6 am, 5 km at 6:20 am, 3 km at 6:45 am and 1 km at 7 am.",
+    "venue": "General Arunkumar Vaidya Ground, Pant Nagar, Ghatkopar East, Mumbai 400075",
+    "host": "JITO Ghatkopar · Samruddhi",
+    "eligibility": "Public individual entries. Timed half marathon, 10 km and 5 km, and untimed 3 km fun run and 1 km cause carnival. Age limits by distance are not published.",
+    "level": "Multiple distances",
+    "priceLabel": "₹240–1,200",
+    "priceNote": "Per participant, tax included on the IndiaRunning form when checked: 1 km ₹240, 3 km ₹400, 5 km ₹720, 10 km ₹960, half marathon ₹1,200. The organizer labels these early-bird prices.",
+    "description": "A race supporting a tree-planting drive, with a common start and finish in Pant Nagar.",
+    "categories": [
+      {
+        "name": "1 km Cause Carnival",
+        "fee": "₹240 per participant",
+        "notes": "Untimed."
+      },
+      {
+        "name": "3 km Fun Run",
+        "fee": "₹400 per participant",
+        "notes": "Untimed."
+      },
+      {
+        "name": "5 km",
+        "fee": "₹720 per participant",
+        "notes": "Timed."
+      },
+      {
+        "name": "10 km",
+        "fee": "₹960 per participant",
+        "notes": "Timed."
+      },
+      {
+        "name": "21 km Half Marathon",
+        "fee": "₹1,200 per participant",
+        "notes": "Timed."
+      }
+    ],
+    "deadline": "2027-01-30",
+    "deadlineLabel": "30 Jan 2027",
+    "sourceName": "JITO Ghatkopar · Run To Cure",
+    "sourceUrl": "https://jitoghatkopar.org/runtocure/",
+    "registrationUrl": "https://registrations.indiarunning.com/run2cure_ghatkopar_marathon_2027_49516",
+    "registrationNote": "Choose your distance on IndiaRunning. Its Endorfin listing publishes 30 January as the booking close date. A closing time is not published.",
+    "checkedOn": "2026-12-10"
   }
 ];
