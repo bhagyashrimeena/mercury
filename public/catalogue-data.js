@@ -865,6 +865,37 @@ export const listings = [
     ]
   },
   {
+    "id": "architects-avengers-series-s4-mumbai-2026",
+    "title": "Architects Avengers Series · Season 4",
+    "sport": "Cricket",
+    "type": "League",
+    "area": "Across Mumbai",
+    "date": "2026-12-11",
+    "endDate": "2026-12-20",
+    "timeNote": "Match days are 11–13 and 19–20 December from 8 am IST. No matches are listed for 14–18 December.",
+    "venue": "Air India Ground, Kalina, Santacruz East (11–13 Dec) and BPCL Ground, Chembur (19–20 Dec), Mumbai",
+    "host": "The Avengers League",
+    "eligibility": "The registration form accepts architects, associate architects, interior designers and associate interior designers, as professionals or students aged 10 or older. Enter as an individual in the open team pool. The organizer assigns teams.",
+    "level": "Open team pool",
+    "priceLabel": "₹3,000",
+    "priceNote": "Per individual player application.",
+    "description": "Five competition days for the fourth Architects Avengers cricket series, with group play and playoffs.",
+    "categories": [
+      {
+        "name": "Open team player pool",
+        "fee": "₹3,000 per individual application",
+        "notes": "The organizer uses a player auction to assign teams."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "The Avengers League · Season 4",
+    "sourceUrl": "https://www.avengersallstars.com/leagues/architects-avengers",
+    "registrationUrl": "https://www.avengersallstars.com/register?league=architects-avengers",
+    "registrationNote": "The organizer lists Season 4 as open. The form places applicants in the open team pool and the published auction date was tentative. Confirm team placement with the league before paying.",
+    "checkedOn": "2026-12-10"
+  },
+  {
     "id": "basch-table-tennis-powai-2026",
     "title": "BASCH Table Tennis Tournament",
     "sport": "Table Tennis",
