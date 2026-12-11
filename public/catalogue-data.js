@@ -1252,7 +1252,7 @@ export const listings = [
     "endDate": "2026-12-23",
     "timeNote": "8–11 pm IST.",
     "venue": "Phoenix HSBC Racquet Club, Senapati Bapat Marg, Lower Parel, Mumbai",
-    "host": "Hudle",
+    "host": "Hudle · Rishikesh",
     "eligibility": "Gender-neutral doubles teams. Beginner DUPR below 3.5 and intermediate below 3.8. Hudle checks ratings one day before the event. Minimum age not published.",
     "level": "Beginner and intermediate",
     "priceLabel": "₹1,299–1,599",
