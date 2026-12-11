@@ -755,5 +755,113 @@ export const listings = [
     "registrationUrl": "https://circlechess.com/registration?id=64713",
     "registrationNote": "Register online through CircleChess by the published deadline. No on-site entries.",
     "checkedOn": "2026-12-05"
+  },
+  {
+    "sport": "Chess",
+    "type": "Tournament",
+    "deadline": "2026-12-19",
+    "deadlineLabel": "19 Dec 2026",
+    "checkedOn": "2026-12-11",
+    "host": "RGS Chess Station",
+    "venue": "Vanita Vikas School Hall, near Ghatkopar railway station, Ghatkopar East, Mumbai",
+    "area": "Ghatkopar",
+    "timeNote": "Morning round 1 at 9:30 am IST. Afternoon round 1 at 2 pm IST.",
+    "level": "Open age divisions",
+    "sourceName": "RGS Chess Station · tournament circular",
+    "id": "rgs-genz-legends-rapid-chess-2026-12-20",
+    "title": "3rd RGS Battle of GenZ, Legends & Age Group Rapid Chess Tournament",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "eligibility": "Morning: GenZ (born 1997–2012), U8, U10 and U14. Afternoon: Legends (born before 1997), U7, U9, U11 and U16. Men and women play together. A 55+ prize is offered within Legends.",
+    "priceLabel": "₹800–1,500",
+    "priceNote": "Per player: ₹800 for one session or ₹1,500 for both.",
+    "description": "Rapid chess across two sessions. Competitors may choose one division per session.",
+    "categories": [
+      {
+        "name": "Morning · GenZ, U8, U10, U14",
+        "fee": "₹800 per player for one session",
+        "notes": "GenZ: 1997–2012. U8: born from 1 Jan 2018. U10: from 1 Jan 2016. U14: from 1 Jan 2012."
+      },
+      {
+        "name": "Afternoon · Legends, U7, U9, U11, U16",
+        "fee": "₹800 per player for one session",
+        "notes": "Legends: before 1 Jan 1997. U7: from 1 Jan 2019. U9: from 1 Jan 2017. U11: from 1 Jan 2015. U16: from 1 Jan 2010."
+      },
+      {
+        "name": "Morning and afternoon",
+        "fee": "₹1,500 per player for both sessions",
+        "notes": "Choose one eligible division in each session."
+      }
+    ],
+    "sourceUrl": "https://cbin.b-cdn.net/cbin/event-brochures/01M8YJNV9F1SAR4ED66R788CZT.pdf",
+    "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdhwfR536EfIZiuXC6MZg2IRAzpY64C3x8kdrTYo9lIIjC0GQ/viewform",
+    "registrationNote": "The organizer’s form was accepting responses on 11 December. The circular lists both entry options and asks players to complete the form after payment."
+  },
+  {
+    "sport": "Chess",
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "host": "RGS Chess Station",
+    "venue": "Vanita Vikas School Hall, near Ghatkopar railway station, Ghatkopar East, Mumbai",
+    "area": "Ghatkopar",
+    "timeNote": "Morning round 1 at 9:30 am IST. Afternoon round 1 at 2 pm IST.",
+    "level": "Open age divisions",
+    "sourceName": "RGS Chess Station · tournament circular",
+    "id": "rgs-rapid-chess-4-2027-01-03",
+    "title": "4th RGS Rapid Chess Tournament",
+    "date": "2027-01-03",
+    "endDate": "2027-01-03",
+    "eligibility": "Morning: GenZ (born 1997–2012), U7, U11 and U15. Afternoon: Legends (born before 1997), U8, U12 and U16. Men and women play together. A 55+ prize is offered within Legends.",
+    "priceLabel": "₹599–699",
+    "priceNote": "₹599 per player through 31 December 2026 and ₹699 per player from 1 January 2027.",
+    "description": "Rapid chess with approximately six rounds per session under the aegis of the Mumbai City District Chess Association.",
+    "categories": [
+      {
+        "name": "Morning · GenZ, U7, U11, U15",
+        "fee": "₹599 per player through 31 Dec, then ₹699",
+        "notes": "GenZ: 1997–2012. U7: born from 1 Jan 2020. U11: from 1 Jan 2016. U15: from 1 Jan 2012."
+      },
+      {
+        "name": "Afternoon · Legends, U8, U12, U16",
+        "fee": "₹599 per player through 31 Dec, then ₹699",
+        "notes": "Legends: before 1 Jan 1997. U8: from 1 Jan 2019. U12: from 1 Jan 2015. U16: from 1 Jan 2011."
+      }
+    ],
+    "sourceUrl": "https://chessbase.in/hi/chess-calendar/event/4th-rgs-rapid-chess-tournament-2027-2027",
+    "registrationUrl": "https://cbin.b-cdn.net/cbin/event-brochures/01M8YJD04YVZZK8B97A6GKME8M.pdf",
+    "registrationNote": "See the organizer’s circular for the entry instructions and contact. The 31 December date is a price cutoff. The final closing date is not published."
+  },
+  {
+    "sport": "Chess",
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "khannur-below-1700-classical-8-2027-01-22",
+    "title": "8th Khannur Below 1700 FIDE Rated Classical Chess Tournament",
+    "area": "Goregaon",
+    "date": "2027-01-22",
+    "endDate": "2027-01-24",
+    "timeNote": "First round at 10:30 am IST on 22 January.",
+    "venue": "Earth Banquet, Jawahar Nagar, Goregaon West, Mumbai",
+    "host": "Khannur Group of Institutions",
+    "eligibility": "Unrated players and players whose FIDE rating stayed at 1699 or below over the last three years. First- and second-place finishers in a rating-restricted event during the previous year are ineligible under the circular.",
+    "level": "FIDE-rated classical · below 1700",
+    "priceLabel": "₹4,000–4,500",
+    "priceNote": "₹4,000 per player through 20 January 2027 and ₹4,500 per player from 21 January 2027.",
+    "description": "Rating-restricted FIDE classical Swiss tournament. The current organizer brochure names Earth Banquet in Goregaon for 22–24 January.",
+    "categories": [
+      {
+        "name": "Below 1700 classical",
+        "fee": "₹4,000 per player through 20 Jan, then ₹4,500",
+        "notes": "Unrated players may enter. See the organizer’s rating and prior-results restrictions."
+      }
+    ],
+    "sourceName": "Khannur organizer brochure · Chess Events",
+    "sourceUrl": "https://chessevents.co.in/wp-content/uploads/2026/12/ST-MH-Rated-070103.pdf",
+    "registrationUrl": "https://chessevents.co.in/wp-content/uploads/2026/12/ST-MH-Rated-070103.pdf",
+    "registrationNote": "Use the registration instructions on the final page of the organizer brochure. 20 January closes standard pricing. The deadline for late entries is not published."
   }
 ];
