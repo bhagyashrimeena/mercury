@@ -1207,5 +1207,159 @@ export const listings = [
     "registrationUrl": "https://lastonestanding.in/",
     "registrationNote": "Select Register Now on the official page to open the athlete form. The organizer lists 100 entries and requires an ID and participant photo.",
     "checkedOn": "2026-12-10"
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "ad-pickle-marine-lines-2026-12-21",
+    "title": "AD Pickle",
+    "sport": "Pickleball",
+    "area": "Marine Lines",
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "timeNote": "3–7 pm IST. Report by 2:30 pm IST.",
+    "venue": "Jain Gymkhana, Marine Drive, Marine Lines, Mumbai",
+    "host": "Araham Jain",
+    "eligibility": "Open-skill men’s doubles pairs. Minimum age not published.",
+    "level": "Open",
+    "priceLabel": "₹2,500",
+    "priceNote": "Per doubles entry.",
+    "description": "Group matches followed by knockouts.",
+    "categories": [
+      {
+        "name": "Men’s doubles",
+        "fee": "₹2,500 per pair",
+        "notes": "Open skill level."
+      }
+    ],
+    "sourceName": "SkorX · organizer listing",
+    "sourceUrl": "https://skorx.in/tournaments/ad-pickle",
+    "registrationUrl": "https://skorx.in/register/ad-pickle",
+    "registrationNote": "Choose Men’s Doubles on the SkorX participant form and follow the partner entry instructions."
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "hudle-superyou-pickleball-mumbai-2026-12-23",
+    "title": "Hudle Community Championship Powered by SuperYou",
+    "sport": "Pickleball",
+    "area": "Lower Parel",
+    "date": "2026-12-23",
+    "endDate": "2026-12-23",
+    "timeNote": "8–11 pm IST.",
+    "venue": "Phoenix HSBC Racquet Club, Senapati Bapat Marg, Lower Parel, Mumbai",
+    "host": "Hudle",
+    "eligibility": "Gender-neutral doubles teams. Beginner DUPR below 3.5 and intermediate below 3.8. Hudle checks ratings one day before the event. Minimum age not published.",
+    "level": "Beginner and intermediate",
+    "priceLabel": "₹1,299–1,599",
+    "priceNote": "₹1,299 per beginner team or ₹1,599 per intermediate team.",
+    "description": "DUPR-rated round robin with the top two teams from each group advancing to knockouts.",
+    "categories": [
+      {
+        "name": "Beginner doubles",
+        "fee": "₹1,299 per team",
+        "notes": "Gender-neutral. DUPR below 3.5."
+      },
+      {
+        "name": "Intermediate doubles",
+        "fee": "₹1,599 per team",
+        "notes": "Gender-neutral. DUPR below 3.8."
+      }
+    ],
+    "sourceName": "Hudle · organizer ticket page",
+    "sourceUrl": "https://hudle.in/events/hudle-community-championship-powered-by-superyou-pickleball/845118",
+    "registrationUrl": "https://hudle.in/events/hudle-community-championship-powered-by-superyou-pickleball/845118",
+    "registrationNote": "Select the matching team ticket on Hudle."
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "infinity-pro-pickleball-december-2026",
+    "title": "Infinity Pro Pickleball Tournament · December 2026",
+    "sport": "Pickleball",
+    "area": "Andheri",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "10 am–4 pm IST.",
+    "venue": "Infinity Pro Pickleball, Ansa Industrial Estate, Saki Naka–Chandivali, Andheri East, Mumbai",
+    "host": "SportLight India · Chirag Purii",
+    "eligibility": "Beginner and intermediate singles and gender-neutral doubles. The live tickets use DUPR below 3.5 for beginner and below 3.9 for intermediate. The description gives different limits, so confirm with the organizer if your rating is near a boundary. Minimum age not published.",
+    "level": "Beginner and intermediate",
+    "priceLabel": "₹700–1,500",
+    "priceNote": "Singles per player: ₹700 beginner or ₹800 intermediate. Doubles per team: ₹1,300 beginner or ₹1,500 intermediate.",
+    "description": "Four singles and doubles divisions in the organizer’s December tournament.",
+    "categories": [
+      {
+        "name": "Beginner singles",
+        "fee": "₹700 per player",
+        "notes": "Ticket label: DUPR below 3.5."
+      },
+      {
+        "name": "Intermediate singles",
+        "fee": "₹800 per player",
+        "notes": "Ticket label: DUPR below 3.9."
+      },
+      {
+        "name": "Beginner doubles",
+        "fee": "₹1,300 per team",
+        "notes": "Gender-neutral. Ticket label: DUPR below 3.5."
+      },
+      {
+        "name": "Intermediate doubles",
+        "fee": "₹1,500 per team",
+        "notes": "Gender-neutral. Ticket label: DUPR below 3.9."
+      }
+    ],
+    "sourceName": "Hudle · organizer ticket page",
+    "sourceUrl": "https://hudle.in/events/infinity-pro-pickleball-tournament-december-2026/167589",
+    "registrationUrl": "https://hudle.in/events/infinity-pro-pickleball-tournament-december-2026/167589",
+    "registrationNote": "Choose the applicable ticket on Hudle. The organizer description says up to 3.5 and 3.99, while the live ticket labels use below 3.5 and below 3.9."
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "ucan-youth-cup-borivali-2027-01-10",
+    "title": "UCAN Youth Cup · January 2027",
+    "sport": "Football",
+    "area": "Borivali",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "Kickoff time not published.",
+    "venue": "St. Francis Turf, IC Colony, Borivali West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Academy team entries in U12 5v5, U14 7v7 and U16 7v7. U12 players were born in 2015–2017 and squads may have up to 10 players. U14 and U16 birth-year cutoffs are not published.",
+    "level": "Youth academy teams",
+    "priceLabel": "₹3,000–4,500",
+    "priceNote": "₹3,000 per U12 team and ₹4,500 per U14 or U16 team.",
+    "description": "Three academy football divisions with group games and knockouts on one day.",
+    "categories": [
+      {
+        "name": "U12 · 5v5",
+        "fee": "₹3,000 per team",
+        "notes": "Players born 2015–2017. Up to 10 players per squad."
+      },
+      {
+        "name": "U14 · 7v7",
+        "fee": "₹4,500 per team",
+        "notes": "Academy teams. Birth-year cutoff not published."
+      },
+      {
+        "name": "U16 · 7v7",
+        "fee": "₹4,500 per team",
+        "notes": "Academy teams. Birth-year cutoff not published."
+      }
+    ],
+    "sourceName": "UCAN Football · Youth Cup listings",
+    "sourceUrl": "https://www.ucanfootball.in/#programs",
+    "registrationUrl": "https://www.ucanfootball.in/#register",
+    "registrationNote": "Select your age division in the team registration form. UCAN’s three Key dates tabs show registration opened 9 December 2026 and is open."
   }
 ];
