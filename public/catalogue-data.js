@@ -218,6 +218,168 @@ export const listings = [
     "checkedOn": "2026-11-09"
   },
   {
+    "id": "mumbai-unity-marathon-ghatkopar-2026-12-27",
+    "title": "Mumbai Unity Marathon · Last Marathon of 2026",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "India Running lists 5:30 am IST. Individual wave times not published.",
+    "venue": "Godrej Mangroves Area, near the Eastern Express Highway, Ghatkopar East, Mumbai",
+    "host": "Omega Events",
+    "eligibility": "Public individual entries. The organizer describes the 3 km as a family and kids run. Other category-specific age cutoffs are not published.",
+    "level": "Timed races and fun runs",
+    "priceLabel": "₹750–1,250",
+    "priceNote": "Per runner, taxes included.",
+    "description": "Three chip-timed distances and two fun runs along the Ghatkopar Eastern Express Highway area.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹750 per runner",
+        "notes": "Family and kids run."
+      },
+      {
+        "name": "5 km fun run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "5 km timed",
+        "fee": "₹1,090 per runner"
+      },
+      {
+        "name": "10 km timed",
+        "fee": "₹1,190 per runner"
+      },
+      {
+        "name": "21.1 km timed half marathon",
+        "fee": "₹1,250 per runner"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "India Running · organizer race listing",
+    "sourceUrl": "https://www.indiarunning.com/events/mumbai_unity_marathon__last_marathon_of_2026_73262",
+    "registrationUrl": "https://registrations.indiarunning.com/mumbai_unity_marathon__last_marathon_of_2026_73262",
+    "registrationNote": "Choose a distance on the official India Running participant page. Five entries were available for selection on 12 December. The linked entry page does not publish a cutoff.",
+    "reviewNote": "Third-party calendars disagree on the closing date. RunRadar lists 24 December and Endorfin lists 25 December for its own booking page.",
+    "checkedOn": "2026-12-14"
+  },
+  {
+    "type": "Race",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-14",
+    "id": "bgre-powai-run-2027-01-10",
+    "title": "BGRE Powai Run 2027",
+    "sport": "Running",
+    "area": "Powai",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "India Running lists 5:30 am IST. Race-specific start times not published.",
+    "venue": "Hiranandani Gardens and Downtown Powai, finishing on Central Avenue, Powai, Mumbai",
+    "host": "Rotary Club of Mumbai Lakers · BGRE",
+    "eligibility": "Public individual entry. Both distances are described as open to all ages and abilities, and each participant needs an entry ticket.",
+    "level": "4 km community run and 10 km run",
+    "priceLabel": "₹699–1,499 + GST",
+    "priceNote": "Per runner on the organizer-linked India Running portal. 4 km ₹699 plus GST. 10 km ₹1,499 plus GST.",
+    "description": "The 15th Powai Run offers a 4 km community run and a 10 km run with pacers. Chip timing is not published.",
+    "categories": [
+      {
+        "name": "4 km community run",
+        "fee": "₹699 + GST per runner",
+        "notes": "Open to all ages."
+      },
+      {
+        "name": "10 km run",
+        "fee": "₹1,499 + GST per runner",
+        "notes": "Open to all ages. Pacers are listed by the organizer."
+      }
+    ],
+    "sourceName": "BGRE Powai Run · organizer site",
+    "sourceUrl": "https://powairun.com/",
+    "registrationUrl": "https://registrations.indiarunning.com/bgre_powai_run_2027_44682",
+    "registrationNote": "The organizer links to India Running, where both distances offered participant entry on 13 December. Exact start point not published.",
+    "reviewNote": "The 11 December launch account confirms the route through Hiranandani Gardens and Downtown Powai, finishing on Central Avenue. See https://maharashtrasnews.com/?p=783"
+  },
+  {
+    "type": "Race",
+    "deadline": "2026-12-14",
+    "deadlineLabel": "14 December 2026 (India Running; time not published)",
+    "checkedOn": "2026-12-14",
+    "id": "kisna-diamond-marathon-bkc-2027-01-10",
+    "title": "Kisna Diamond Marathon 2027 · Run for Swachh Bharat",
+    "sport": "Running",
+    "area": "BKC",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "India Running lists 5 am IST. Individual wave times not published.",
+    "venue": "Bharat Diamond Bourse, Bandra Kurla Complex, Bandra East, Mumbai 400051",
+    "host": "Hari Krishna Group · KISNA Diamond Marathon",
+    "eligibility": "5 km age 10+, 10 km age 15+, and 21 km age 18+. A parent or guardian must sign the declaration for participants under 18. The organizer will set award age bands after entries.",
+    "level": "Open chip-timed races",
+    "priceLabel": "₹499–699",
+    "priceNote": "Per runner on India Running. 5 km ₹499, 10 km ₹599 and 21 km ₹699. Handling fees may apply.",
+    "description": "Three chip-timed running distances starting from Bharat Diamond Bourse.",
+    "categories": [
+      {
+        "name": "5 km timed run",
+        "fee": "₹499 per runner",
+        "notes": "Age 10+."
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹599 per runner",
+        "notes": "Age 15+."
+      },
+      {
+        "name": "21 km timed half marathon",
+        "fee": "₹699 per runner",
+        "notes": "Age 18+."
+      }
+    ],
+    "sourceName": "India Running · Hari Krishna Group race listing",
+    "sourceUrl": "https://www.indiarunning.com/events/kisna_diamond_marathon_2027__run_for_swachh_bharat_31896",
+    "registrationUrl": "https://registrations.indiarunning.com/kisna_diamond_marathon_2027__run_for_swachh_bharat_31896",
+    "registrationNote": "All three India Running participant tickets were selectable on 13 December. India Running’s event directory lists the 14 December cutoff for this checkout."
+  },
+  {
+    "id": "sitara-run-five-gardens-2027-01-31",
+    "title": "Sitara Run 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Dadar",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "5 km starts at 5 am IST. 100 m sprint starts at 6 am IST.",
+    "venue": "Five Gardens, Dadar Parsi Colony, Mumbai",
+    "host": "The Infinite Foundation",
+    "eligibility": "Public individual entries in 5 km and 100 m. Division age and other eligibility criteria are not published.",
+    "level": "5 km road run and 100 m sprint",
+    "priceLabel": "₹250–750 + fees",
+    "priceNote": "Per runner, before tax and platform fees. The booking page shows ₹284–814 total depending on the category.",
+    "description": "Two running distances at Five Gardens, hosted by The Infinite Foundation.",
+    "categories": [
+      {
+        "name": "100 m sprint",
+        "fee": "₹250 per runner + fees",
+        "notes": "6 am IST. Age requirements not published."
+      },
+      {
+        "name": "5 km run",
+        "fee": "₹750 per runner + fees",
+        "notes": "5 am IST. Age requirements not published."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "runINDIA · The Infinite Foundation event listing",
+    "sourceUrl": "https://www.runindia.in/index.php/events/J-I3f3jlF4mv6_-gkb1CtQ",
+    "registrationUrl": "https://www.runindia.in/index.php/events/J-I3f3jlF4mv6_-gkb1CtQ/register-wizard",
+    "registrationNote": "Both individual participant tickets were shown as available on 14 December. The organizer does not give a closing date.",
+    "checkedOn": "2026-12-14"
+  },
+  {
     "id": "saquib-rizvi-cancer-awareness-marathon-2026",
     "title": "Saquib Rizvi Memorial Cancer Awareness Marathon",
     "sport": "Running",
