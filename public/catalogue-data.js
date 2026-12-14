@@ -218,6 +218,48 @@ export const listings = [
     "checkedOn": "2026-11-09"
   },
   {
+    "id": "mumbai-kids-marathon-ghatkopar-2026-12-27",
+    "title": "Mumbai Kids Marathon · Children’s Day Edition",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "India Running lists 5:30 am IST for all four distances. BookMyShow lists 6 am IST. Confirm reporting time with the organizer.",
+    "venue": "Godrej Mangroves Area, Ghatkopar East, Mumbai",
+    "host": "Omega Events",
+    "eligibility": "Individual entries for children. BookMyShow lists ages 3+. Upper and distance-specific age cutoffs are not published.",
+    "level": "Junior entries",
+    "priceLabel": "₹790 per runner",
+    "priceNote": "All four distances have the same entry fee, including taxes on India Running.",
+    "description": "Children’s running event with 500 m, 1 km, 2 km and 3 km distances.",
+    "categories": [
+      {
+        "name": "500 m",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "1 km",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "2 km",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "3 km",
+        "fee": "₹790 per runner"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "India Running · Mumbai Kids Marathon",
+    "sourceUrl": "https://www.indiarunning.com/events/mumbai_kids_marathon__childrens_day_edition_83387",
+    "registrationUrl": "https://registrations.indiarunning.com/mumbai_kids_marathon__childrens_day_edition_83387",
+    "registrationNote": "All four in-person entries were available on the official participant form on 14 December. This separately named entry form is for the children’s event. Mumbai Unity Marathon at the same venue and date has a different registration form and distance lineup.",
+    "checkedOn": "2026-12-14"
+  },
+  {
     "id": "mumbai-unity-marathon-ghatkopar-2026-12-27",
     "title": "Mumbai Unity Marathon · Last Marathon of 2026",
     "sport": "Running",
