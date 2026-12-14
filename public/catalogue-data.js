@@ -1,47 +1,6 @@
 // Reviewed event records. Update with scripts/import-listings.mjs.
 export const listings = [
   {
-    "id": "pinkathon-mumbai-2026",
-    "title": "Zydus Pinkathon Mumbai · 11th Edition",
-    "sport": "Running",
-    "type": "Race",
-    "area": "Santacruz",
-    "date": "2026-12-20",
-    "endDate": "2026-12-20",
-    "timeNote": "Public 3 km, 5 km and 10 km races from 5:30 am IST.",
-    "venue": "University Sports Ground, Vidyanagari, Kalina, Santacruz East, Mumbai",
-    "host": "Pinkathon",
-    "eligibility": "Women and girls. The public form requires birth on or before 20 December 2011 for 10 km and 20 December 2025 for 3 km and 5 km. Girls under 12 must enter with a female guardian aged 18+ in the same order and race category.",
-    "level": "Open divisions with age conditions",
-    "priceLabel": "₹800 per runner",
-    "priceNote": "₹800 per runner, with an optional ₹200 timing chip for official ranking. One female nominee can join the same order at no entry charge. The nominee’s optional timing chip is ₹200.",
-    "description": "Women’s race with public individual 3 km, 5 km and 10 km divisions. A timing chip is required for official ranking.",
-    "categories": [
-      {
-        "name": "3 km",
-        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
-        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
-      },
-      {
-        "name": "5 km",
-        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
-        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
-      },
-      {
-        "name": "10 km",
-        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
-        "notes": "Public registration form lists birth on or before 20 December 2011."
-      }
-    ],
-    "deadline": "2026-12-15T23:59:00+05:30",
-    "deadlineLabel": "15 December 2026, 11:59 pm IST on the official registration portal, or earlier if slots fill.",
-    "sourceName": "Pinkathon Mumbai official registration portal",
-    "sourceUrl": "https://pinkathon.eventsignuphub.com/mumbai-2026",
-    "registrationUrl": "https://pinkathon.eventsignuphub.com/register/mumbai-2026",
-    "registrationNote": "Public 3 km, 5 km and 10 km registration was open on 14 December. The organizer’s older FAQ still says 11 December. The public portal gives 15 December and has a live form. Ultra and relay entries require organizer qualification and an access code. Their current availability was not verified.",
-    "checkedOn": "2026-12-14"
-  },
-  {
     "id": "bombay-gymkhana-state-2026",
     "title": "Bombay Gymkhana Maharashtra Open State Badminton Tournament",
     "sport": "Badminton",
@@ -88,6 +47,47 @@ export const listings = [
     "registrationUrl": "https://app.utrsports.net/events/404791",
     "registrationNote": "The UTR directory showed registration open when checked; current availability is on UTR.",
     "checkedOn": "2026-11-09"
+  },
+  {
+    "id": "pinkathon-mumbai-2026",
+    "title": "Zydus Pinkathon Mumbai · 11th Edition",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Santacruz",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "timeNote": "Public 3 km, 5 km and 10 km races from 5:30 am IST.",
+    "venue": "University Sports Ground, Vidyanagari, Kalina, Santacruz East, Mumbai",
+    "host": "Pinkathon",
+    "eligibility": "Women and girls. The public form requires birth on or before 20 December 2011 for 10 km and 20 December 2025 for 3 km and 5 km. Girls under 12 must enter with a female guardian aged 18+ in the same order and race category.",
+    "level": "Open divisions with age conditions",
+    "priceLabel": "₹800 per runner",
+    "priceNote": "₹800 per runner, with an optional ₹200 timing chip for official ranking. One female nominee can join the same order at no entry charge. The nominee’s optional timing chip is ₹200.",
+    "description": "Women’s race with public individual 3 km, 5 km and 10 km divisions. A timing chip is required for official ranking.",
+    "categories": [
+      {
+        "name": "3 km",
+        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+      },
+      {
+        "name": "5 km",
+        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+      },
+      {
+        "name": "10 km",
+        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2011."
+      }
+    ],
+    "deadline": "2026-12-15T23:59:00+05:30",
+    "deadlineLabel": "15 December 2026, 11:59 pm IST on the official registration portal, or earlier if slots fill.",
+    "sourceName": "Pinkathon Mumbai official registration portal",
+    "sourceUrl": "https://pinkathon.eventsignuphub.com/mumbai-2026",
+    "registrationUrl": "https://pinkathon.eventsignuphub.com/register/mumbai-2026",
+    "registrationNote": "Public 3 km, 5 km and 10 km registration was open on 14 December. The organizer’s older FAQ still says 11 December. The public portal gives 15 December and has a live form. Ultra and relay entries require organizer qualification and an access code. Their current availability was not verified.",
+    "checkedOn": "2026-12-14"
   },
   {
     "id": "ucan-november-2026",
