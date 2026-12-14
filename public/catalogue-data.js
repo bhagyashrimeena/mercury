@@ -1,6 +1,47 @@
 // Reviewed event records. Update with scripts/import-listings.mjs.
 export const listings = [
   {
+    "id": "pinkathon-mumbai-2026",
+    "title": "Zydus Pinkathon Mumbai · 11th Edition",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Santacruz",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "timeNote": "Public 3 km, 5 km and 10 km races from 5:30 am IST.",
+    "venue": "University Sports Ground, Vidyanagari, Kalina, Santacruz East, Mumbai",
+    "host": "Pinkathon",
+    "eligibility": "Women and girls. The public form requires birth on or before 20 December 2011 for 10 km and 20 December 2025 for 3 km and 5 km. Girls under 12 must enter with a female guardian aged 18+ in the same order and race category.",
+    "level": "Open divisions with age conditions",
+    "priceLabel": "₹800 per runner",
+    "priceNote": "₹800 per runner, with an optional ₹200 timing chip for official ranking. One female nominee can join the same order at no entry charge. The nominee’s optional timing chip is ₹200.",
+    "description": "Women’s race with public individual 3 km, 5 km and 10 km divisions. A timing chip is required for official ranking.",
+    "categories": [
+      {
+        "name": "3 km",
+        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+      },
+      {
+        "name": "5 km",
+        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+      },
+      {
+        "name": "10 km",
+        "fee": "₹800 per runner, plus ₹200 if opting for a timing chip",
+        "notes": "Public registration form lists birth on or before 20 December 2011."
+      }
+    ],
+    "deadline": "2026-12-15T23:59:00+05:30",
+    "deadlineLabel": "15 December 2026, 11:59 pm IST on the official registration portal, or earlier if slots fill.",
+    "sourceName": "Pinkathon Mumbai official registration portal",
+    "sourceUrl": "https://pinkathon.eventsignuphub.com/mumbai-2026",
+    "registrationUrl": "https://pinkathon.eventsignuphub.com/register/mumbai-2026",
+    "registrationNote": "Public 3 km, 5 km and 10 km registration was open on 14 December. The organizer’s older FAQ still says 11 December. The public portal gives 15 December and has a live form. Ultra and relay entries require organizer qualification and an access code. Their current availability was not verified.",
+    "checkedOn": "2026-12-14"
+  },
+  {
     "id": "bombay-gymkhana-state-2026",
     "title": "Bombay Gymkhana Maharashtra Open State Badminton Tournament",
     "sport": "Badminton",
@@ -338,65 +379,55 @@ export const listings = [
     "checkedOn": "2026-11-10"
   },
   {
-    "id": "pinkathon-mumbai-2026",
-    "title": "Zydus Pinkathon Mumbai · 11th Edition",
-    "sport": "Running",
-    "type": "Race",
-    "area": "Santacruz",
-    "date": "2026-12-20",
-    "endDate": "2026-12-20",
-    "timeNote": "Public 3 km, 5 km and 10 km races from 5:30 am IST. Longer-distance starts are confirmed by the organizer.",
-    "venue": "University Sports Ground, Vidyanagari, Kalina, Santacruz East, Mumbai",
-    "host": "Pinkathon",
-    "eligibility": "Women and girls. The public form lists birth-date cutoffs of 20 December 2011 for 10 km and 20 December 2025 for 3 km and 5 km. Girls under 12 must enter with a female guardian aged 18+ in the same order and race category. Ultra and relay entries are for women aged 18+ who meet organizer qualifications.",
-    "level": "Open and qualification-based divisions",
-    "priceLabel": "₹800–4,500",
-    "priceNote": "₹800 per runner for 3 km, 5 km or 10 km, with ₹200 extra for a ranking chip. One female nominee can join the same order at no entry charge, with a separate ₹200 chip if selected. Ultras cost ₹2,500–4,500 per runner and the 100 km relay costs ₹4,000 per team.",
-    "description": "Women’s race with individual and relay divisions. A timing chip is required for official ranking in the public 3 km, 5 km and 10 km categories.",
+    "id": "goodbye-2pad-mumbai-2026",
+    "title": "Goodbye 2Pad Mumbai 2026",
+    "sport": "Speedcubing",
+    "type": "Tournament",
+    "area": "Vile Parle",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "See the official schedule for each event. Arrive 20 minutes before your event starts.",
+    "venue": "Lecture Theater 4, third floor, HBT Medical College and Dr. R.N. Cooper General Municipal Hospital, Vile Parle West, Mumbai 400056",
+    "host": "Goodbye 2Pad Mumbai organizing team",
+    "eligibility": "Individual competitors of all ages, including first-time entrants. Bring your own puzzles. New competitors need government ID showing their date of birth. Returning competitors must link their WCA ID.",
+    "level": "Open to all ages and skill levels",
+    "priceLabel": "₹700",
+    "priceNote": "₹700 per competitor, covering all entered events.",
+    "description": "World Cube Association speedcubing competition with five puzzle events and a cap of 70 competitors.",
     "categories": [
       {
-        "name": "3 km",
-        "fee": "₹800 per runner + ₹200 for a timing chip",
-        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+        "name": "3×3×3 Cube",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
       },
       {
-        "name": "5 km",
-        "fee": "₹800 per runner + ₹200 for a timing chip",
-        "notes": "Public registration form lists birth on or before 20 December 2025. Female guardian required for girls under 12."
+        "name": "2×2×2 Cube",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
       },
       {
-        "name": "10 km",
-        "fee": "₹800 per runner + ₹200 for a timing chip",
-        "notes": "Public registration form lists birth on or before 20 December 2011."
+        "name": "Clock",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "First-round cutoff of under 25 seconds in either of two attempts."
       },
       {
-        "name": "50 km",
-        "fee": "₹2,500 per runner",
-        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Timing included."
+        "name": "Pyraminx",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
       },
       {
-        "name": "75 km",
-        "fee": "₹3,500 per runner",
-        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Timing included."
-      },
-      {
-        "name": "100 km",
-        "fee": "₹4,500 per runner",
-        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Timing included."
-      },
-      {
-        "name": "100 km relay",
-        "fee": "₹4,000 per team",
-        "notes": "Women 18+; timing-certificate qualification and organizer access code required. Four runners cover 25 km each."
+        "name": "Skewb",
+        "fee": "Included in ₹700 per competitor",
+        "notes": "See the WCA events page for round and time limits."
       }
     ],
-    "deadline": "2026-12-11T18:00:00+05:30",
-    "deadlineLabel": "11 December 2026, 6 pm IST on the organizer site. The sign-up page shows 11:59 pm IST. Slots may fill sooner.",
-    "sourceName": "Pinkathon Mumbai organizer and registration portal",
-    "sourceUrl": "https://pinkathon.life/mumbai/",
-    "registrationUrl": "https://pinkathon.eventsignuphub.com/register/mumbai-2026",
-    "registrationNote": "Use the public sign-up for 3 km, 5 km or 10 km. For ultras or the relay, email a valid timing certificate to info@pinkathon.life for an access code. Use the earlier published closing time.",
-    "checkedOn": "2026-12-07"
+    "deadline": "2026-12-23T23:59:00+05:30",
+    "deadlineLabel": "23 December 2026, 11:59 pm IST, subject to capacity",
+    "sourceName": "World Cube Association",
+    "sourceUrl": "https://www.worldcubeassociation.org/competitions/Goodbye2PadMumbai2026",
+    "registrationUrl": "https://www.worldcubeassociation.org/competitions/Goodbye2PadMumbai2026/register",
+    "registrationNote": "Sign in to the WCA registration page and follow the organizer’s instructions for paying the entry fee. No on-the-spot registration.",
+    "checkedOn": "2026-12-08"
   },
   {
     "id": "rotary-queen-city-half-marathon-2026",
@@ -434,6 +465,117 @@ export const listings = [
       "Hydration stations and medical support on the route",
       "Bib/kit collection before race day; bring a valid photo ID"
     ]
+  },
+  {
+    "id": "khasdar-khel-mahotsav-mumbai-2026-27",
+    "title": "Khasdar Khel Mahotsav 2026–27",
+    "sport": "Multi-sport",
+    "type": "Tournament",
+    "area": "Western Suburbs",
+    "date": "2026-12-19",
+    "endDate": "2027-01-20",
+    "timeNote": "Competition dates and reporting times vary by sport.",
+    "venue": "Andheri Sports Club, Andheri West; Children Welfare Centre High School, Versova; Matoshri Sports Complex and Turf, Andheri East; Shivai Garden and Ground, Poonam Nagar; Juhu Beach, Juhu; Nandadeep High School, Goregaon East",
+    "host": "Matoshri Arts & Sports Trust",
+    "eligibility": "The festival is for participants from the Mumbai North West Lok Sabha constituency. Individual and team eligibility varies by sport, including age, ward, club affiliation and equipment. Check the applicable organizer form.",
+    "level": "Youth, adult and open divisions by sport",
+    "priceLabel": "See organizer",
+    "priceNote": "Entry fees are not published for these competitions.",
+    "description": "The second Mumbai North West edition lists separate entry forms for these verified competitions. Each sport below has its own dates, venue and divisions.",
+    "categories": [
+      {
+        "name": "Carrom",
+        "fee": "Not published",
+        "notes": "19–20 December 2026 · Children Welfare Centre High School, Versova, Andheri West. Individual entry through the school or club form. Age and skill divisions not published."
+      },
+      {
+        "name": "Yoga",
+        "fee": "Not published",
+        "notes": "19 December 2026, from 4 pm IST · Matoshri Sports Complex, JVLR, Andheri East. Male and female categories listed as ages 5–7, 7–9, U12, U18, U45 and 45+."
+      },
+      {
+        "name": "Swimming",
+        "fee": "Not published",
+        "notes": "20 December 2026 · Andheri Sports Club, Andheri West. Boys’ and girls’ U8, U10, U12, U14 and U17, plus adult men’s and women’s groups. Entries through a GMAAA-affiliated pool, club or institution for GMAAA-registered swimmers. Check birth-year bands on the form."
+      },
+      {
+        "name": "Gymnastics",
+        "fee": "Not published",
+        "notes": "20 December 2026 · Andheri Sports Club, Andheri West. Boys’ and girls’ U8, U10 and U14. School or club teams of five."
+      },
+      {
+        "name": "Women’s Box Cricket",
+        "fee": "Not published",
+        "notes": "20 December 2026 · Matoshri Turf, JVLR, Andheri East. Women’s teams of nine, with all players 18 or older. Players represent their own ward. Up to eight teams per assembly constituency, first come, first served."
+      },
+      {
+        "name": "Langadi",
+        "fee": "Not published",
+        "notes": "20–21 December 2026 · Shivai Garden, Poonam Nagar. U14 boys’ and girls’ and Open men’s and women’s teams. Twelve players per team, including three reserves."
+      },
+      {
+        "name": "Kho-Kho",
+        "fee": "Not published",
+        "notes": "25–27 December 2026 · Nandadeep High School, Goregaon East. Boys’ and girls’ teams for birth dates from 1 January 2013 and from 1 January 2009, plus adult men’s and women’s teams. Eligible local institutions may enter students who live outside the constituency. Use the birth-date rules since the older youth label differs between the form and rules."
+      },
+      {
+        "name": "Badminton",
+        "fee": "Not published",
+        "notes": "8–10 January 2027 · Matoshri Sports Complex, JVLR, Andheri East. Men’s and women’s singles, women’s and mixed doubles, boys’ and girls’ U15 singles, men’s 45+ singles, and men’s doubles at combined ages 75+, 90+ and 110+. Minimum individual ages for the latter two groups are 40 and 45 respectively."
+      },
+      {
+        "name": "Volleyball",
+        "fee": "Not published",
+        "notes": "8–11 January 2027 · Shivai Ground, Poonam Nagar. Men’s and women’s teams, six players on court plus substitutes. Age divisions not published."
+      },
+      {
+        "name": "Kickboxing",
+        "fee": "Not published",
+        "notes": "8–10 January 2027 · Andheri Sports Club, Andheri West. Male and female divisions for ages 5–6, 7–9, 10–12, 13–15, 16–18 and 19–40. Junior and senior entries have separate tatami and ring categories."
+      },
+      {
+        "name": "Chess",
+        "fee": "Not published",
+        "notes": "9–10 January 2027 · Children Welfare Centre High School, Versova, Andheri West. U11 (born from 1 January 2016), U15 (from 1 January 2012), U19 (from 1 January 2008) and Open with no age limit."
+      },
+      {
+        "name": "Tug of War",
+        "fee": "Not published",
+        "notes": "9 January 2027 · Juhu Beach, Juhu. Teams of eight. The form asks for each member’s disability or category and for parent or guardian consent. Separate age and disability eligibility criteria not published."
+      },
+      {
+        "name": "Pickleball",
+        "fee": "Not published",
+        "notes": "9–10 January 2027 · Matoshri Sports Club, JVLR, Andheri East. Boys’ and girls’ U20 and Open doubles, plus men’s and women’s 40+ and 50+ doubles."
+      },
+      {
+        "name": "Boxing",
+        "fee": "Not published",
+        "notes": "10 January 2027 · Matoshri Sports Club, JVLR, Andheri East. Boys’ and girls’ U15, U17 and U19, men’s and women’s Elite (19–40) and Masters (40+), with age and weight classes. Medical and weigh-in are on 9 January."
+      },
+      {
+        "name": "Men’s Outdoor Cricket",
+        "fee": "Not published",
+        "notes": "15–17 January 2027 · Shivai Cricket Ground, Poonam Nagar. Men aged 18 or older representing their ward. Up to eight teams per assembly constituency, first come, first served."
+      },
+      {
+        "name": "Karate",
+        "fee": "Not published",
+        "notes": "17 January 2027 · Andheri Sports Club, Andheri West. Kumite divisions for ages 6–7, 8–9, 10–11, U14 (12–13), cadet (14–15), junior (16–17), U21 (18–20) and senior (18+), with gender and weight categories on the organizer form."
+      },
+      {
+        "name": "Rope Skipping",
+        "fee": "Not published",
+        "notes": "19–20 January 2027, from 9 am IST · Andheri Sports Club (Shahji Raje Bhosle Sports Complex), Andheri West. Male and female U10, U12, U14, U17, U19, above 19 and above 30. Individual speed hop, sprint, double under and endurance, plus four-person speed and double-under relays."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Khasdar Khel Mahotsav official organizer",
+    "sourceUrl": "https://ravindrawaikar.com/",
+    "registrationUrl": "https://ravindrawaikar.com/#register",
+    "registrationNote": "Open the sport’s Register Now form for eligibility, document requirements and organizer contact. Entry fees and closing dates were not published when checked.",
+    "checkedOn": "2026-12-07"
   },
   {
     "id": "trigon-2-sports-2026",
@@ -626,6 +768,175 @@ export const listings = [
     "checkedOn": "2026-12-04"
   },
   {
+    "id": "picklepro-monday-dupr-nite-2026-12-14",
+    "title": "PicklePro Monday DUPR Nite 14.12",
+    "sport": "Pickleball",
+    "type": "Tournament",
+    "area": "Khar",
+    "date": "2026-12-14",
+    "endDate": "2026-12-14",
+    "timeNote": "8 to 11 pm IST as listed by BASCH.",
+    "venue": "PicklePro Club, Khar Education Society, S. V. Road, near Khar Police Station, Khar West, Mumbai 400052",
+    "host": "PicklePro Club",
+    "eligibility": "Open men’s individual entries for Americano play. Minimum age and DUPR cutoff not published.",
+    "level": "Open men’s Americano",
+    "priceLabel": "₹500",
+    "priceNote": "₹500 per individual player.",
+    "description": "PicklePro’s one-night Americano pickleball tournament uses rally scoring to 15.",
+    "categories": [
+      {
+        "name": "Open men’s Americano",
+        "fee": "₹500 per player",
+        "notes": "Individual entry. Americano games use rally scoring to 15."
+      }
+    ],
+    "deadline": "2026-12-14",
+    "deadlineLabel": "14 December 2026 (closing time not published)",
+    "sourceName": "PicklePro tournament page on BASCH",
+    "sourceUrl": "https://basch.in/tournaments/pickleball/mumbai/monday-dupr-nite-1412",
+    "registrationUrl": "https://basch.in/tournaments/pickleball/mumbai/monday-dupr-nite-1412",
+    "registrationNote": "Open Monday DUPR Nite 14.12 in the BASCH app to enter.",
+    "checkedOn": "2026-12-09"
+  },
+  {
+    "id": "vptta-weekend-christmas-special-2026",
+    "title": "VPTTA Weekend Christmas Special",
+    "sport": "Table Tennis",
+    "type": "Tournament",
+    "area": "Borivali",
+    "date": "2026-12-19",
+    "endDate": "2026-12-20",
+    "timeNote": "12 noon to 5 pm IST as listed by BASCH.",
+    "venue": "Vaibhav Pawar Table Tennis Academy, Rodrigues Compound, Holy Cross Road, near Bombay YMCA Grounds, IC Colony, Borivali West, Mumbai 400103",
+    "host": "Vaibhav Pawar Table Tennis Academy",
+    "eligibility": "Open men’s singles. Minimum age and rating requirements not published.",
+    "level": "Open men’s singles",
+    "priceLabel": "₹200",
+    "priceNote": "₹200 per player for the singles division.",
+    "description": "VPTTA’s pre-Christmas table tennis tournament uses round-robin play with best-of-three matches and 11-point games.",
+    "categories": [
+      {
+        "name": "Open men’s singles",
+        "fee": "₹200 per player",
+        "notes": "Round robin, best of three 11-point games."
+      }
+    ],
+    "deadline": "2026-12-18",
+    "deadlineLabel": "18 December 2026 (closing time not published)",
+    "sourceName": "VPTTA tournament page on BASCH",
+    "sourceUrl": "https://basch.in/tournaments/table-tennis/mumbai/weekend-christmas-special",
+    "registrationUrl": "https://basch.in/tournaments/table-tennis/mumbai/weekend-christmas-special",
+    "registrationNote": "Open the tournament in the BASCH app to enter men’s singles.",
+    "checkedOn": "2026-12-09"
+  },
+  {
+    "id": "amateur-olympia-india-bodybuilding-2026",
+    "title": "NPC Worldwide Amateur Olympia India",
+    "sport": "Bodybuilding",
+    "type": "Tournament",
+    "area": "Goregaon",
+    "date": "2026-12-18",
+    "endDate": "2026-12-20",
+    "timeNote": "Confirm reporting time with the organizer",
+    "venue": "Bombay Exhibition Centre, Nesco Center, Goregaon East, Mumbai",
+    "host": "Amateur Olympia India · Sheru Classic and IHFF",
+    "eligibility": "Eligible amateur athletes aged 18 or older with the required member number and IFBB Professional League pro-qualifier credentials. Athletes aged 18 or 19 must show proof of age.",
+    "level": "NPC Worldwide pro qualifier",
+    "priceLabel": "See organizer",
+    "priceNote": "Entry fee not published on the public athlete form.",
+    "description": "An IFBB Professional League pro qualifier with four men’s and six women’s categories.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Amateur Olympia India",
+    "sourceUrl": "https://www.amateurolympiaindia.org/index.php",
+    "registrationUrl": "https://www.muscleware.com/contests/2026-INDOLYMAM-PROQ/register",
+    "registrationNote": "Use the athlete registration form and check the qualification requirements for the selected class.",
+    "checkedOn": "2026-12-09",
+    "categories": [
+      {
+        "name": "Men’s Bodybuilding",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Men’s Classic Physique",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Men’s Physique",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Men’s Wheelchair Amateur",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Bikini",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Wellness",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Figure",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Physique",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Fitness",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      },
+      {
+        "name": "Women’s Fit Model",
+        "fee": "Not published",
+        "notes": "Check the athlete form for class options and qualification requirements."
+      }
+    ]
+  },
+  {
+    "id": "architects-avengers-series-s4-mumbai-2026",
+    "title": "Architects Avengers Series · Season 4",
+    "sport": "Cricket",
+    "type": "League",
+    "area": "Across Mumbai",
+    "date": "2026-12-11",
+    "endDate": "2026-12-20",
+    "timeNote": "Match days are 11–13 and 19–20 December from 8 am IST. No matches are listed for 14–18 December.",
+    "venue": "Air India Ground, Kalina, Santacruz East (11–13 Dec) and BPCL Ground, Chembur (19–20 Dec), Mumbai",
+    "host": "The Avengers League",
+    "eligibility": "The registration form accepts architects, associate architects, interior designers and associate interior designers, as professionals or students aged 10 or older. Enter as an individual in the open team pool. The organizer assigns teams.",
+    "level": "Open team pool",
+    "priceLabel": "₹3,000",
+    "priceNote": "Per individual player application.",
+    "description": "Five competition days for the fourth Architects Avengers cricket series, with group play and playoffs.",
+    "categories": [
+      {
+        "name": "Open team player pool",
+        "fee": "₹3,000 per individual application",
+        "notes": "The organizer uses a player auction to assign teams."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "The Avengers League · Season 4",
+    "sourceUrl": "https://www.avengersallstars.com/leagues/architects-avengers",
+    "registrationUrl": "https://www.avengersallstars.com/register?league=architects-avengers",
+    "registrationNote": "The organizer lists Season 4 as open. The form places applicants in the open team pool and the published auction date was tentative. Confirm team placement with the league before paying.",
+    "checkedOn": "2026-12-10"
+  },
+  {
     "id": "basch-table-tennis-powai-2026",
     "title": "BASCH Table Tennis Tournament",
     "sport": "Table Tennis",
@@ -710,16 +1021,52 @@ export const listings = [
     "host": "UCAN Sports",
     "eligibility": "Open category. Team entry for 5-a-side play.",
     "level": "Open",
-    "priceLabel": "₹4,000",
+    "priceLabel": "₹3,000",
     "priceNote": "Per team.",
     "description": "The organizer lists three guaranteed 20-minute games with qualified referees.",
     "deadline": null,
     "deadlineLabel": "Not published",
     "sourceName": "UCAN Sports",
-    "sourceUrl": "https://www.ucanfootball.in/",
-    "registrationUrl": "https://www.ucanfootball.in/",
+    "sourceUrl": "https://www.ucanfootball.in/programs/31/details",
+    "registrationUrl": "https://www.ucanfootball.in/#register",
     "registrationNote": "Select the 16 December Wednesday Night Tournament in Borivali and register as a team.",
-    "checkedOn": "2026-12-05"
+    "checkedOn": "2026-12-08"
+  },
+  {
+    "id": "ucan-sunday-night-league-bandra-jan-2027",
+    "title": "UCAN Sunday Night League 8v8 · Bandra",
+    "sport": "Football",
+    "type": "League",
+    "area": "Bandra",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "Kickoff on 31 January, with Sunday matches from 6 to 10 pm IST. Final fixture date not published.",
+    "venue": "Astro Turf, Bandra West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Open category for players over 16 under the published rules. Enter as an individual or as a team of up to 12. Teams are graded for skill divisions.",
+    "level": "Open, with graded divisions",
+    "priceLabel": "₹2,200–22,000",
+    "priceNote": "₹2,200 per individual player or ₹22,000 per team.",
+    "description": "An 8-a-side football league with two 25-minute matches per Sunday and eight games listed by the organizer.",
+    "categories": [
+      {
+        "name": "Individual",
+        "fee": "₹2,200 per player",
+        "notes": "UCAN assigns individual registrants to teams."
+      },
+      {
+        "name": "Team",
+        "fee": "₹22,000 per team",
+        "notes": "Enter a squad of up to 12. UCAN assigns teams to skill divisions after grading."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "UCAN Sports · Bandra Sunday Night League",
+    "sourceUrl": "https://www.ucanfootball.in/programs/22/details",
+    "registrationUrl": "https://www.ucanfootball.in/#register",
+    "registrationNote": "Select Sunday Night League 8v8 — Bandra and choose team or individual entry. The organizer’s Key dates tab shows current registration as open. Confirm remaining fixtures and roster dates with UCAN.",
+    "checkedOn": "2026-12-08"
   },
   {
     "id": "ucan-andheri-pickleball-dec-2026",
@@ -816,5 +1163,244 @@ export const listings = [
     "registrationUrl": "https://www.district.in/events/mercedes-benz-indian-padel-tour-grand-slam-130-mumbai-edition-jan7-2027-buy-tickets",
     "registrationNote": "Use the District participant booking and choose your team’s category.",
     "checkedOn": "2026-12-05"
+  },
+  {
+    "id": "sail-india-yai-senior-nationals-2027",
+    "title": "Sail India 2027 · YAI Senior National Championship",
+    "sport": "Sailing",
+    "type": "Tournament",
+    "area": "South Mumbai",
+    "date": "2027-01-27",
+    "endDate": "2027-02-02",
+    "timeNote": "Check the Notice of Race for measurement and racing schedules. The official notice board carries updates.",
+    "venue": "Girgaon Chowpatty, Marine Drive, Mumbai 400004. Racing is off Raj Bhavan.",
+    "host": "Army Yachting Node, Mumbai · Yachting Association of India",
+    "eligibility": "YAI membership or club affiliation as specified in the Notice of Race. The entry form requires a club stamp and signature. Bring a class-legal boat and proof of membership. One event per sailor. Under-18 sailors must submit parental consent.",
+    "level": "National championship and non-ranking classes",
+    "priceLabel": "Free–₹20,000",
+    "priceNote": "Standard entry per boat: free for Optimist and Wing Foil, ₹10,000 for a one-person boat and ₹20,000 for a two-person boat. Women’s classes receive a 50% standard-fee concession. Late rates are ₹12,000 per one-person boat, ₹24,000 per two-person boat and ₹2,000 per Optimist or Wing Foil entry. Support staff and team leaders pay ₹5,000 per person, or ₹7,000 late.",
+    "description": "A fleet-racing regatta at Girgaon Chowpatty with men’s, women’s, mixed and non-ranking classes.",
+    "categories": [
+      {
+        "name": "Men",
+        "notes": "49er, iQFOiL, ILCA 7 and Formula Kite."
+      },
+      {
+        "name": "Women",
+        "notes": "49er FX, iQFOiL, ILCA 6 and Formula Kite."
+      },
+      {
+        "name": "Mixed",
+        "notes": "470 and NACRA 17."
+      },
+      {
+        "name": "Non-ranking",
+        "fee": "Free standard entry",
+        "notes": "Optimist and Wing Foil. The Notice of Race lists ₹2,000 for a late entry."
+      }
+    ],
+    "deadline": "2027-01-09",
+    "deadlineLabel": "9 Jan 2027",
+    "sourceName": "Yachting Association of India · Notice of Race",
+    "sourceUrl": "https://www.yai.org.in/news/other-news/item/274-notice-of-race-for-the-sail-india-2027-yai-senior-nationals-2027-scheduled-from-27-jan-02-feb-2027-at-girgaon-chowpatty-mumbai.html",
+    "registrationUrl": "https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf",
+    "registrationNote": "Complete Addendum A and send it to the Army Yachting Node at the email published in section 4.2. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January.",
+    "checkedOn": "2026-12-09"
+  },
+  {
+    "id": "last-one-standing-mumbai-2026",
+    "title": "Last One Standing · Mumbai 2026",
+    "sport": "Fitness",
+    "type": "Tournament",
+    "area": "Goregaon",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "timeNote": "Start time not published.",
+    "venue": "Hall 4, Bombay Exhibition Centre, NESCO, Goregaon East, Mumbai",
+    "host": "Jerai Fitness",
+    "eligibility": "Medically fit adults aged 18 and older. Open to beginners and experienced athletes. Men’s singles below and above age 30 and women’s singles below and above age 25. The organizer does not specify where athletes aged exactly 30 or 25 are placed.",
+    "level": "Open, age divisions",
+    "priceLabel": "₹2,999",
+    "priceNote": "Per athlete, including GST.",
+    "description": "The inaugural strength and endurance championship from Jerai Fitness. Individual athletes compete in six scored stations.",
+    "categories": [
+      {
+        "name": "Men’s singles · Below 30",
+        "fee": "₹2,999 per athlete"
+      },
+      {
+        "name": "Men’s singles · Above 30",
+        "fee": "₹2,999 per athlete"
+      },
+      {
+        "name": "Women’s singles · Below 25",
+        "fee": "₹2,999 per athlete"
+      },
+      {
+        "name": "Women’s singles · Above 25",
+        "fee": "₹2,999 per athlete"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Jerai Fitness · Last One Standing",
+    "sourceUrl": "https://lastonestanding.in/",
+    "registrationUrl": "https://lastonestanding.in/",
+    "registrationNote": "Select Register Now on the official page to open the athlete form. The organizer lists 100 entries and requires an ID and participant photo.",
+    "checkedOn": "2026-12-10"
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "ad-pickle-marine-lines-2026-12-21",
+    "title": "AD Pickle",
+    "sport": "Pickleball",
+    "area": "Marine Lines",
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "timeNote": "3–7 pm IST. Report by 2:30 pm IST.",
+    "venue": "Jain Gymkhana, Marine Drive, Marine Lines, Mumbai",
+    "host": "Araham Jain",
+    "eligibility": "Open-skill men’s doubles pairs. Minimum age not published.",
+    "level": "Open",
+    "priceLabel": "₹2,500",
+    "priceNote": "Per doubles entry.",
+    "description": "Group matches followed by knockouts.",
+    "categories": [
+      {
+        "name": "Men’s doubles",
+        "fee": "₹2,500 per pair",
+        "notes": "Open skill level."
+      }
+    ],
+    "sourceName": "SkorX · organizer listing",
+    "sourceUrl": "https://skorx.in/tournaments/ad-pickle",
+    "registrationUrl": "https://skorx.in/register/ad-pickle",
+    "registrationNote": "Choose Men’s Doubles on the SkorX participant form and follow the partner entry instructions."
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "hudle-superyou-pickleball-mumbai-2026-12-23",
+    "title": "Hudle Community Championship Powered by SuperYou",
+    "sport": "Pickleball",
+    "area": "Lower Parel",
+    "date": "2026-12-23",
+    "endDate": "2026-12-23",
+    "timeNote": "8–11 pm IST.",
+    "venue": "Phoenix HSBC Racquet Club, Senapati Bapat Marg, Lower Parel, Mumbai",
+    "host": "Hudle · Rishikesh",
+    "eligibility": "Gender-neutral doubles teams. Beginner DUPR below 3.5 and intermediate below 3.8. Hudle checks ratings one day before the event. Minimum age not published.",
+    "level": "Beginner and intermediate",
+    "priceLabel": "₹1,299–1,599",
+    "priceNote": "₹1,299 per beginner team or ₹1,599 per intermediate team.",
+    "description": "DUPR-rated round robin with the top two teams from each group advancing to knockouts.",
+    "categories": [
+      {
+        "name": "Beginner doubles",
+        "fee": "₹1,299 per team",
+        "notes": "Gender-neutral. DUPR below 3.5."
+      },
+      {
+        "name": "Intermediate doubles",
+        "fee": "₹1,599 per team",
+        "notes": "Gender-neutral. DUPR below 3.8."
+      }
+    ],
+    "sourceName": "Hudle · organizer ticket page",
+    "sourceUrl": "https://hudle.in/events/hudle-community-championship-powered-by-superyou-pickleball/845118",
+    "registrationUrl": "https://hudle.in/events/hudle-community-championship-powered-by-superyou-pickleball/845118",
+    "registrationNote": "Select the matching team ticket on Hudle."
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "infinity-pro-pickleball-december-2026",
+    "title": "Infinity Pro Pickleball Tournament · December 2026",
+    "sport": "Pickleball",
+    "area": "Andheri",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "10 am–4 pm IST.",
+    "venue": "Infinity Pro Pickleball, Ansa Industrial Estate, Saki Naka–Chandivali, Andheri East, Mumbai",
+    "host": "SportLight India · Chirag Purii",
+    "eligibility": "Beginner and intermediate singles and gender-neutral doubles. The live tickets use DUPR below 3.5 for beginner and below 3.9 for intermediate. The description gives different limits, so confirm with the organizer if your rating is near a boundary. Minimum age not published.",
+    "level": "Beginner and intermediate",
+    "priceLabel": "₹700–1,500",
+    "priceNote": "Singles per player: ₹700 beginner or ₹800 intermediate. Doubles per team: ₹1,300 beginner or ₹1,500 intermediate.",
+    "description": "Four singles and doubles divisions in the organizer’s December tournament.",
+    "categories": [
+      {
+        "name": "Beginner singles",
+        "fee": "₹700 per player",
+        "notes": "Ticket label: DUPR below 3.5."
+      },
+      {
+        "name": "Intermediate singles",
+        "fee": "₹800 per player",
+        "notes": "Ticket label: DUPR below 3.9."
+      },
+      {
+        "name": "Beginner doubles",
+        "fee": "₹1,300 per team",
+        "notes": "Gender-neutral. Ticket label: DUPR below 3.5."
+      },
+      {
+        "name": "Intermediate doubles",
+        "fee": "₹1,500 per team",
+        "notes": "Gender-neutral. Ticket label: DUPR below 3.9."
+      }
+    ],
+    "sourceName": "Hudle · organizer ticket page",
+    "sourceUrl": "https://hudle.in/events/infinity-pro-pickleball-tournament-december-2026/167589",
+    "registrationUrl": "https://hudle.in/events/infinity-pro-pickleball-tournament-december-2026/167589",
+    "registrationNote": "Choose the applicable ticket on Hudle. The organizer description says up to 3.5 and 3.99, while the live ticket labels use below 3.5 and below 3.9."
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-11",
+    "id": "ucan-youth-cup-borivali-2027-01-10",
+    "title": "UCAN Youth Cup · January 2027",
+    "sport": "Football",
+    "area": "Borivali",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "Kickoff time not published.",
+    "venue": "St. Francis Turf, IC Colony, Borivali West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Academy team entries in U12 5v5, U14 7v7 and U16 7v7. U12 players were born in 2015–2017 and squads may have up to 10 players. U14 and U16 birth-year cutoffs are not published.",
+    "level": "Youth academy teams",
+    "priceLabel": "₹3,000–4,500",
+    "priceNote": "₹3,000 per U12 team and ₹4,500 per U14 or U16 team.",
+    "description": "Three academy football divisions with group games and knockouts on one day.",
+    "categories": [
+      {
+        "name": "U12 · 5v5",
+        "fee": "₹3,000 per team",
+        "notes": "Players born 2015–2017. Up to 10 players per squad."
+      },
+      {
+        "name": "U14 · 7v7",
+        "fee": "₹4,500 per team",
+        "notes": "Academy teams. Birth-year cutoff not published."
+      },
+      {
+        "name": "U16 · 7v7",
+        "fee": "₹4,500 per team",
+        "notes": "Academy teams. Birth-year cutoff not published."
+      }
+    ],
+    "sourceName": "UCAN Football · Youth Cup listings",
+    "sourceUrl": "https://www.ucanfootball.in/#programs",
+    "registrationUrl": "https://www.ucanfootball.in/#register",
+    "registrationNote": "Select your age division in the team registration form. UCAN’s three Key dates tabs show registration opened 9 December 2026 and is open."
   }
 ];
