@@ -1361,5 +1361,222 @@ export const listings = [
     "sourceUrl": "https://www.ucanfootball.in/#programs",
     "registrationUrl": "https://www.ucanfootball.in/#register",
     "registrationNote": "Select your age division in the team registration form. UCAN’s three Key dates tabs show registration opened 9 December 2026 and is open."
+  },
+  {
+    "id": "tsg-pickle4all-season-3-mumbai-2026",
+    "title": "TSG Pickle4All · Season 3",
+    "sport": "Pickleball",
+    "type": "Tournament",
+    "area": "Bandra",
+    "date": "2026-12-12",
+    "endDate": "2026-12-20",
+    "timeNote": "The organizer poster names 12, 13, 19 and 20 December. Division-level dates and reporting times are not published on the ticket page.",
+    "venue": "TSG Sports Arena, Apostolic Carmel High School, Hill Road, Bandra West, Mumbai",
+    "host": "Sports Gurukul Private Limited",
+    "eligibility": "Public singles and doubles. Gender-neutral U13 and U17, skill-capped and open entries, and 30+, split 35+, 40+, 50+ and combined-age divisions. See each ticket’s published label. The organizer has not published exact age cutoff dates.",
+    "level": "Youth, adult, skill-capped and open divisions",
+    "priceLabel": "₹1,199–3,599",
+    "priceNote": "Per singles player or doubles pair as shown by the participant fields on Hudle.",
+    "description": "Sports Gurukul’s third Pickle4All edition, staged over two December weekends according to the organizer’s poster.",
+    "categories": [
+      {
+        "name": "U13 gender-neutral singles",
+        "fee": "₹1,199 per player"
+      },
+      {
+        "name": "U17 gender-neutral singles",
+        "fee": "₹1,199 per player"
+      },
+      {
+        "name": "Gender-neutral singles · DUPR below 3.2",
+        "fee": "₹1,699 per player"
+      },
+      {
+        "name": "Men’s singles · DUPR below 3.7",
+        "fee": "₹1,699 per player"
+      },
+      {
+        "name": "Women’s singles · DUPR below 3.7",
+        "fee": "₹1,699 per player"
+      },
+      {
+        "name": "Men’s singles · DUPR below 4.3",
+        "fee": "₹1,699 per player"
+      },
+      {
+        "name": "30+ singles",
+        "fee": "₹1,699 per player"
+      },
+      {
+        "name": "40+ open singles",
+        "fee": "₹1,699 per player"
+      },
+      {
+        "name": "50+ singles",
+        "fee": "₹1,699 per player"
+      },
+      {
+        "name": "U13 gender-neutral doubles",
+        "fee": "₹2,299 per pair"
+      },
+      {
+        "name": "U17 gender-neutral doubles",
+        "fee": "₹2,299 per pair"
+      },
+      {
+        "name": "Open men’s singles",
+        "fee": "₹2,599 per player"
+      },
+      {
+        "name": "Gender-neutral doubles · DUPR below 3.2",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "Men’s doubles · DUPR below 3.7",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "Women’s doubles · DUPR below 3.7",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "Mixed doubles · DUPR below 3.7",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "Men’s doubles · DUPR below 4.3",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "Mixed doubles · DUPR below 4.3",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "30+ doubles",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "Split 35+ doubles",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "40+ open doubles",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "40+ open mixed doubles",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "40+ open women’s doubles",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "50+ mixed doubles",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "50+ doubles · 110+ combined age",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "50+ doubles · 115+ combined age",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "50+ doubles · 125+ combined age",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "50+ mystery doubles",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "50+ men’s doubles · DUPR below 4.3",
+        "fee": "₹2,599 per pair"
+      },
+      {
+        "name": "Open men’s doubles",
+        "fee": "₹3,599 per pair"
+      },
+      {
+        "name": "Open mixed doubles",
+        "fee": "₹3,599 per pair"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Sports Gurukul · official Hudle participant booking and poster",
+    "sourceUrl": "https://hudle.in/events/tsg-pickle4all-s3/646587",
+    "registrationUrl": "https://hudle.in/events/tsg-pickle4all-s3/646587",
+    "registrationNote": "The organizer’s Hudle page still offered participant tickets on 12 December. The first day had started when checked. Confirm the chosen division’s day before travelling.",
+    "reviewNote": "This listing uses the organizer’s registration page and poster, which give the Bandra West venue. The Indian Pickleball Association calendar gives All India Balkanji Bari for a Pickle4All Season 3 listing on 15–20 December, with the same named event contact. The relationship between the schedules is not published.",
+    "checkedOn": "2026-12-14"
+  },
+  {
+    "type": "Tournament",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-14",
+    "id": "ucan-pickleboss-pickleball-andheri-2027-01-24",
+    "title": "UCAN × Pickleboss Pickleball Tournament · January 2027",
+    "sport": "Pickleball",
+    "area": "Andheri",
+    "date": "2027-01-24",
+    "endDate": "2027-01-24",
+    "timeNote": "Division start times not published.",
+    "venue": "Andheri Sports Complex, J.P. Road, Andheri West, Mumbai",
+    "host": "UCAN Sports · Pickleboss",
+    "eligibility": "Eight doubles divisions. Beginner men’s, women’s and mixed teams require both players below 3.6 DUPR. Intermediate men’s and mixed teams require both players below 4.3. Intermediate 35 Split requires a DUPR below 4.3 with at least one player aged 35+. Open men’s and mixed age divisions require both players aged 40+.",
+    "level": "Beginner, intermediate and 40+ open",
+    "priceLabel": "₹1,800",
+    "priceNote": "Per doubles team in all eight divisions.",
+    "description": "One January event with eight separate doubles draws at Andheri Sports Complex.",
+    "categories": [
+      {
+        "name": "Beginner men’s doubles",
+        "fee": "₹1,800 per team",
+        "notes": "Both players below 3.6 DUPR."
+      },
+      {
+        "name": "Beginner women’s doubles",
+        "fee": "₹1,800 per team",
+        "notes": "Both players below 3.6 DUPR."
+      },
+      {
+        "name": "Beginner mixed doubles",
+        "fee": "₹1,800 per team",
+        "notes": "Both players below 3.6 DUPR."
+      },
+      {
+        "name": "Intermediate men’s doubles",
+        "fee": "₹1,800 per team",
+        "notes": "Both players below 4.3 DUPR."
+      },
+      {
+        "name": "Intermediate mixed doubles",
+        "fee": "₹1,800 per team",
+        "notes": "Both players below 4.3 DUPR."
+      },
+      {
+        "name": "Intermediate 35 Split doubles",
+        "fee": "₹1,800 per team",
+        "notes": "DUPR below 4.3. At least one player aged 35 or older."
+      },
+      {
+        "name": "40+ open men’s doubles",
+        "fee": "₹1,800 per team",
+        "notes": "Both players 40+. Open rating."
+      },
+      {
+        "name": "40+ open mixed doubles",
+        "fee": "₹1,800 per team",
+        "notes": "Both players 40+. Open rating."
+      }
+    ],
+    "sourceName": "UCAN Sports Racket · January competition and division pages",
+    "sourceUrl": "https://ucanracket.in/",
+    "registrationUrl": "https://ucanracket.in/#register",
+    "registrationNote": "Choose the 24 January division in the UCAN team entry form. The eight division pages show registration opened 9 December 2026 and remains open."
   }
 ];
