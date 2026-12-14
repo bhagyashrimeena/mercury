@@ -1509,9 +1509,9 @@ export const listings = [
     "sourceName": "Sports Gurukul · official Hudle participant booking and poster",
     "sourceUrl": "https://hudle.in/events/tsg-pickle4all-s3/646587",
     "registrationUrl": "https://hudle.in/events/tsg-pickle4all-s3/646587",
-    "registrationNote": "The organizer’s Hudle page still offered participant tickets on 12 December. The first day had started when checked. Confirm the chosen division’s day before travelling.",
+    "registrationNote": "Organizer participant tickets were verified on 12 December and rechecked on 14 December 2026 IST. The first weekend has passed. Confirm the chosen division’s day before travelling.",
     "reviewNote": "This listing uses the organizer’s registration page and poster, which give the Bandra West venue. The Indian Pickleball Association calendar gives All India Balkanji Bari for a Pickle4All Season 3 listing on 15–20 December, with the same named event contact. The relationship between the schedules is not published.",
-    "checkedOn": "2026-12-14"
+    "checkedOn": "2026-12-12"
   },
   {
     "type": "Tournament",
