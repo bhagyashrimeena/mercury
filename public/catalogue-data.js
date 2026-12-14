@@ -968,6 +968,37 @@ export const listings = [
     "checkedOn": "2026-12-05"
   },
   {
+    "id": "ucan-andheri-wednesday-5v5-2027-01-13",
+    "title": "UCAN Wednesday Night 5v5 Tournament · Andheri",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Andheri",
+    "date": "2027-01-13",
+    "endDate": "2027-01-13",
+    "timeNote": "8:00–11:00 pm IST.",
+    "venue": "Stellar World School Turf, Back Road, SV Patel Nagar, Andheri West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Open-category team entries. Five players on the field, with squads of up to eight. Age and gender conditions are not published.",
+    "level": "Open category",
+    "priceLabel": "₹5,000 per team",
+    "priceNote": "Team entry only.",
+    "description": "Eight-team 5v5 tournament with two groups and playoffs. Three group games per team.",
+    "categories": [
+      {
+        "name": "Open 5v5",
+        "fee": "₹5,000 per team",
+        "notes": "Five players on field including goalkeeper. Maximum eight players per squad."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "UCAN Football · Andheri Wednesday Night 5v5",
+    "sourceUrl": "https://www.ucanfootball.in/programs/35/details",
+    "registrationUrl": "https://www.ucanfootball.in/#register",
+    "registrationNote": "Select the January Andheri West Wednesday Night 5v5 team entry. UCAN’s Key dates tab lists registration open from 11 December 2026. Roster changes close 12 January at 11:59 pm IST. A separate entry deadline is not published.",
+    "checkedOn": "2026-12-14"
+  },
+  {
     "id": "ucan-borivali-wednesday-5v5-dec-2026",
     "title": "UCAN Wednesday Night 5v5 Tournament",
     "sport": "Football",
