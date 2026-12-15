@@ -1609,5 +1609,221 @@ export const listings = [
     "sourceUrl": "https://ucanracket.in/",
     "registrationUrl": "https://ucanracket.in/#register",
     "registrationNote": "Choose the 24 January division in the UCAN team entry form. The eight division pages show registration opened 9 December 2026 and remains open."
+  },
+  {
+    "sport": "Cricket",
+    "type": "Tournament",
+    "timeNote": "Match reporting time not published.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-15",
+    "id": "sbnpl-borivali-2027-01-26",
+    "title": "SBNPL",
+    "area": "Borivali",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "venue": "Eksar Dongri, Sai Baba Nagar, Borivali West, Mumbai",
+    "host": "Prashant Mandavkar",
+    "eligibility": "Individual player applications for an underarm cricket auction. Age, residency and skill conditions are not published.",
+    "level": "Individual player entry",
+    "priceLabel": "₹350 per player",
+    "priceNote": "The player fee is shown twice as 350. The listing shows two different captain figures and does not identify a confirmed captain fee.",
+    "description": "Four-team underarm cricket tournament with teams formed through a player auction.",
+    "categories": [
+      {
+        "name": "Individual player",
+        "fee": "₹350 per player",
+        "notes": "Auction-based selection."
+      }
+    ],
+    "sourceName": "Organizer tournament page on CricMatters",
+    "sourceUrl": "https://cricmatters.com/t/KQrn61C4AO3oxYln59ah",
+    "registrationUrl": "https://cricmatters.com/register/KQrn61C4AO3oxYln59ah",
+    "registrationNote": "CricMatters lists player registration as open and requires an account to enter. The 30 December auction is a separate milestone. The public link is for players."
+  },
+  {
+    "sport": "Cricket",
+    "type": "Tournament",
+    "timeNote": "Match reporting time not published.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-15",
+    "id": "sion-koliwada-premier-league-2027-01-30",
+    "title": "Sion Koliwada Premier League",
+    "area": "Sion",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "venue": "Dr. Ambedkar Garden, Leelabai Kasbe Marg, Guru Teg Bahadur Nagar, Sion East, Mumbai 400037",
+    "host": "Saisha Sachin",
+    "eligibility": "Individual player applications for an overarm cricket auction. Age, residency and skill conditions are not published.",
+    "level": "Individual player entry",
+    "priceLabel": "₹1,000 per player",
+    "priceNote": "Per individual player entry.",
+    "description": "Six-team overarm cricket tournament in a five-over format. Players enter individually for the auction.",
+    "categories": [
+      {
+        "name": "Individual player",
+        "fee": "₹1,000 per player",
+        "notes": "Auction-based selection."
+      }
+    ],
+    "sourceName": "Organizer tournament page on CricMatters",
+    "sourceUrl": "https://cricmatters.com/t/ooSxdFQWdizGAic0lQ8Q",
+    "registrationUrl": "https://cricmatters.com/register/ooSxdFQWdizGAic0lQ8Q",
+    "registrationNote": "CricMatters lists player registration as open and requires an account to enter. The 12 January auction is a separate milestone."
+  },
+  {
+    "id": "iml-mumbai-inter-city-mahjong-league-2026-27",
+    "title": "IML Mumbai Inter City League 2026–27",
+    "sport": "Mahjong",
+    "type": "League",
+    "area": "Mumbai",
+    "date": "2026-12-22",
+    "endDate": "2027-03-11",
+    "timeNote": "All rounds 2–5 pm IST. 22 December is the first remaining round with places verified on 15 December.",
+    "venue": "The Gated Community, Juhu; Mahjerie, Shakti Mills, Mahalaxmi; 1 BAM, KL Regalia, Linking Road, Khar/Bandra West, Mumbai",
+    "host": "Indian Mahjong League · Lets Mahjong",
+    "eligibility": "Individual players who already know Taiwanese Mahjong and can record their own scores. Current members and non-members may enter. Minimum age is not published.",
+    "level": "Prior Taiwanese Mahjong knowledge required",
+    "priceLabel": "₹6,000–6,999 per player",
+    "priceNote": "One league pass includes up to four rounds. ₹6,000 for existing IML members. ₹6,999 including one-year membership for non-members.",
+    "description": "Mumbai league standings use the best three of up to four scores. The edition began on 14 December. The 16 December Mahjerie round was full when checked. The 22 December Juhu round was selectable, and later months’ places were not available to choose yet.",
+    "categories": [
+      {
+        "name": "IML member league pass",
+        "fee": "₹6,000 per player",
+        "notes": "Member sign-in via the organizer event page."
+      },
+      {
+        "name": "Non-member league and membership pass",
+        "fee": "₹6,999 per player",
+        "notes": "Includes one-year membership. On 15 December, the 22 December Juhu round had available places."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Indian Mahjong League Mumbai competition page",
+    "sourceUrl": "https://www.indianmahjongleague.com/inter-city-league/mumbai",
+    "registrationUrl": "https://www.indianmahjongleague.com/mumbai-special",
+    "registrationNote": "The published schedule includes Juhu on 18 January, 8 February and 8 March; Mahalaxmi on 20 January, 10 February and 9 March; and Khar/Bandra West on 22 January, 11 February and 11 March. Later months open separately. The official event page links existing members to the ₹6,000 registration route.",
+    "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "lions-maharashtra-state-ranking-carrom-girgaon-2027",
+    "title": "1st Lions International District 3231 A1 Maharashtra State Ranking Carrom Tournament",
+    "sport": "Carrom",
+    "type": "Tournament",
+    "area": "Girgaon",
+    "date": "2027-01-16",
+    "endDate": "2027-01-18",
+    "timeNote": "Matches from 8:30 am IST daily.",
+    "venue": "Chittapavan Brahman Sangh, S. V. Sovani Marg, Girgaon, Mumbai 400004",
+    "host": "Lions International District 3231 A1 · Chittapavan Brahman Sangh",
+    "eligibility": "Men’s and women’s singles through an affiliated district association. Under-18 boys and girls may enter the respective singles divisions at the reduced fee.",
+    "level": "State ranking singles",
+    "priceLabel": "₹350–700 per player",
+    "priceNote": "₹700 per player for men’s or women’s singles, or ₹350 for under-18 players. MCA lists a separate ₹100 season player registration fee.",
+    "description": "State ranking carrom tournament sanctioned by the Maharashtra and Mumbai District Carrom Associations.",
+    "categories": [
+      {
+        "name": "Men’s singles",
+        "fee": "₹700 per player, or ₹350 for U18, plus ₹100 MCA season registration"
+      },
+      {
+        "name": "Women’s singles",
+        "fee": "₹700 per player, or ₹350 for U18, plus ₹100 MCA season registration"
+      }
+    ],
+    "deadline": "2027-01-02T20:00:00+05:30",
+    "deadlineLabel": "2 January 2027, by 8 pm IST. Office accepts entries from 6 to 8 pm IST.",
+    "sourceName": "Maharashtra Carrom Association",
+    "sourceUrl": "https://maharashtracarromassociation.com/2026_lions_international_district_3231_a1_state_ranking_carrom_tournament.php",
+    "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_lions_international_district_3231_a1_state_ranking_carrom_tournament_entry_form.pdf",
+    "registrationNote": "Submit the official participant form through a Maharashtra Carrom Association affiliated district association to the MCA office in Mahim.",
+    "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "maharashtra-state-carrom-sub-junior-60-dadar-2027",
+    "title": "60th Sub-Junior Maharashtra State Carrom Championship",
+    "sport": "Carrom",
+    "type": "Tournament",
+    "area": "Dadar",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "timeNote": "Report 8 am IST. Matches from 9 am IST.",
+    "venue": "Central Railway Institute Hall, between Western Railway platform 5 and Central Railway platform 6, near Shankar Mandir, Dadar, Mumbai 400028",
+    "host": "Maharashtra Carrom Association · Central Railway Institute Dadar",
+    "eligibility": "Boys’ and girls’ singles in the listed age groups, with age as of 19 January 2027. Enter through a Maharashtra Carrom Association affiliated district association and provide proof of age.",
+    "level": "Age-group state championship",
+    "priceLabel": "₹700 per player",
+    "priceNote": "₹700 entry fee per player plus ₹100 MCA season player registration fee as listed.",
+    "description": "The Sub-Junior state championship lists four boys’ and girls’ singles categories. District associations submit the participant form.",
+    "categories": [
+      {
+        "name": "Sub-junior boys’ U14 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Sub-junior girls’ U14 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Cadet boys’ U12 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Cadet girls’ U12 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      }
+    ],
+    "deadline": "2027-01-04T20:00:00+05:30",
+    "deadlineLabel": "4 January 2027, by 8 pm IST. Office accepts entries from 6 to 8 pm IST.",
+    "sourceName": "Maharashtra Carrom Association",
+    "sourceUrl": "https://maharashtracarromassociation.com/2026_60th_sub_junior_maharashtra_state_carrom_championship.php",
+    "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_60th_sub_junior_maharashtra_state_carrom_championship_entry_form.pdf",
+    "registrationNote": "Use the official entry form and submit through the affiliated district association to the MCA office in Mahim with proof of age.",
+    "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "maharashtra-state-carrom-junior-60-dadar-2027",
+    "title": "60th Junior Maharashtra State Carrom Championship",
+    "sport": "Carrom",
+    "type": "Tournament",
+    "area": "Dadar",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "timeNote": "Report 8 am IST. Matches from 9 am IST.",
+    "venue": "Central Railway Institute Hall, between Western Railway platform 5 and Central Railway platform 6, near Shankar Mandir, Dadar, Mumbai 400028",
+    "host": "Maharashtra Carrom Association · Central Railway Institute Dadar",
+    "eligibility": "Boys’ and girls’ singles in the listed age groups, with age as of 20 January 2027. Enter through a Maharashtra Carrom Association affiliated district association and provide proof of age.",
+    "level": "Age-group state championship",
+    "priceLabel": "₹700 per player",
+    "priceNote": "₹700 entry fee per player plus ₹100 MCA season player registration fee as listed.",
+    "description": "The Junior state championship lists four boys’ and girls’ singles categories. District associations submit the participant form.",
+    "categories": [
+      {
+        "name": "Junior boys’ U18 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Junior girls’ U18 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Youth boys’ U21 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Youth girls’ U21 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      }
+    ],
+    "deadline": "2027-01-04T20:00:00+05:30",
+    "deadlineLabel": "4 January 2027, by 8 pm IST. Office accepts entries from 6 to 8 pm IST.",
+    "sourceName": "Maharashtra Carrom Association",
+    "sourceUrl": "https://maharashtracarromassociation.com/2026_60th_junior_maharashtra_state_carrom_championship.php",
+    "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_60th_junior_maharashtra_state_carrom_championship_entry_form.pdf",
+    "registrationNote": "Use the official entry form and submit through the affiliated district association to the MCA office in Mahim with proof of age.",
+    "checkedOn": "2026-12-15"
   }
 ];
