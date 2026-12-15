@@ -314,6 +314,42 @@ export const listings = [
     "checkedOn": "2026-11-10"
   },
   {
+    "id": "kaivalya-open-rapid-blitz-3-tardeo-2027",
+    "title": "3rd Kaivalya Championship Open Rapid & Blitz",
+    "sport": "Chess",
+    "type": "Tournament",
+    "area": "Tardeo",
+    "date": "2027-01-23",
+    "endDate": "2027-01-24",
+    "timeNote": "Youth age-group sessions on 23 January. Open rapid and blitz on 24 January; see the organizer circular for reporting times.",
+    "venue": "Lady Engineer High School, Gamadia Colony Road, Tardeo, Mumbai 400007",
+    "host": "Kaivalya Chess Academy · Mumbai City District Chess Association",
+    "eligibility": "Open rapid and blitz are open to all ratings and genders. The organizer circular separately lists youth U6, U7, U8, U9, U10, U11, U12 and U15 sessions, with separate prize tables for boys and girls. Confirm age-group entry availability and cutoff dates with the organizer.",
+    "level": "Open rapid and blitz",
+    "priceLabel": "See organizer",
+    "priceNote": "Entry fee not published in the public entry page or organizer circular.",
+    "description": "Over-the-board winter chess edition. This listing verifies the public open rapid and blitz entry route.",
+    "categories": [
+      {
+        "name": "Open rapid",
+        "fee": "Not published",
+        "notes": "24 January. Open to all ratings and genders."
+      },
+      {
+        "name": "Open blitz",
+        "fee": "Not published",
+        "notes": "24 January. Open to all ratings and genders."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Kaivalya organizer circular via Chess Events",
+    "sourceUrl": "https://chessevents.co.in/wp-content/uploads/2026/12/ST-MH-Rapid-070102.pdf",
+    "registrationUrl": "https://circlechess.com/events/tournaments/Maharashtra/Mumbai/OPEN-Blitz-Rapid-3rd-Kaivalya-Championship-Rapid-Blitz-2027/095e7060-3282-4d55-8822-7eb623291a20",
+    "registrationNote": "CircleChess shows participant entries and an active Register button for the open edition. A CircleChess sign-in is required. The youth sessions are present in the circular and their availability was not separately verified.",
+    "checkedOn": "2026-12-15"
+  },
+  {
     "id": "mumbai-masters-chess-3-2026",
     "title": "3rd Mumbai Masters Chess Tournament",
     "sport": "Chess",
