@@ -1707,5 +1707,123 @@ export const listings = [
     "registrationUrl": "https://www.indianmahjongleague.com/mumbai-special",
     "registrationNote": "The published schedule includes Juhu on 18 January, 8 February and 8 March; Mahalaxmi on 20 January, 10 February and 9 March; and Khar/Bandra West on 22 January, 11 February and 11 March. Later months open separately. The official event page links existing members to the ₹6,000 registration route.",
     "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "lions-maharashtra-state-ranking-carrom-girgaon-2027",
+    "title": "1st Lions International District 3231 A1 Maharashtra State Ranking Carrom Tournament",
+    "sport": "Carrom",
+    "type": "Tournament",
+    "area": "Girgaon",
+    "date": "2027-01-16",
+    "endDate": "2027-01-18",
+    "timeNote": "Matches from 8:30 am IST daily.",
+    "venue": "Chittapavan Brahman Sangh, S. V. Sovani Marg, Girgaon, Mumbai 400004",
+    "host": "Lions International District 3231 A1 · Chittapavan Brahman Sangh",
+    "eligibility": "Men’s and women’s singles through an affiliated district association. Under-18 boys and girls may enter the respective singles divisions at the reduced fee.",
+    "level": "State ranking singles",
+    "priceLabel": "₹350–700 per player",
+    "priceNote": "₹700 per player for men’s or women’s singles, or ₹350 for under-18 players. MCA lists a separate ₹100 season player registration fee.",
+    "description": "State ranking carrom tournament sanctioned by the Maharashtra and Mumbai District Carrom Associations.",
+    "categories": [
+      {
+        "name": "Men’s singles",
+        "fee": "₹700 per player, or ₹350 for U18, plus ₹100 MCA season registration"
+      },
+      {
+        "name": "Women’s singles",
+        "fee": "₹700 per player, or ₹350 for U18, plus ₹100 MCA season registration"
+      }
+    ],
+    "deadline": "2027-01-02T20:00:00+05:30",
+    "deadlineLabel": "2 January 2027, by 8 pm IST. Office accepts entries from 6 to 8 pm IST.",
+    "sourceName": "Maharashtra Carrom Association",
+    "sourceUrl": "https://maharashtracarromassociation.com/2026_lions_international_district_3231_a1_state_ranking_carrom_tournament.php",
+    "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_lions_international_district_3231_a1_state_ranking_carrom_tournament_entry_form.pdf",
+    "registrationNote": "Submit the official participant form through a Maharashtra Carrom Association affiliated district association to the MCA office in Mahim.",
+    "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "maharashtra-state-carrom-sub-junior-60-dadar-2027",
+    "title": "60th Sub-Junior Maharashtra State Carrom Championship",
+    "sport": "Carrom",
+    "type": "Tournament",
+    "area": "Dadar",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "timeNote": "Report 8 am IST. Matches from 9 am IST.",
+    "venue": "Central Railway Institute Hall, between Western Railway platform 5 and Central Railway platform 6, near Shankar Mandir, Dadar, Mumbai 400028",
+    "host": "Maharashtra Carrom Association · Central Railway Institute Dadar",
+    "eligibility": "Boys’ and girls’ singles in the listed age groups, with age as of 19 January 2027. Enter through a Maharashtra Carrom Association affiliated district association and provide proof of age.",
+    "level": "Age-group state championship",
+    "priceLabel": "₹700 per player",
+    "priceNote": "₹700 entry fee per player plus ₹100 MCA season player registration fee as listed.",
+    "description": "The Sub-Junior state championship lists four boys’ and girls’ singles categories. District associations submit the participant form.",
+    "categories": [
+      {
+        "name": "Sub-junior boys’ U14 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Sub-junior girls’ U14 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Cadet boys’ U12 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Cadet girls’ U12 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      }
+    ],
+    "deadline": "2027-01-04T20:00:00+05:30",
+    "deadlineLabel": "4 January 2027, by 8 pm IST. Office accepts entries from 6 to 8 pm IST.",
+    "sourceName": "Maharashtra Carrom Association",
+    "sourceUrl": "https://maharashtracarromassociation.com/2026_60th_sub_junior_maharashtra_state_carrom_championship.php",
+    "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_60th_sub_junior_maharashtra_state_carrom_championship_entry_form.pdf",
+    "registrationNote": "Use the official entry form and submit through the affiliated district association to the MCA office in Mahim with proof of age.",
+    "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "maharashtra-state-carrom-junior-60-dadar-2027",
+    "title": "60th Junior Maharashtra State Carrom Championship",
+    "sport": "Carrom",
+    "type": "Tournament",
+    "area": "Dadar",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "timeNote": "Report 8 am IST. Matches from 9 am IST.",
+    "venue": "Central Railway Institute Hall, between Western Railway platform 5 and Central Railway platform 6, near Shankar Mandir, Dadar, Mumbai 400028",
+    "host": "Maharashtra Carrom Association · Central Railway Institute Dadar",
+    "eligibility": "Boys’ and girls’ singles in the listed age groups, with age as of 20 January 2027. Enter through a Maharashtra Carrom Association affiliated district association and provide proof of age.",
+    "level": "Age-group state championship",
+    "priceLabel": "₹700 per player",
+    "priceNote": "₹700 entry fee per player plus ₹100 MCA season player registration fee as listed.",
+    "description": "The Junior state championship lists four boys’ and girls’ singles categories. District associations submit the participant form.",
+    "categories": [
+      {
+        "name": "Junior boys’ U18 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Junior girls’ U18 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Youth boys’ U21 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      },
+      {
+        "name": "Youth girls’ U21 singles",
+        "fee": "₹700 per player + ₹100 MCA season registration"
+      }
+    ],
+    "deadline": "2027-01-04T20:00:00+05:30",
+    "deadlineLabel": "4 January 2027, by 8 pm IST. Office accepts entries from 6 to 8 pm IST.",
+    "sourceName": "Maharashtra Carrom Association",
+    "sourceUrl": "https://maharashtracarromassociation.com/2026_60th_junior_maharashtra_state_carrom_championship.php",
+    "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_60th_junior_maharashtra_state_carrom_championship_entry_form.pdf",
+    "registrationNote": "Use the official entry form and submit through the affiliated district association to the MCA office in Mahim with proof of age.",
+    "checkedOn": "2026-12-15"
   }
 ];
