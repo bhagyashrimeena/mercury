@@ -1609,5 +1609,67 @@ export const listings = [
     "sourceUrl": "https://ucanracket.in/",
     "registrationUrl": "https://ucanracket.in/#register",
     "registrationNote": "Choose the 24 January division in the UCAN team entry form. The eight division pages show registration opened 9 December 2026 and remains open."
+  },
+  {
+    "sport": "Cricket",
+    "type": "Tournament",
+    "timeNote": "Match reporting time not published.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-15",
+    "id": "sbnpl-borivali-2027-01-26",
+    "title": "SBNPL",
+    "area": "Borivali",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "venue": "Eksar Dongri, Sai Baba Nagar, Borivali West, Mumbai",
+    "host": "Prashant Mandavkar",
+    "eligibility": "Individual player applications for an underarm cricket auction. Age, residency and skill conditions are not published.",
+    "level": "Individual player entry",
+    "priceLabel": "₹350 per player",
+    "priceNote": "The player fee is shown twice as 350. The listing shows two different captain figures and does not identify a confirmed captain fee.",
+    "description": "Four-team underarm cricket tournament with teams formed through a player auction.",
+    "categories": [
+      {
+        "name": "Individual player",
+        "fee": "₹350 per player",
+        "notes": "Auction-based selection."
+      }
+    ],
+    "sourceName": "Organizer tournament page on CricMatters",
+    "sourceUrl": "https://cricmatters.com/t/KQrn61C4AO3oxYln59ah",
+    "registrationUrl": "https://cricmatters.com/register/KQrn61C4AO3oxYln59ah",
+    "registrationNote": "CricMatters lists player registration as open and requires an account to enter. The 30 December auction is a separate milestone. The public link is for players."
+  },
+  {
+    "sport": "Cricket",
+    "type": "Tournament",
+    "timeNote": "Match reporting time not published.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "checkedOn": "2026-12-15",
+    "id": "sion-koliwada-premier-league-2027-01-30",
+    "title": "Sion Koliwada Premier League",
+    "area": "Sion",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "venue": "Dr. Ambedkar Garden, Leelabai Kasbe Marg, Guru Teg Bahadur Nagar, Sion East, Mumbai 400037",
+    "host": "Saisha Sachin",
+    "eligibility": "Individual player applications for an overarm cricket auction. Age, residency and skill conditions are not published.",
+    "level": "Individual player entry",
+    "priceLabel": "₹1,000 per player",
+    "priceNote": "Per individual player entry.",
+    "description": "Six-team overarm cricket tournament in a five-over format. Players enter individually for the auction.",
+    "categories": [
+      {
+        "name": "Individual player",
+        "fee": "₹1,000 per player",
+        "notes": "Auction-based selection."
+      }
+    ],
+    "sourceName": "Organizer tournament page on CricMatters",
+    "sourceUrl": "https://cricmatters.com/t/ooSxdFQWdizGAic0lQ8Q",
+    "registrationUrl": "https://cricmatters.com/register/ooSxdFQWdizGAic0lQ8Q",
+    "registrationNote": "CricMatters lists player registration as open and requires an account to enter. The 12 January auction is a separate milestone."
   }
 ];
