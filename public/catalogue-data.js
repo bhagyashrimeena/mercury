@@ -345,47 +345,6 @@ export const listings = [
     "reviewNote": "The 11 December launch account confirms the route through Hiranandani Gardens and Downtown Powai, finishing on Central Avenue. See https://maharashtrasnews.com/?p=783"
   },
   {
-    "type": "Race",
-    "deadline": "2026-12-14",
-    "deadlineLabel": "14 December 2026 (India Running; time not published)",
-    "checkedOn": "2026-12-14",
-    "id": "kisna-diamond-marathon-bkc-2027-01-10",
-    "title": "Kisna Diamond Marathon 2027 · Run for Swachh Bharat",
-    "sport": "Running",
-    "area": "BKC",
-    "date": "2027-01-10",
-    "endDate": "2027-01-10",
-    "timeNote": "India Running lists 5 am IST. Individual wave times not published.",
-    "venue": "Bharat Diamond Bourse, Bandra Kurla Complex, Bandra East, Mumbai 400051",
-    "host": "Hari Krishna Group · KISNA Diamond Marathon",
-    "eligibility": "5 km age 10+, 10 km age 15+, and 21 km age 18+. A parent or guardian must sign the declaration for participants under 18. The organizer will set award age bands after entries.",
-    "level": "Open chip-timed races",
-    "priceLabel": "₹499–699",
-    "priceNote": "Per runner on India Running. 5 km ₹499, 10 km ₹599 and 21 km ₹699. Handling fees may apply.",
-    "description": "Three chip-timed running distances starting from Bharat Diamond Bourse.",
-    "categories": [
-      {
-        "name": "5 km timed run",
-        "fee": "₹499 per runner",
-        "notes": "Age 10+."
-      },
-      {
-        "name": "10 km timed run",
-        "fee": "₹599 per runner",
-        "notes": "Age 15+."
-      },
-      {
-        "name": "21 km timed half marathon",
-        "fee": "₹699 per runner",
-        "notes": "Age 18+."
-      }
-    ],
-    "sourceName": "India Running · Hari Krishna Group race listing",
-    "sourceUrl": "https://www.indiarunning.com/events/kisna_diamond_marathon_2027__run_for_swachh_bharat_31896",
-    "registrationUrl": "https://registrations.indiarunning.com/kisna_diamond_marathon_2027__run_for_swachh_bharat_31896",
-    "registrationNote": "All three India Running participant tickets were selectable on 13 December. India Running’s event directory lists the 14 December cutoff for this checkout."
-  },
-  {
     "id": "sitara-run-five-gardens-2027-01-31",
     "title": "Sitara Run 2027",
     "sport": "Running",
