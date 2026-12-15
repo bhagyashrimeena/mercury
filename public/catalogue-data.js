@@ -1671,5 +1671,41 @@ export const listings = [
     "sourceUrl": "https://cricmatters.com/t/ooSxdFQWdizGAic0lQ8Q",
     "registrationUrl": "https://cricmatters.com/register/ooSxdFQWdizGAic0lQ8Q",
     "registrationNote": "CricMatters lists player registration as open and requires an account to enter. The 12 January auction is a separate milestone."
+  },
+  {
+    "id": "iml-mumbai-inter-city-mahjong-league-2026-27",
+    "title": "IML Mumbai Inter City League 2026–27",
+    "sport": "Mahjong",
+    "type": "League",
+    "area": "Mumbai",
+    "date": "2026-12-22",
+    "endDate": "2027-03-11",
+    "timeNote": "All rounds 2–5 pm IST. 22 December is the first remaining round with places verified on 15 December.",
+    "venue": "The Gated Community, Juhu; Mahjerie, Shakti Mills, Mahalaxmi; 1 BAM, KL Regalia, Linking Road, Khar/Bandra West, Mumbai",
+    "host": "Indian Mahjong League · Lets Mahjong",
+    "eligibility": "Individual players who already know Taiwanese Mahjong and can record their own scores. Current members and non-members may enter. Minimum age is not published.",
+    "level": "Prior Taiwanese Mahjong knowledge required",
+    "priceLabel": "₹6,000–6,999 per player",
+    "priceNote": "One league pass includes up to four rounds. ₹6,000 for existing IML members. ₹6,999 including one-year membership for non-members.",
+    "description": "Mumbai league standings use the best three of up to four scores. The edition began on 14 December. The 16 December Mahjerie round was full when checked. The 22 December Juhu round was selectable, and later months’ places were not available to choose yet.",
+    "categories": [
+      {
+        "name": "IML member league pass",
+        "fee": "₹6,000 per player",
+        "notes": "Member sign-in via the organizer event page."
+      },
+      {
+        "name": "Non-member league and membership pass",
+        "fee": "₹6,999 per player",
+        "notes": "Includes one-year membership. On 15 December, the 22 December Juhu round had available places."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Indian Mahjong League Mumbai competition page",
+    "sourceUrl": "https://www.indianmahjongleague.com/inter-city-league/mumbai",
+    "registrationUrl": "https://www.indianmahjongleague.com/mumbai-special",
+    "registrationNote": "The published schedule includes Juhu on 18 January, 8 February and 8 March; Mahalaxmi on 20 January, 10 February and 9 March; and Khar/Bandra West on 22 January, 11 February and 11 March. Later months open separately. The official event page links existing members to the ₹6,000 registration route.",
+    "checkedOn": "2026-12-15"
   }
 ];
