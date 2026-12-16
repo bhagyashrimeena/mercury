@@ -1825,5 +1825,47 @@ export const listings = [
     "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_60th_junior_maharashtra_state_carrom_championship_entry_form.pdf",
     "registrationNote": "Use the official entry form and submit through the affiliated district association to the MCA office in Mahim with proof of age.",
     "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "parle-mahotsav-marathon-10k-vile-parle-2026",
+    "title": "25th Parle Mahotsav Marathon 2026",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Vile Parle East",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "timeNote": "10 km starts at 6 am IST.",
+    "venue": "Waman Mangesh Dubhashi Maidan, Gujarat Society Road, Vile Parle East, Mumbai 400057",
+    "host": "Vile Parle Cultural Centre",
+    "eligibility": "Individual 10 km. Men’s and women’s categories in each of four age bands: 15–30, 31–45, 46–55 and 56 or older.",
+    "level": "Public age-group race",
+    "priceLabel": "₹500 per runner",
+    "priceNote": "₹500 base entry per runner. The registration page quotes ₹549 including taxes and fees.",
+    "description": "A 10 km individual race with eight prize categories. The organizer’s festival schedule confirms the course starts at Waman Mangesh Dubhashi Maidan.",
+    "categories": [
+      {
+        "name": "Men and women · 15–30",
+        "fee": "₹500 per runner"
+      },
+      {
+        "name": "Men and women · 31–45",
+        "fee": "₹500 per runner"
+      },
+      {
+        "name": "Men and women · 46–55",
+        "fee": "₹500 per runner"
+      },
+      {
+        "name": "Men and women · 56+",
+        "fee": "₹500 per runner"
+      }
+    ],
+    "deadline": "2026-12-20T11:00:00+05:30",
+    "deadlineLabel": "Booking platform cutoff 20 December 2026, 11 am IST or when sold out. Race starts earlier, at 6 am IST.",
+    "sourceName": "Vile Parle Cultural Centre · runINDIA",
+    "sourceUrl": "https://www.runindia.in/index.php/events/ODpmceLU3blrcksBQ7mi9A",
+    "registrationUrl": "https://www.runindia.in/index.php/events/ODpmceLU3blrcksBQ7mi9A/register-wizard",
+    "registrationNote": "Choose the individual 10 km participant entry on the official ticket page. Use the 6 am race start when planning entry and arrival.",
+    "checkedOn": "2026-12-16"
   }
 ];
