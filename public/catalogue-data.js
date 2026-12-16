@@ -1887,5 +1887,51 @@ export const listings = [
     "registrationUrl": "https://www.instagram.com/ossimumbai_/reel/Dg0G83TRAz2/",
     "registrationNote": "Call the event heads at 9223311149 or 9326400921 for team registration.",
     "checkedOn": "2026-12-16"
+  },
+  {
+    "id": "almighty-fc-champions-cup-andheri-2026",
+    "title": "Almighty FC Champions Cup 2026",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Andheri West",
+    "date": "2026-12-26",
+    "endDate": "2026-12-26",
+    "timeNote": "Not published",
+    "venue": "Celebration Sports Club, Lokhandwala, Andheri West, Mumbai",
+    "host": "Almighty FC",
+    "eligibility": "Youth team divisions by birth year: U8 (2019–2020), U10 (2017–2018), U12 (2015–2016), U14 (2013–2014), and U16 (2011–2012). Gender and roster requirements are not published.",
+    "level": "Youth age-group teams",
+    "priceLabel": "₹3,000 per team",
+    "priceNote": "The tournament poster quotes a ₹3,000 registration amount and the organizer invites team registrations.",
+    "description": "Youth football cup with five age-group divisions at Celebration Sports Club in Lokhandwala.",
+    "categories": [
+      {
+        "name": "U8 · born 2019–2020",
+        "fee": "₹3,000 per team"
+      },
+      {
+        "name": "U10 · born 2017–2018",
+        "fee": "₹3,000 per team"
+      },
+      {
+        "name": "U12 · born 2015–2016",
+        "fee": "₹3,000 per team"
+      },
+      {
+        "name": "U14 · born 2013–2014",
+        "fee": "₹3,000 per team"
+      },
+      {
+        "name": "U16 · born 2011–2012",
+        "fee": "₹3,000 per team"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Almighty FC · organizer announcement",
+    "sourceUrl": "https://www.instagram.com/reel/DgEQY-iTbPC/",
+    "registrationUrl": "https://www.instagram.com/reel/DgEQY-iTbPC/",
+    "registrationNote": "The organizer asks teams to register by contacting 7387508614.",
+    "checkedOn": "2026-12-16"
   }
 ];
