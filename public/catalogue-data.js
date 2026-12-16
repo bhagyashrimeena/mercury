@@ -1825,5 +1825,67 @@ export const listings = [
     "registrationUrl": "https://maharashtracarromassociation.com/download/entry_form/2026/2026_60th_junior_maharashtra_state_carrom_championship_entry_form.pdf",
     "registrationNote": "Use the official entry form and submit through the affiliated district association to the MCA office in Mahim with proof of age.",
     "checkedOn": "2026-12-15"
+  },
+  {
+    "id": "ossi-golden-super-cup-football-goregaon-2026",
+    "title": "Golden Super Cup Football Tournament 2026",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Goregaon East",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "timeNote": "Not published",
+    "venue": "St. Pius College, Goregaon East, Mumbai",
+    "host": "OSSI Sports Ventures",
+    "eligibility": "Boys’ and girls’ teams. U10: born 2017–2018. U12: born 2015–2016. U14: born 2013–2014.",
+    "level": "Youth age-group teams",
+    "priceLabel": "₹4,960–₹6,960 per team",
+    "priceNote": "₹4,960 per U10 or U12 team and ₹6,960 per U14 team.",
+    "description": "Youth football tournament with at least three games per team. U10 and U12 play five-a-side. U14 plays seven-a-side.",
+    "categories": [
+      {
+        "name": "U10 · five-a-side",
+        "fee": "₹4,960 per team"
+      },
+      {
+        "name": "U12 · five-a-side",
+        "fee": "₹4,960 per team"
+      },
+      {
+        "name": "U14 · seven-a-side",
+        "fee": "₹6,960 per team"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "OSSI Sports Ventures · Golden Super Cup announcement",
+    "sourceUrl": "https://www.instagram.com/ossimumbai_/p/DgDBlf7CMgg/",
+    "registrationUrl": "https://www.instagram.com/ossimumbai_/p/DgDBlf7CMgg/",
+    "registrationNote": "The organizer is taking entries by phone or WhatsApp at 8850276075 or 8655739370, subject to team slot availability.",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "id": "ossi-golden-willow-cricket-goregaon-2026",
+    "title": "Golden Willow Championship – Men’s Edition 2026",
+    "sport": "Cricket",
+    "type": "Tournament",
+    "area": "Goregaon East",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "timeNote": "Not published",
+    "venue": "St. Pius Sports Complex, Vishveshwar Nagar, Goregaon East, Mumbai 400063",
+    "host": "OSSI Sports Ventures",
+    "eligibility": "Men aged 16 or older on amateur tennis-ball cricket teams. Professional overarm and underarm players and leather-ball players are ineligible.",
+    "level": "Amateur teams",
+    "priceLabel": "₹5,775 per team",
+    "priceNote": "₹5,775 team entry fee.",
+    "description": "Men’s tennis-ball cricket tournament with nine players and two substitutes per team.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "OSSI Sports Ventures · Golden Willow Championship announcement",
+    "sourceUrl": "https://www.instagram.com/ossimumbai_/reel/Dg0G83TRAz2/",
+    "registrationUrl": "https://www.instagram.com/ossimumbai_/reel/Dg0G83TRAz2/",
+    "registrationNote": "Call the event heads at 9223311149 or 9326400921 for team registration.",
+    "checkedOn": "2026-12-16"
   }
 ];
