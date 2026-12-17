@@ -1933,5 +1933,73 @@ export const listings = [
     "registrationUrl": "https://www.instagram.com/reel/DgEQY-iTbPC/",
     "registrationNote": "The organizer asks teams to register by contacting 7387508614.",
     "checkedOn": "2026-12-16"
+  },
+  {
+    "id": "shanya-mumbai-christmas-open-pickleball-prabhadevi-2026",
+    "title": "Mumbai Christmas Open 2026",
+    "sport": "Pickleball",
+    "type": "Tournament",
+    "area": "Prabhadevi",
+    "timeNote": "Match schedule from the organizer",
+    "venue": "Iron Pickleball, first floor, Richa Realtors, Gokhale Road, near Parel Bus Depot, Prabhadevi, Mumbai 400025",
+    "host": "Shanya Limited",
+    "level": "Open skill level",
+    "sourceName": "Shanya Limited · PickleHunter",
+    "registrationNote": "Choose the division on PickleHunter. Doubles entry is paid as a team.",
+    "checkedOn": "2026-12-17",
+    "date": "2026-12-25",
+    "endDate": "2026-12-25",
+    "eligibility": "Men’s singles and open doubles. Doubles teams may have any gender combination. Open skill level. Age limits are not published.",
+    "priceLabel": "₹1,200 per singles player · ₹2,400 per doubles team",
+    "priceNote": "₹1,200 per player per division. Doubles teams pay ₹2,400 per team.",
+    "description": "Open-skill knockout competition at Iron Pickleball. One game to 15.",
+    "categories": [
+      {
+        "name": "Men’s singles",
+        "fee": "₹1,200 per player"
+      },
+      {
+        "name": "Open doubles · any gender combination",
+        "fee": "₹2,400 per team"
+      }
+    ],
+    "deadline": "2026-12-20T00:00:00+05:30",
+    "deadlineLabel": "20 December 2026, 12:00 am IST (midnight at the start of 20 December)",
+    "sourceUrl": "https://picklehunter.com/tournament/mumbai-christmas-open-w7fx",
+    "registrationUrl": "https://picklehunter.com/tournament/mumbai-christmas-open-w7fx"
+  },
+  {
+    "id": "shanya-fresh-start-smash-pickleball-prabhadevi-2027",
+    "title": "Fresh Start Smash 2027",
+    "sport": "Pickleball",
+    "type": "Tournament",
+    "area": "Prabhadevi",
+    "timeNote": "Match schedule from the organizer",
+    "venue": "Iron Pickleball, first floor, Richa Realtors, Gokhale Road, near Parel Bus Depot, Prabhadevi, Mumbai 400025",
+    "host": "Shanya Limited",
+    "level": "Open skill level",
+    "sourceName": "Shanya Limited · PickleHunter",
+    "registrationNote": "Choose the division on PickleHunter. Doubles entry is paid as a team.",
+    "checkedOn": "2026-12-17",
+    "date": "2027-01-03",
+    "endDate": "2027-01-03",
+    "eligibility": "Open singles for any gender and women’s doubles for two female players. Open skill level. Age limits are not published.",
+    "priceLabel": "₹800 per singles player · ₹1,600 per doubles team",
+    "priceNote": "₹800 per player per division. Doubles teams pay ₹1,600 per team.",
+    "description": "Open-skill knockout competition at Iron Pickleball. One game to 15.",
+    "categories": [
+      {
+        "name": "Open singles · any gender",
+        "fee": "₹800 per player"
+      },
+      {
+        "name": "Women’s doubles",
+        "fee": "₹1,600 per team"
+      }
+    ],
+    "deadline": "2026-12-31T00:00:00+05:30",
+    "deadlineLabel": "31 December 2026, 12:00 am IST (midnight at the start of 31 December)",
+    "sourceUrl": "https://picklehunter.com/tournament/fresh-start-smash-2027-mhky",
+    "registrationUrl": "https://picklehunter.com/tournament/fresh-start-smash-2027-mhky"
   }
 ];
