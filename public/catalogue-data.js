@@ -25,6 +25,70 @@ export const listings = [
     "checkedOn": "2026-11-09"
   },
   {
+    "id": "bcas-turf-cricket-juhu-2027",
+    "title": "BCAS Turf Cricket 2027 · 3rd Edition",
+    "sport": "Cricket",
+    "type": "Tournament",
+    "area": "Juhu",
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "timeNote": "10 am to 6 pm IST",
+    "venue": "Gallant Sports Club (TurfStation), JVPD Grounds opposite PVR Cinema, Juhu, Mumbai 400049",
+    "host": "Bombay Chartered Accountants’ Society",
+    "eligibility": "Individual entrants provide an ICAI membership number. The form accepts answers from BCAS members and non-members. The organizer also accepts entries from CA firms, which may pick three players. Seven more are drawn from individual entries.",
+    "level": "Individual and CA firm entries",
+    "priceLabel": "₹700 per player · ₹15,000 + GST per firm team",
+    "priceNote": "Individual price includes GST. Firm team price excludes GST.",
+    "description": "The third BCAS turf cricket tournament includes individual player registration and a separate CA firm team entry route.",
+    "categories": [
+      {
+        "name": "Individual player",
+        "fee": "₹700 per player, including GST"
+      },
+      {
+        "name": "CA firm team",
+        "fee": "₹15,000 per team + GST"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Bombay Chartered Accountants’ Society · event page",
+    "sourceUrl": "https://bcasonline.org/events/bcas-turf-cricket-2027/",
+    "registrationUrl": "https://pages.razorpay.com/BCAS-Cricket-2027",
+    "registrationNote": "Use the official BCAS Razorpay page for individual entry. The organizer’s event poster lists separate contacts for CA firm teams. Individual places are first come, first served.",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "id": "udcs-battlegrounds-enigma-kalina-2027",
+    "title": "Battlegrounds ENIGMA Series · ENIGMA 2.0",
+    "sport": "Esports",
+    "type": "Tournament",
+    "area": "Kalina",
+    "date": "2027-01-16",
+    "endDate": "2027-01-16",
+    "timeNote": "Festival check-in from 9 am IST. Tournament start time not published.",
+    "venue": "Department of Computer Science, University of Mumbai, Vidyanagari campus, Kalina, Santacruz East, Mumbai 400098",
+    "host": "Department of Computer Science, University of Mumbai",
+    "eligibility": "Bachelor’s and master’s students across Maharashtra. Solo entrants or teams of up to three. A verified college profile and valid college ID are required.",
+    "level": "Student esports tournament",
+    "priceLabel": "₹149 per solo or team entry",
+    "priceNote": "One ₹149 fee covers a solo entry or a team entry of up to three.",
+    "description": "Battlegrounds competition at the ENIGMA 2.0 Techfest.",
+    "categories": [
+      {
+        "name": "Solo or team of up to three",
+        "fee": "₹149 per entry"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "ENIGMA 2.0 · University of Mumbai event page",
+    "sourceUrl": "https://www.enigmaudcs.in/events/bges",
+    "registrationUrl": "https://www.enigmaudcs.in/events/bges",
+    "registrationNote": "Open the official event page and select Register Now. Sign in and verify your college profile to continue.",
+    "checkedOn": "2026-12-17"
+  },
+  {
     "id": "mumbai-flex-nov-2026",
     "title": "Mumbai Singles Flex League",
     "sport": "Tennis",
