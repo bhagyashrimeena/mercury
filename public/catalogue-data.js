@@ -282,6 +282,44 @@ export const listings = [
     "checkedOn": "2026-11-09"
   },
   {
+    "id": "nitrrothon-mumbai-breach-candy-2027",
+    "title": "Nitrrothon Mumbai 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Breach Candy",
+    "date": "2027-01-24",
+    "endDate": "2027-01-24",
+    "timeNote": "Report at 5 am IST. Race starts 5:30 am IST.",
+    "venue": "Nitrro Bespoke Fitness, Hubtown Skybay, Breach Candy, Cumballa Hill, Mumbai 400026",
+    "host": "Nitrro Fitness",
+    "eligibility": "Runners aged 16 or older. Individual 3 km fun run and 5 km run. Bring a valid government-issued photo ID.",
+    "level": "Open to all running levels aged 16+",
+    "priceLabel": "₹599–₹899 per runner",
+    "priceNote": "CityWoofer prices: ₹599 for 3 km and ₹899 for 5 km per runner.",
+    "description": "The 3 km and 5 km events both start and finish at Nitrro Bespoke Fitness in Breach Candy.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹599 per runner",
+        "deadline": "2027-01-22T11:08:00+05:30",
+        "deadlineLabel": "22 January 2027, 11:08 am IST on CityWoofer"
+      },
+      {
+        "name": "5 km run",
+        "fee": "₹899 per runner",
+        "deadline": "2027-01-22T11:10:00+05:30",
+        "deadlineLabel": "22 January 2027, 11:10 am IST on CityWoofer"
+      }
+    ],
+    "deadline": "2027-01-22T11:10:00+05:30",
+    "deadlineLabel": "22 January 2027, 11:08 am IST for 3 km and 11:10 am IST for 5 km, on CityWoofer",
+    "sourceName": "Nitrro Fitness · CityWoofer",
+    "sourceUrl": "https://www.citywoofer.com/e/nitrrothon-mumbai-2027",
+    "registrationUrl": "https://www.citywoofer.com/ticket/nitrrothon-mumbai-2027",
+    "registrationNote": "Select the participant distance on the CityWoofer registration page.",
+    "checkedOn": "2026-12-18"
+  },
+  {
     "id": "indianoil-wnc-navy-half-marathon-2026",
     "title": "IndianOil WNC Navy Half Marathon 2026",
     "sport": "Running",
