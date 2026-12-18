@@ -89,6 +89,37 @@ export const listings = [
     "checkedOn": "2026-12-17"
   },
   {
+    "id": "cfa-cup-season-2-football-chandivali-2027",
+    "title": "CFA Cup · Season 2",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Chandivali",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "Reporting time not published",
+    "venue": "Ansa Industrial Estate, C Wing, Saki Vihar Road, Chandivali, Saki Naka, Mumbai 400072",
+    "host": "Chandivali Football Academy",
+    "eligibility": "Under-20 team division. The organizer’s age-cutoff line specifies birth year 2007. The poster does not specify gender eligibility or a minimum age.",
+    "level": "Under-20 teams",
+    "priceLabel": "₹3,000 per team",
+    "priceNote": "Single team entry fee.",
+    "description": "Single-elimination youth tournament with six players and two substitutes per team. Matches are 16 minutes.",
+    "categories": [
+      {
+        "name": "Under-20 · six players and two substitutes",
+        "fee": "₹3,000 per team",
+        "notes": "Organizer poster specifies age cutoff: born 2007."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Chandivali Football Academy · official tournament poster",
+    "sourceUrl": "https://www.instagram.com/cfafootballacademy/p/DgooAchzsPC/",
+    "registrationUrl": "https://www.instagram.com/cfafootballacademy/p/DgooAchzsPC/",
+    "registrationNote": "The organizer lists +91 8692870263 and +91 8369405168 for team registration.",
+    "checkedOn": "2026-12-18"
+  },
+  {
     "id": "mumbai-flex-nov-2026",
     "title": "Mumbai Singles Flex League",
     "sport": "Tennis",
