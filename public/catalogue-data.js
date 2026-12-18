@@ -2065,5 +2065,43 @@ export const listings = [
     "deadlineLabel": "31 December 2026, 12:00 am IST (midnight at the start of 31 December)",
     "sourceUrl": "https://picklehunter.com/tournament/fresh-start-smash-2027-mhky",
     "registrationUrl": "https://picklehunter.com/tournament/fresh-start-smash-2027-mhky"
+  },
+  {
+    "id": "courtly-city-league-pickleball-bandra-2027",
+    "title": "Courtly City League · Mumbai",
+    "sport": "Pickleball",
+    "type": "League",
+    "area": "Bandra West",
+    "date": "2027-01-22",
+    "endDate": "2027-01-24",
+    "timeNote": "3 pm to 10 pm IST, as listed by Courtly",
+    "venue": "Otters Club, Carter Road, Bandra West, Mumbai, Maharashtra",
+    "host": "Courtly",
+    "eligibility": "Maharashtra-based players. Pro Men, Pro Women and Pro 35+ Men. Applicants must pass eligibility verification and shortlisting. Players participate if drafted by a franchise.",
+    "level": "Pro player auction",
+    "priceLabel": "Free per player",
+    "priceNote": "Courtly lists ₹0 per player in all three divisions.",
+    "description": "Round-robin and knockout league. Public player registration is for consideration for the franchise auction.",
+    "categories": [
+      {
+        "name": "Pro Men",
+        "fee": "Free per player"
+      },
+      {
+        "name": "Pro Women",
+        "fee": "Free per player"
+      },
+      {
+        "name": "Pro 35+ Men",
+        "fee": "Free per player"
+      }
+    ],
+    "deadline": "2026-12-20",
+    "deadlineLabel": "20 December 2026",
+    "sourceName": "Courtly · official player-registration page",
+    "sourceUrl": "https://www.mycourtly.com/events/0Cduq2e0OGMN",
+    "registrationUrl": "https://www.mycourtly.com/events/0Cduq2e0OGMN",
+    "registrationNote": "Apply through the Courtly app from the official event page. Individual entry is subject to eligibility verification, shortlisting and franchise selection.",
+    "checkedOn": "2026-12-18"
   }
 ];
