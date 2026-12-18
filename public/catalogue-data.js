@@ -349,31 +349,7 @@ export const listings = [
     "registrationNote": "CircleChess shows participant entries and an active Register button for the open edition. A CircleChess sign-in is required. The youth sessions are present in the circular and their availability was not separately verified.",
     "checkedOn": "2026-12-15"
   },
-  {
-    "id": "mumbai-masters-chess-3-2026",
-    "title": "3rd Mumbai Masters Chess Tournament",
-    "sport": "Chess",
-    "type": "Tournament",
-    "area": "Dadar",
-    "date": "2026-12-19",
-    "endDate": "2026-12-19",
-    "timeNote": "Confirm reporting time with the organizer",
-    "venue": "Shardashram International School, Bhavani Shankar Road, Dadar West, Mumbai 400028",
-    "host": "Wisdom Chess Academy",
-    "eligibility": "Open gender and rating categories. Check the organizer’s brochure for any age-specific conditions.",
-    "level": "Open",
-    "priceLabel": "Not published",
-    "priceNote": "Check the brochure or confirm the current fee with the organizer.",
-    "description": "An open rapid chess competition with a 15-minute time control and a three-second increment.",
-    "deadline": "2026-12-17",
-    "deadlineLabel": "17 December 2026 (closing time not published)",
-    "sourceName": "Chess-Results · organizer listing",
-    "sourceUrl": "https://s3.chess-results.com/test/tnr1529436.aspx?lan=1&turdet=YES",
-    "registrationUrl": "https://circlechess.com/events/tournaments/Maharashtra/India/Rapid-3rd-Mumbai-Masters-Chess-Tournament-2026/aef8583d-dde2-43e4-9967-f9fdb665ab2e",
-    "registrationNote": "Use Register on the CircleChess event page.",
-    "checkedOn": "2026-12-05"
-  },
-  {
+ {
     "id": "ashtavinayak-fide-rapid-2-2026",
     "title": "2nd Ashtavinayak Group All India FIDE Rapid Rating Chess Tournament",
     "sport": "Chess",
