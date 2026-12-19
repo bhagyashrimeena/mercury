@@ -313,6 +313,82 @@ export const listings = [
     "checkedOn": "2026-11-09"
   },
   {
+    "id": "nitrrothon-mumbai-breach-candy-2027",
+    "title": "Nitrrothon Mumbai 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Breach Candy",
+    "date": "2027-01-24",
+    "endDate": "2027-01-24",
+    "timeNote": "Report at 5 am IST. Race starts 5:30 am IST.",
+    "venue": "Nitrro Bespoke Fitness, Hubtown Skybay, Breach Candy, Cumballa Hill, Mumbai 400026",
+    "host": "Nitrro Fitness",
+    "eligibility": "Runners aged 16 or older. Individual 3 km fun run and 5 km run. Bring a valid government-issued photo ID.",
+    "level": "Open to all running levels aged 16+",
+    "priceLabel": "₹599–₹899 per runner",
+    "priceNote": "CityWoofer prices: ₹599 for 3 km and ₹899 for 5 km per runner.",
+    "description": "The 3 km and 5 km events both start and finish at Nitrro Bespoke Fitness in Breach Candy.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹599 per runner",
+        "deadline": "2027-01-22T11:08:00+05:30",
+        "deadlineLabel": "22 January 2027, 11:08 am IST on CityWoofer"
+      },
+      {
+        "name": "5 km run",
+        "fee": "₹899 per runner",
+        "deadline": "2027-01-22T11:10:00+05:30",
+        "deadlineLabel": "22 January 2027, 11:10 am IST on CityWoofer"
+      }
+    ],
+    "deadline": "2027-01-22T11:10:00+05:30",
+    "deadlineLabel": "22 January 2027, 11:08 am IST for 3 km and 11:10 am IST for 5 km, on CityWoofer",
+    "sourceName": "Nitrro Fitness · CityWoofer",
+    "sourceUrl": "https://www.citywoofer.com/e/nitrrothon-mumbai-2027",
+    "registrationUrl": "https://www.citywoofer.com/ticket/nitrrothon-mumbai-2027",
+    "registrationNote": "Select the participant distance on the CityWoofer registration page.",
+    "checkedOn": "2026-12-18"
+  },
+  {
+    "id": "sportives-kids-cyclothon-7-goregaon-2027",
+    "title": "Sportives Kids Cyclothon 7.0",
+    "sport": "Cycling",
+    "type": "Race",
+    "area": "Goregaon West",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
+    "timeNote": "Event from 6 to 10 am IST. Race categories scheduled between 7:15 and 7:45 am IST.",
+    "venue": "Mindspace Landscape Garden, MDP Road, Goregaon West, Mumbai 400104",
+    "host": "Sportives",
+    "eligibility": "Competitive children’s categories by age on event day. A parent or guardian registers the rider. The organizer awards trophies to the top boys and girls in each race.",
+    "level": "Chip-timed age-group races",
+    "priceLabel": "₹599–₹699 per rider",
+    "priceNote": "₹599 for 3 km, ₹649 for 6 km and ₹699 for 9 km, per rider.",
+    "description": "Three chip-timed cycling races for children at Mindspace Landscape Garden.",
+    "categories": [
+      {
+        "name": "3 km Mini Racers · up to 10 years",
+        "fee": "₹599 per rider"
+      },
+      {
+        "name": "6 km Speedsters · up to 13 years",
+        "fee": "₹649 per rider"
+      },
+      {
+        "name": "9 km Challengers · up to 17 years",
+        "fee": "₹699 per rider"
+      }
+    ],
+    "deadline": "2027-01-31T23:45:00+05:30",
+    "deadlineLabel": "31 January 2027, 11:45 pm IST, from the organizer’s registration countdown",
+    "sourceName": "Sportives · official event registration",
+    "sourceUrl": "https://www.sportives.in/event/kids-cyclothon-60-40/register",
+    "registrationUrl": "https://www.sportives.in/event/kids-cyclothon-60-40/register",
+    "registrationNote": "A parent or guardian should select the appropriate timed race on the Sportives event page.",
+    "checkedOn": "2026-12-18"
+  },
+  {
     "id": "indianoil-wnc-navy-half-marathon-2026",
     "title": "IndianOil WNC Navy Half Marathon 2026",
     "sport": "Running",
