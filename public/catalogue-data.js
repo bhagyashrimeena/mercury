@@ -2134,5 +2134,173 @@ export const listings = [
     "registrationUrl": "https://www.mycourtly.com/events/0Cduq2e0OGMN",
     "registrationNote": "Apply through the Courtly app from the official event page. Individual entry is subject to eligibility verification, shortlisting and franchise selection.",
     "checkedOn": "2026-12-18"
+  },
+  {
+    "id": "cycling-carnival-andheri-2027",
+    "title": "Cycling Carnival 2027",
+    "sport": "Cycling",
+    "type": "Race",
+    "area": "Andheri East",
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "timeNote": "From 3 pm IST",
+    "venue": "St. Dominic Savio High School Grounds, Mahakali Caves Road, Andheri East, Mumbai",
+    "host": "Troika Events and Sports",
+    "eligibility": "Individual boys’ and girls’ divisions for ages 10–12, 12–16 and 16–20, and men’s and women’s divisions for ages 20–45 and 45+. The form requests proof of age. One event per rider.",
+    "level": "Youth and adult individual divisions",
+    "priceLabel": "₹300 per rider",
+    "priceNote": "The official form lists a single entry fee per rider.",
+    "description": "Floodlit individual circuit races over three or six laps, by age division.",
+    "categories": [
+      {
+        "name": "Ages 10–12",
+        "fee": "₹300 per rider",
+        "notes": "1 km, three laps; separate male and female divisions."
+      },
+      {
+        "name": "Ages 12–16",
+        "fee": "₹300 per rider",
+        "notes": "2 km, six laps; separate male and female divisions."
+      },
+      {
+        "name": "Ages 16–20",
+        "fee": "₹300 per rider",
+        "notes": "2 km, six laps; separate male and female divisions."
+      },
+      {
+        "name": "Ages 20–45",
+        "fee": "₹300 per rider",
+        "notes": "2 km, six laps; separate male and female divisions."
+      },
+      {
+        "name": "Ages 45+",
+        "fee": "₹300 per rider",
+        "notes": "2 km, six laps; separate male and female divisions."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Cycling Carnival · official participant form",
+    "sourceUrl": "https://forms.gle/z8n8LF4TjsyAdhiU8",
+    "registrationUrl": "https://forms.gle/z8n8LF4TjsyAdhiU8",
+    "registrationNote": "Use the event’s participant form. Follow its age verification and entry instructions.",
+    "checkedOn": "2026-12-19"
+  },
+  {
+    "id": "chesskraft-age-category-rapid-29-kandivali-2027",
+    "title": "29th Chesskraft Academy One Day Age-Category Rapid Chess Tournament",
+    "sport": "Chess",
+    "type": "Tournament",
+    "area": "Kandivali West",
+    "date": "2027-01-17",
+    "endDate": "2027-01-17",
+    "timeNote": "Morning rounds from 9 am IST and afternoon rounds from 1:30 pm IST; check the division schedule.",
+    "venue": "Swami Vivekanand International School, Kandivali West Branch, Mumbai 400067",
+    "host": "Chesskraft Academy",
+    "eligibility": "U7, U8, U9, U10, U11, U12, U13 and U16 as of 1 January 2027. Boys and girls compete together. Open to all ratings.",
+    "level": "Junior age divisions",
+    "priceLabel": "₹600–₹1,200 per player",
+    "priceNote": "₹600 for the first 50 entries, Chesskraft students and players who played five Chesskraft events in 2026; otherwise ₹800 through 2 January, ₹1,000 through 12 January and ₹1,200 thereafter.",
+    "description": "Over-the-board rapid chess under Swiss rules, 15 minutes plus a three-second increment.",
+    "categories": [
+      {
+        "name": "Under 7",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2020; see the organizer’s fee tiers."
+      },
+      {
+        "name": "Under 8",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2019; see the organizer’s fee tiers."
+      },
+      {
+        "name": "Under 9",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2018; see the organizer’s fee tiers."
+      },
+      {
+        "name": "Under 10",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2017; see the organizer’s fee tiers."
+      },
+      {
+        "name": "Under 11",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2016; see the organizer’s fee tiers."
+      },
+      {
+        "name": "Under 12",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2015; see the organizer’s fee tiers."
+      },
+      {
+        "name": "Under 13",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2014; see the organizer’s fee tiers."
+      },
+      {
+        "name": "Under 16",
+        "fee": "₹600–₹1,200 per player",
+        "notes": "Born on or after 1 January 2011; see the organizer’s fee tiers."
+      }
+    ],
+    "deadline": "2027-01-16T22:00:00+05:30",
+    "deadlineLabel": "16 January 2027, 10 pm IST",
+    "sourceName": "Chesskraft Academy · tournament circular on CircleChess",
+    "sourceUrl": "https://cc-tournaments.s3.ap-south-1.amazonaws.com/brochures/70410.pdf?v=1",
+    "registrationUrl": "https://circlechess.com/registration?id=70410",
+    "registrationNote": "The organizer’s CircleChess entry link leads to WhatsApp for registration.",
+    "checkedOn": "2026-12-19"
+  },
+  {
+    "id": "sportives-smiley-obstacle-race-malad-2027-02-27",
+    "title": "Sportives Smiley Obstacle Run",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Malad West",
+    "date": "2027-02-27",
+    "endDate": "2027-02-27",
+    "timeNote": "5:30 am to 10 am IST on the organizer’s checkout",
+    "venue": "Inorbit Mall Malad, Link Road, Malad West, Mumbai",
+    "host": "Sportives",
+    "eligibility": "Basic obstacle race for ages up to 10. Timed Smiley obstacle race divisions up to ages 8, 13 and 17, and for ages 18 and over. Age on event day.",
+    "level": "Youth and adult obstacle races",
+    "priceLabel": "₹699–₹799 per runner",
+    "priceNote": "Basic obstacle race ₹699 per runner; timed Smiley obstacle race ₹799 per runner.",
+    "description": "Competitive obstacle race categories available through Sportives’ checkout. The organizer also runs separate non-competitive activities.",
+    "categories": [
+      {
+        "name": "Basic obstacle race · ages up to 10",
+        "fee": "₹699 per runner",
+        "notes": "Distance not published"
+      },
+      {
+        "name": "Smiley obstacle race · ages up to 8",
+        "fee": "₹799 per runner",
+        "notes": "350 m"
+      },
+      {
+        "name": "Smiley obstacle race · ages up to 13",
+        "fee": "₹799 per runner",
+        "notes": "600 m"
+      },
+      {
+        "name": "Smiley obstacle race · ages up to 17",
+        "fee": "₹799 per runner",
+        "notes": "850 m"
+      },
+      {
+        "name": "Smiley obstacle race · ages 18+",
+        "fee": "₹799 per runner",
+        "notes": "1,100 m"
+      }
+    ],
+    "deadline": "2027-01-24T23:45:00+05:30",
+    "deadlineLabel": "24 January 2027, 11:45 pm IST",
+    "sourceName": "Sportives · live event registration",
+    "sourceUrl": "https://www.sportives.in/event/sportivestm-smiley-obstacle-run-39/register",
+    "registrationUrl": "https://www.sportives.in/event/sportivestm-smiley-obstacle-run-39/register",
+    "registrationNote": "Use the race ticket selector. The checkout header lists the current date, 27 February 2027; older event copy remains below it.",
+    "checkedOn": "2026-12-19"
   }
 ];
