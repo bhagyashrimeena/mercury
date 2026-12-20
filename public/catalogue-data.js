@@ -376,47 +376,6 @@ export const listings = [
   {
     "sport": "Chess",
     "type": "Tournament",
-    "deadline": "2026-12-19",
-    "deadlineLabel": "19 Dec 2026",
-    "checkedOn": "2026-12-11",
-    "host": "RGS Chess Station",
-    "venue": "Vanita Vikas School Hall, near Ghatkopar railway station, Ghatkopar East, Mumbai",
-    "area": "Ghatkopar",
-    "timeNote": "Morning round 1 at 9:30 am IST. Afternoon round 1 at 2 pm IST.",
-    "level": "Open age divisions",
-    "sourceName": "RGS Chess Station · tournament circular",
-    "id": "rgs-genz-legends-rapid-chess-2026-12-20",
-    "title": "3rd RGS Battle of GenZ, Legends & Age Group Rapid Chess Tournament",
-    "date": "2026-12-20",
-    "endDate": "2026-12-20",
-    "eligibility": "Morning: GenZ (born 1997–2012), U8, U10 and U14. Afternoon: Legends (born before 1997), U7, U9, U11 and U16. Men and women play together. A 55+ prize is offered within Legends.",
-    "priceLabel": "₹800–1,500",
-    "priceNote": "Per player: ₹800 for one session or ₹1,500 for both.",
-    "description": "Rapid chess across two sessions. Competitors may choose one division per session.",
-    "categories": [
-      {
-        "name": "Morning · GenZ, U8, U10, U14",
-        "fee": "₹800 per player for one session",
-        "notes": "GenZ: 1997–2012. U8: born from 1 Jan 2018. U10: from 1 Jan 2016. U14: from 1 Jan 2012."
-      },
-      {
-        "name": "Afternoon · Legends, U7, U9, U11, U16",
-        "fee": "₹800 per player for one session",
-        "notes": "Legends: before 1 Jan 1997. U7: from 1 Jan 2019. U9: from 1 Jan 2017. U11: from 1 Jan 2015. U16: from 1 Jan 2010."
-      },
-      {
-        "name": "Morning and afternoon",
-        "fee": "₹1,500 per player for both sessions",
-        "notes": "Choose one eligible division in each session."
-      }
-    ],
-    "sourceUrl": "https://cbin.b-cdn.net/cbin/event-brochures/01M8YJNV9F1SAR4ED66R788CZT.pdf",
-    "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdhwfR536EfIZiuXC6MZg2IRAzpY64C3x8kdrTYo9lIIjC0GQ/viewform",
-    "registrationNote": "The organizer’s form was accepting responses on 11 December. The circular lists both entry options and asks players to complete the form after payment."
-  },
-  {
-    "sport": "Chess",
-    "type": "Tournament",
     "deadline": null,
     "deadlineLabel": "Not published",
     "checkedOn": "2026-12-11",
