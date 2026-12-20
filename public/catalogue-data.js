@@ -2134,5 +2134,78 @@ export const listings = [
     "registrationUrl": "https://www.mycourtly.com/events/0Cduq2e0OGMN",
     "registrationNote": "Apply through the Courtly app from the official event page. Individual entry is subject to eligibility verification, shortlisting and franchise selection.",
     "checkedOn": "2026-12-18"
+  },
+  {
+    "id": "ucan-wednesday-5v5-borivali-2027-01-06",
+    "title": "UCAN Wednesday Night 5v5 Tournament · Borivali",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Borivali West",
+    "date": "2027-01-06",
+    "endDate": "2027-01-06",
+    "timeNote": "8 pm to 11 pm IST",
+    "venue": "St. Francis Turf, Borivali West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Open-category 5v5 teams. Maximum squad of eight including three substitutes. Age and gender restrictions are not published.",
+    "level": "Open 5v5 teams",
+    "priceLabel": "₹3,500 per team",
+    "priceNote": "Single fee per registered team.",
+    "description": "One-night tournament with three group games guaranteed per team and playoffs.",
+    "categories": [
+      {
+        "name": "Open 5v5",
+        "fee": "₹3,500 per team",
+        "notes": "Five on the pitch with up to three rolling substitutes."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "UCAN Sports · official January Borivali tournament page",
+    "sourceUrl": "https://www.ucanfootball.in/programs/36/details",
+    "registrationUrl": "https://www.ucanfootball.in/?program_id=36&type=team",
+    "registrationNote": "Registration opened 14 December. A UCAN account is required. The organizer specifies a roster lock on 5 January 2027 at 11:59 pm IST and does not publish a separate entry deadline.",
+    "checkedOn": "2026-12-20"
+  },
+  {
+    "id": "undisputed-breaking-mumbai-qualifier-2027",
+    "title": "FUJIFILM instax Undisputed Mumbai Qualifier",
+    "sport": "Breaking",
+    "type": "Tournament",
+    "area": "Lower Parel",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "timeNote": "Competitor check-in from 10 am IST",
+    "venue": "Phoenix Palladium, 462 Senapati Bapat Marg, Lower Parel, Mumbai",
+    "host": "Undisputed Masters · The Notorious IBE",
+    "eligibility": "Under-17 solo juniors, all-age solo women and solo men, and all-age five-person crews.",
+    "level": "Junior, open solos and crew qualifier",
+    "priceLabel": "Free",
+    "priceNote": "Free competitor entry for every division.",
+    "description": "Mumbai qualifier for the Undisputed Breaking World Championship, with one-on-one and five-on-five battles.",
+    "categories": [
+      {
+        "name": "Solo Junior · under 17",
+        "fee": "Free per competitor"
+      },
+      {
+        "name": "Solo Women · all ages",
+        "fee": "Free per competitor"
+      },
+      {
+        "name": "Solo Men · all ages",
+        "fee": "Free per competitor"
+      },
+      {
+        "name": "Crew 5v5 · all ages",
+        "fee": "Free per crew"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Undisputed Masters · official Mumbai qualifier",
+    "sourceUrl": "https://undisputedmasters.com/mumbai/",
+    "registrationUrl": "https://and8.dance/en/e/5791/register",
+    "registrationNote": "Register on and8.dance with an account. Choose the 1vs1 or Crew vs Crew tab. The 10 am check-in is an event-day time.",
+    "checkedOn": "2026-12-20"
   }
 ];
