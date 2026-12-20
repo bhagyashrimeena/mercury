@@ -2134,5 +2134,47 @@ export const listings = [
     "registrationUrl": "https://www.mycourtly.com/events/0Cduq2e0OGMN",
     "registrationNote": "Apply through the Courtly app from the official event page. Individual entry is subject to eligibility verification, shortlisting and franchise selection.",
     "checkedOn": "2026-12-18"
+  },
+  {
+    "id": "undisputed-breaking-mumbai-qualifier-2027",
+    "title": "FUJIFILM instax Undisputed Mumbai Qualifier",
+    "sport": "Breaking",
+    "type": "Tournament",
+    "area": "Lower Parel",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "timeNote": "Competitor check-in from 10 am IST",
+    "venue": "Phoenix Palladium, 462 Senapati Bapat Marg, Lower Parel, Mumbai",
+    "host": "Undisputed Masters · The Notorious IBE",
+    "eligibility": "Under-17 solo juniors, all-age solo women and solo men, and all-age five-person crews.",
+    "level": "Junior, open solos and crew qualifier",
+    "priceLabel": "Free",
+    "priceNote": "Free competitor entry for every division.",
+    "description": "Mumbai qualifier for the Undisputed Breaking World Championship, with one-on-one and five-on-five battles.",
+    "categories": [
+      {
+        "name": "Solo Junior · under 17",
+        "fee": "Free per competitor"
+      },
+      {
+        "name": "Solo Women · all ages",
+        "fee": "Free per competitor"
+      },
+      {
+        "name": "Solo Men · all ages",
+        "fee": "Free per competitor"
+      },
+      {
+        "name": "Crew 5v5 · all ages",
+        "fee": "Free per crew"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Undisputed Masters · official Mumbai qualifier",
+    "sourceUrl": "https://undisputedmasters.com/mumbai/",
+    "registrationUrl": "https://and8.dance/en/e/5791/register",
+    "registrationNote": "Register on and8.dance with an account. Choose the 1vs1 or Crew vs Crew tab. The 10 am check-in is an event-day time.",
+    "checkedOn": "2026-12-20"
   }
 ];
