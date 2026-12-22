@@ -2165,5 +2165,84 @@ export const listings = [
     "registrationUrl": "https://www.ucanfootball.in/?program_id=36&type=team",
     "registrationNote": "Registration opened 14 December. A UCAN account is required. The organizer specifies a roster lock on 5 January 2027 at 11:59 pm IST and does not publish a separate entry deadline.",
     "checkedOn": "2026-12-20"
+  },
+  {
+    "id": "ict-marathon-matunga-2027-03-14",
+    "title": "ICT Marathon 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Matunga East",
+    "date": "2027-03-14",
+    "endDate": "2027-03-14",
+    "timeNote": "See the organizer for race-day reporting and flag-off times.",
+    "venue": "Institute of Chemical Technology campus, Nathalal Parekh Marg, Matunga East, Mumbai",
+    "host": "Institute of Chemical Technology, Mumbai",
+    "eligibility": "The organizer’s rules allow participants born on or before 15 February 2023. An adult must also register with children ages 3–10. Timed prize bands for men and women are 18–25, 26–40 and 41–60.",
+    "level": "Public 5 km and 10 km runs",
+    "priceLabel": "₹314.30–₹594.30 per runner",
+    "priceNote": "Discounted prices displayed at checkout, including taxes, are ₹314.30 for the 5 km Joy Run, ₹489.30 for the 5 km timed race and ₹594.30 for the 10 km timed race. The published standard prices are ₹449, ₹699 and ₹849 respectively.",
+    "description": "ICT Mumbai’s campus-based run for drought and water conservation awareness, with two RFID-timed races and an untimed 5 km category.",
+    "categories": [
+      {
+        "name": "5 km Joy Run · untimed",
+        "fee": "₹314.30 per runner at checkout",
+        "notes": "Standard fee ₹449 per runner."
+      },
+      {
+        "name": "5 km · timed",
+        "fee": "₹489.30 per runner at checkout",
+        "notes": "Standard fee ₹699 per runner. Male and female prize age bands 18–25, 26–40 and 41–60."
+      },
+      {
+        "name": "10 km · timed",
+        "fee": "₹594.30 per runner at checkout",
+        "notes": "Standard fee ₹849 per runner. Male and female prize age bands 18–25, 26–40 and 41–60."
+      }
+    ],
+    "deadline": "2027-03-09T23:30:00+05:30",
+    "deadlineLabel": "9 March 2027, 11:30 pm IST",
+    "sourceName": "ICT Mumbai · official event details on India Running",
+    "sourceUrl": "https://www.indiarunning.com/events/ict_marathon_2027_42552",
+    "registrationUrl": "https://registrations.indiarunning.com/ict_marathon_2027_42552",
+    "registrationNote": "Select an available distance in the official checkout. The listed checkout discount was visible on 21 December 2026.",
+    "checkedOn": "2026-12-22"
+  },
+  {
+    "id": "jiyo-samman-se-run-bandra-2027-02-07",
+    "title": "Jiyo Samman Se Run 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Bandra West",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
+    "timeNote": "The organizer’s registration partner lists a 5 am start. Check reporting and category times with the organizer.",
+    "venue": "Bandra Fort, Mount Mary area, Bandra West, Mumbai",
+    "host": "Samman Association",
+    "eligibility": "Individual participant entries. The 3 km untimed run is offered to families, children and first-time runners. Minimum ages and competitive age divisions are not published in the current registration.",
+    "level": "Public 3 km, 5 km and 10 km entries",
+    "priceLabel": "₹599–₹1,199 per runner",
+    "priceNote": "₹599 for 3 km, ₹999 for 5 km and ₹1,199 for 10 km per runner, including taxes at the official checkout.",
+    "description": "A coastal event to raise awareness of epilepsy. The 5 km and 10 km races are timed and the 3 km fun run is untimed.",
+    "categories": [
+      {
+        "name": "3 km Fun Run · untimed",
+        "fee": "₹599 per runner"
+      },
+      {
+        "name": "5 km · timed",
+        "fee": "₹999 per runner"
+      },
+      {
+        "name": "10 km · timed",
+        "fee": "₹1,199 per runner"
+      }
+    ],
+    "deadline": "2027-01-29T00:00:00+05:30",
+    "deadlineLabel": "29 January 2027, 12:00 am IST",
+    "sourceName": "Samman Association · official 18th Kilometer registration partner",
+    "sourceUrl": "https://www.18thkilometer.com/event-info.php?t=1793347239953&var=120",
+    "registrationUrl": "https://www.18thkilometer.com/event-reg1?var=120",
+    "registrationNote": "The organizer links to this participant form and lists an entry cutoff of midnight at the start of 29 January, Mumbai local time.",
+    "checkedOn": "2026-12-22"
   }
 ];
