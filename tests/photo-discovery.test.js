@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { sportPhoto, shortPrice } from '../public/sport-media.js';
 import { listingCard, listingHero } from '../public/discovery.js';
 import { filterLineup, sortForDiscovery } from '../public/explore.js';
@@ -44,7 +45,7 @@ test('each listing uses one event-details action, not an unconfirmed direct regi
   const html = listingCard(item);
   assert.match(html, /photo-card/);
   assert.match(html, /View event/);
-  assert.match(html, /MERCURY \/ SPORT COVER/);
+  assert.match(html, /assets\/in-play\/running\.jpg/);
   assert.match(html, /<\/a><button type="button" class="ip-heart"/);
   assert.match(html, /data-card-kind="listing"/);
   assert.doesNotMatch(html, /Register with organizer/);
@@ -99,4 +100,29 @@ test('This weekend, Free, INR fee ceilings and chronology work without inventing
   assert.ok(byDate.every((e,i)=>i===0 || byDate[i-1].date <= e.date));
   const byPrice = sortForDiscovery(items,'Price: low to high');
   assert.equal(byPrice.at(-1).priceLabel,'See organizer');
+});
+
+test('the reported Home listings use bundled sport photos on their cards and detail pages', () => {
+  const fixtures = [
+    ['almighty-fc-champions-cup-andheri-2026', 'football.webp'],
+    ['ossi-golden-willow-cricket-goregaon-2026', 'cricket.webp'],
+    ['shanya-fresh-start-smash-pickleball-prabhadevi-2027', 'pickleball.jpg']
+  ];
+  for (const [id, asset] of fixtures) {
+    const event = listings.find(item => item.id === id);
+    assert.ok(event, id);
+    assert.ok(existsSync(new URL('../public/assets/in-play/' + asset, import.meta.url)));
+    for (const render of [listingCard, listingHero]) {
+      const html = render(event);
+      assert.ok(html.includes('/assets/in-play/' + asset));
+      assert.match(html, />Illustrative photo<\/span>/);
+      assert.doesNotMatch(html, /Organizer image|MERCURY \/ SPORT COVER/);
+    }
+  }
+});
+
+test('a sport with no appropriate photo keeps the branded fallback', () => {
+  const html = listingHero({ id: 'fixture', title: 'Fixture', sport: 'Unknown sport', date: '2026-12-22' });
+  assert.match(html, /MERCURY \/ SPORT COVER/);
+  assert.doesNotMatch(html, /<img/);
 });

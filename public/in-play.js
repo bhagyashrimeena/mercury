@@ -10,11 +10,26 @@ const paths = {
 };
 export const playIcon = name => `<svg class="ip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.arrow}</svg>`;
 
-// Branded covers from the approved prototype; reviewed organizer images still win.
+// Use bundled photos so event covers don't rely on a third-party CDN.
+// Keep the graphic for sports without an appropriate photo.
+const bundledSportCovers = new Map([
+  ['Badminton', ['badminton.jpg', 357, 266]],
+  ['Chess', ['chess.jpg', 356, 266]],
+  ['Cricket', ['cricket.webp', 960, 540]],
+  ['Football', ['football.webp', 960, 540]],
+  ['Pickleball', ['pickleball.jpg', 357, 266]],
+  ['Running', ['running.jpg', 356, 266]],
+  ['Tennis', ['tennis.jpg', 355, 266]]
+]);
 export function sportCover(event) {
   const media = sportPhoto(event);
   if (media.source === 'organizer') return `<div class="ip-cover-photo"><img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" loading="lazy" width="800" height="450"><span>Organizer image</span></div>`;
   const sport = String(event.sport || 'Sports event');
+  const photo = bundledSportCovers.get(sport);
+  if (photo) {
+    const [file, width, height] = photo;
+    return `<div class="ip-cover-photo"><img src="/assets/in-play/${file}" alt="" loading="lazy" decoding="async" width="${width}" height="${height}"><span>Illustrative photo</span></div>`;
+  }
   return `<div class="ip-art${['Running','Chess'].includes(sport) ? ' ip-art-ink' : ''}" aria-hidden="true"><small>MERCURY / SPORT COVER</small><svg viewBox="0 0 180 130" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 8H160V122H20ZM90 8v114M20 65h140M20 34h140M20 96h140" opacity=".35"/><circle cx="90" cy="65" r="30" stroke="#D9FF38" stroke-width="5"/><path d="m5 110 145-100m-115 120 145-100" stroke="#D9FF38" stroke-width="5" opacity=".6"/></svg><span class="ip-display">${escapeHtml(sport.toUpperCase())}</span></div>`;
 }
 
