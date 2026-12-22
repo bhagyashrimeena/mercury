@@ -368,7 +368,7 @@ try {
   } else if (scope === 'kinetic-detail') {
     const reading=await send('Runtime.evaluate',{
       expression:'JSON.stringify({path:location.pathname,stripe:!!document.querySelector(".ip-detail-cover"),'+
-        'line:!!document.querySelector(".ip-detail-cover svg path"),'+
+        'photo:document.querySelector(".ip-detail-cover img")?.getAttribute("src")==="/assets/in-play/tennis.jpg",'+
         'title:document.querySelector(".listing-page .ip-detail-heading h1, .listing-page .detail-title")?.textContent,'+
         'facts:document.querySelectorAll(".listing-page .event-facts>div").length,'+
         'action:!!document.querySelector(".listing-page .booking-panel .button.primary"),'+
@@ -376,7 +376,7 @@ try {
       returnByValue:true
     });
     const state=JSON.parse(reading.result.value);
-    if(!state.path.startsWith('/listing/')||!state.stripe||!state.line||!state.title||
+    if(!state.path.startsWith('/listing/')||!state.stripe||!state.photo||!state.title||
        state.facts<4||!state.action||state.overflow)
        throw Error('Kinetic listing page failed: '+reading.result.value);
     await writeFile(output,JSON.stringify(state,null,2));
@@ -538,8 +538,8 @@ try {
       if (reading.exceptionDetails) throw new Error(reading.exceptionDetails.text);
       return reading.result.value;
     };
-    const initial = JSON.parse(await evaluate('JSON.stringify({cards:document.querySelectorAll("#directory-results .directory-card").length,firstTop:document.querySelector("#directory-results .directory-card")?.getBoundingClientRect().top,cardHeight:document.querySelector("#directory-results .directory-card")?.getBoundingClientRect().height,cover:!!document.querySelector("#directory-results .directory-card .ip-art"),cta:document.querySelector("#directory-results .directory-card .photo-cta")?.textContent,sort:document.querySelector("#sort-results")?.value,overflow:document.documentElement.scrollWidth>innerWidth,availability:document.querySelector("#directory-filters [name=availability]")?.value,clearHidden:document.querySelector("#clear-filters")?.hidden,url:location.search})'));
-    if (initial.cards < 8 || initial.firstTop >= height || initial.cardHeight > (width > 700 ? 600 : 650) || initial.overflow || !initial.cover || !initial.cta?.includes('View event') || initial.sort !== 'Soonest first' || initial.availability !== 'All upcoming' || !initial.clearHidden || initial.url) throw new Error(`Explore initial layout failed: ${JSON.stringify(initial)}`);
+    const initial = JSON.parse(await evaluate('JSON.stringify({cards:document.querySelectorAll("#directory-results .directory-card").length,firstTop:document.querySelector("#directory-results .directory-card")?.getBoundingClientRect().top,cardHeight:document.querySelector("#directory-results .directory-card")?.getBoundingClientRect().height,cover:[...document.querySelectorAll("#directory-results .directory-card")].every(card=>!!card.querySelector(".ip-art, .ip-cover-photo img")),photos:document.querySelectorAll("#directory-results .directory-card .ip-cover-photo img").length,cta:document.querySelector("#directory-results .directory-card .photo-cta")?.textContent,sort:document.querySelector("#sort-results")?.value,overflow:document.documentElement.scrollWidth>innerWidth,availability:document.querySelector("#directory-filters [name=availability]")?.value,clearHidden:document.querySelector("#clear-filters")?.hidden,url:location.search})'));
+    if (initial.cards < 8 || initial.firstTop >= height || initial.cardHeight > (width > 700 ? 600 : 650) || initial.overflow || !initial.cover || initial.photos < 1 || !initial.cta?.includes('View event') || initial.sort !== 'Soonest first' || initial.availability !== 'All upcoming' || !initial.clearHidden || initial.url) throw new Error(`Explore initial layout failed: ${JSON.stringify(initial)}`);
     await evaluate('document.querySelector("[data-sport=Tennis]").click()');
     const sport = JSON.parse(await evaluate('JSON.stringify({url:location.search,pressed:document.querySelector("[data-sport=Tennis]").getAttribute("aria-pressed"),cards:document.querySelectorAll("#directory-results .directory-card").length})'));
     if (!sport.url.includes('sport=Tennis') || sport.pressed !== 'true' || sport.cards < 1 || sport.cards >= initial.cards) throw new Error(`Sport filter failed: ${JSON.stringify(sport)}`);

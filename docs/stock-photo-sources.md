@@ -54,3 +54,15 @@ These exact event IDs share the same image on Home, Explore and listing details.
 | Trigon 2.0 Sports Tournaments | Official festival artwork | [Trigon 2.0's homepage title graphic](https://trigon.org.in/cdn/shop/t/53/assets/trigon-logo-about.webp?v=83589035527156371231795852949) |
 | BASCH Table Tennis Tournament | Official event artwork | [BASCH's event listing](https://basch.in/tournaments/table-tennis/mumbai/basch-table-tennis-tournament) |
 | The ODD Cup | Venue photo | [Ocean's Edge Pickleball Club's gallery on Hudle](https://hudle.in/venues/oceans-edge-pickleball-club-jai-hind-college/677644). The photo shows the Jai Hind College venue. |
+
+
+## Bundled listing fallbacks
+
+The card and detail renderers now prefer reviewed organizer media, then a curated listing cover, then an appropriate bundled sport photo. Sports without an appropriate bundled photo retain the branded graphic instead of showing another sport.
+
+The existing Badminton, Chess, Pickleball, Running and Tennis photos under `public/assets/in-play/` are shared with the Home sport tiles. The two additional images ship as resized WebP files; browsers do not contact Pexels to load them.
+
+| Asset | Photographer/source |
+| --- | --- |
+| `football.webp` | [Tom Van Dyck / Pexels](https://www.pexels.com/photo/soccer-ball-on-grass-15157518/) |
+| `cricket.webp` | [Imtiaz Ahmed / Pexels](https://www.pexels.com/photo/cricket-bat-and-ball-20652481/) |
