@@ -2134,5 +2134,36 @@ export const listings = [
     "registrationUrl": "https://www.mycourtly.com/events/0Cduq2e0OGMN",
     "registrationNote": "Apply through the Courtly app from the official event page. Individual entry is subject to eligibility verification, shortlisting and franchise selection.",
     "checkedOn": "2026-12-18"
+  },
+  {
+    "id": "ucan-wednesday-5v5-borivali-2027-01-06",
+    "title": "UCAN Wednesday Night 5v5 Tournament · Borivali",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Borivali West",
+    "date": "2027-01-06",
+    "endDate": "2027-01-06",
+    "timeNote": "8 pm to 11 pm IST",
+    "venue": "St. Francis Turf, Borivali West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Open-category 5v5 teams. Maximum squad of eight including three substitutes. Age and gender restrictions are not published.",
+    "level": "Open 5v5 teams",
+    "priceLabel": "₹3,500 per team",
+    "priceNote": "Single fee per registered team.",
+    "description": "One-night tournament with three group games guaranteed per team and playoffs.",
+    "categories": [
+      {
+        "name": "Open 5v5",
+        "fee": "₹3,500 per team",
+        "notes": "Five on the pitch with up to three rolling substitutes."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "UCAN Sports · official January Borivali tournament page",
+    "sourceUrl": "https://www.ucanfootball.in/programs/36/details",
+    "registrationUrl": "https://www.ucanfootball.in/?program_id=36&type=team",
+    "registrationNote": "Registration opened 14 December. A UCAN account is required. The organizer specifies a roster lock on 5 January 2027 at 11:59 pm IST and does not publish a separate entry deadline.",
+    "checkedOn": "2026-12-20"
   }
 ];
