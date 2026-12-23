@@ -2165,5 +2165,43 @@ export const listings = [
     "registrationUrl": "https://www.ucanfootball.in/?program_id=36&type=team",
     "registrationNote": "Registration opened 14 December. A UCAN account is required. The organizer specifies a roster lock on 5 January 2027 at 11:59 pm IST and does not publish a separate entry deadline.",
     "checkedOn": "2026-12-20"
+  },
+  {
+    "id": "malad-10-km-run-malad-east-2027-02-07",
+    "title": "Malad 10 KM Run 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Malad East",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
+    "timeNote": "The event page lists a 5:30 am IST start.",
+    "venue": "Sanjay Gandhi Playground, Chinchowali Colony, Malad East, Mumbai",
+    "host": "Sukarma Events",
+    "eligibility": "Public individual entries. Age restrictions and prize divisions are not published in the participant listing.",
+    "level": "Public 3 km fun run and 5 km and 10 km timed races",
+    "priceLabel": "₹790–₹990 per runner",
+    "priceNote": "₹790 for the 3 km fun run, ₹950 for the 5 km timed run and ₹990 for the 10 km timed run, per runner including taxes.",
+    "description": "A race starting and finishing at Sanjay Gandhi Playground, with one fun run and two timed distances.",
+    "categories": [
+      {
+        "name": "3 km Fun Run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km Timed Run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "10 km Timed Run",
+        "fee": "₹990 per runner"
+      }
+    ],
+    "deadline": "2027-02-04",
+    "deadlineLabel": "4 February 2027 · Closing time not published",
+    "sourceName": "Sukarma Events · India Running event page",
+    "sourceUrl": "https://www.indiarunning.com/events/malad_10_km_run_59439",
+    "registrationUrl": "https://registrations.indiarunning.com/malad_10_km_run_59439",
+    "registrationNote": "The participant checkout offered all three distances on 23 December. Endorfin lists 4 February as the booking deadline and links to the same checkout.",
+    "checkedOn": "2026-12-23"
   }
 ];
