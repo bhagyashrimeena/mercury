@@ -2165,5 +2165,35 @@ export const listings = [
     "registrationUrl": "https://www.ucanfootball.in/?program_id=36&type=team",
     "registrationNote": "Registration opened 14 December. A UCAN account is required. The organizer specifies a roster lock on 5 January 2027 at 11:59 pm IST and does not publish a separate entry deadline.",
     "checkedOn": "2026-12-20"
+  },
+  {
+    "id": "pjhg-open-6-red-marker-snooker-marine-drive-2027",
+    "title": "PJHG Open 6-Red Snooker “Marker” Tournament 2027",
+    "sport": "Snooker",
+    "type": "Tournament",
+    "area": "Marine Drive",
+    "date": "2027-01-06",
+    "endDate": "2027-01-06",
+    "timeNote": "Start time and final-round date not published.",
+    "venue": "P. J. Hindu Gymkhana, Netaji Subhash Road, Marine Drive, Mumbai 400002",
+    "host": "P. J. Hindu Gymkhana · Billiards & Snooker Association of Maharashtra",
+    "eligibility": "Individual entry for club snooker markers. The entry form requires the player’s club name. Age, gender and ranking divisions are not published.",
+    "level": "Open club marker division",
+    "priceLabel": "See organizer",
+    "priceNote": "Entry fee not published.",
+    "description": "Six-red snooker tournament announced by the Billiards & Snooker Association of Maharashtra. Its tournament calendar lists 6 January as the event date.",
+    "categories": [
+      {
+        "name": "Open club marker division",
+        "fee": "Not published"
+      }
+    ],
+    "deadline": "2026-12-27",
+    "deadlineLabel": "27 December 2026 · Closing time not published",
+    "sourceName": "Billiards & Snooker Association of Maharashtra · tournament notice",
+    "sourceUrl": "https://www.bsam.in/upnext/pjhgopen6redsnookermarkertournament2027.aspx",
+    "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf9QfuX86hkzGNMquo8Xdnq_bFXIIFL5MtivmfdUTOadr3Yaw/viewform",
+    "registrationNote": "The association links to the live participant entry form. Enter the name of your club. Check the association website for the draw and any further dates.",
+    "checkedOn": "2026-12-23"
   }
 ];
