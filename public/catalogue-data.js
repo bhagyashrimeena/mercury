@@ -2195,5 +2195,111 @@ export const listings = [
     "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf9QfuX86hkzGNMquo8Xdnq_bFXIIFL5MtivmfdUTOadr3Yaw/viewform",
     "registrationNote": "The association links to the live participant entry form. Enter the name of your club. Check the association website for the draw and any further dates.",
     "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "mumbai-mini-run-tagore-nagar-2027",
+    "title": "Mumbai Mini Run 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Vikhroli East",
+    "date": "2027-01-24",
+    "endDate": "2027-01-24",
+    "timeNote": "6 am IST start.",
+    "venue": "Sarvajanik Ganeshotsav Samiti, Tagore Nagar, Vikhroli East, Mumbai",
+    "host": "Sarvajanik Ganeshotsav Samiti, Tagore Nagar · Om Sai Dham Seva Mandal",
+    "eligibility": "Open-age individual timed 10 km entry for male and female runners. The organizer does not specify a minimum age.",
+    "level": "Open age · timed 10 km",
+    "priceLabel": "₹630 early bird per runner",
+    "priceNote": "₹630 per runner through the 25 December early-bird offer shown by RACES. Standard price ₹700 per runner.",
+    "description": "Chip-timed 10 km road race in Tagore Nagar, Vikhroli East.",
+    "categories": [
+      {
+        "name": "Timed 10 km · Open age",
+        "fee": "₹630 early bird or ₹700 standard per runner"
+      }
+    ],
+    "deadline": "2027-01-15T23:30:00+05:30",
+    "deadlineLabel": "15 January 2027 · 11:30 pm IST per the organizer",
+    "sourceName": "RACES · organizer event page",
+    "sourceUrl": "https://racesregistrations.com/event/646",
+    "registrationUrl": "https://racesregistrations.com/event/646",
+    "registrationNote": "RACES showed open entry on 24 December. The organizer text gives 11:30 pm IST. The site’s countdown lists 11:59 pm, so use the earlier stated time.",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "edurun-4-thakur-village-2027",
+    "title": "EDURUN 4.0",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Kandivali East",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "6:30 am IST reporting and start. Exact start-line address not published.",
+    "venue": "Thakur Village, Kandivali East, Mumbai",
+    "host": "Edu Run",
+    "eligibility": "Public individual entries aged 5 to 60. Male and female participants are eligible.",
+    "level": "Family run or walk · 2 km, 3 km and 5 km",
+    "priceLabel": "₹699–₹899 per participant",
+    "priceNote": "2 km and 3 km cost ₹699 per participant. The 5 km costs ₹899 per participant.",
+    "description": "Family run and walk for children’s education. The organizer pins Thakur Village in Kandivali East and has yet to publish a specific start line.",
+    "categories": [
+      {
+        "name": "2 km",
+        "fee": "₹699 per participant"
+      },
+      {
+        "name": "3 km",
+        "fee": "₹699 per participant"
+      },
+      {
+        "name": "5 km",
+        "fee": "₹899 per participant"
+      }
+    ],
+    "deadline": "2027-01-26T23:59:00+05:30",
+    "deadlineLabel": "26 January 2027 · 11:59 pm IST",
+    "sourceName": "RACES · Edu Run event details",
+    "sourceUrl": "https://racesregistrations.com/event/655",
+    "registrationUrl": "https://racesregistrations.com/checkout/655",
+    "registrationNote": "All three entries were selectable on 24 December. The organizer prose lists 2 km and 5 km. The RACES event categories and participant checkout also offer 3 km.",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "id": "run-for-vidyadaan-nkes-wadala-2027",
+    "title": "Run for VidyaDaan 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Wadala West",
+    "date": "2027-02-21",
+    "endDate": "2027-02-21",
+    "timeNote": "The RACES event window is 5 am to 9 am IST. Category flag-off times not published.",
+    "venue": "National Kannada Education Society campus, Indulal D. Bhuva Marg, Wadala West, Mumbai 400031",
+    "host": "National Kannada Education Society · YouTooCanRun",
+    "eligibility": "Public individual 3 km, 5 km and 10 km entries. Age limits and prize divisions are not published in the official registration.",
+    "level": "Public individual 3 km, 5 km and 10 km",
+    "priceLabel": "₹799–₹1,399 early bird per runner",
+    "priceNote": "RACES displays an early-bird range of ₹799–₹1,399 per runner through 31 December. The organizer lists standard prices of ₹899 for 3 km, ₹1,199 for 5 km and ₹1,499 for 10 km, per runner. GST and service charges are extra.",
+    "description": "Charity road run around the National Kannada Education Society campus in Wadala.",
+    "categories": [
+      {
+        "name": "3 km",
+        "fee": "₹899 standard per runner, plus GST and service charges"
+      },
+      {
+        "name": "5 km",
+        "fee": "₹1,199 standard per runner, plus GST and service charges"
+      },
+      {
+        "name": "10 km",
+        "fee": "₹1,499 standard per runner, plus GST and service charges"
+      }
+    ],
+    "deadline": "2027-02-14T23:59:00+05:30",
+    "deadlineLabel": "14 February 2027 · 11:59 pm IST",
+    "sourceName": "RACES · National Kannada Education Society event page",
+    "sourceUrl": "https://racesregistrations.com/event/614",
+    "registrationUrl": "https://racesregistrations.com/event/614",
+    "registrationNote": "The official RACES event page showed open participant entry and a 14 February cutoff. Confirm the final fee for your distance in checkout.",
+    "checkedOn": "2026-12-24"
   }
 ];
