@@ -1405,21 +1405,21 @@ export const listings = [
     "type": "Tournament",
     "deadline": null,
     "deadlineLabel": "Not published",
-    "checkedOn": "2026-12-11",
+    "checkedOn": "2026-12-24",
     "id": "infinity-pro-pickleball-december-2026",
-    "title": "Infinity Pro Pickleball Tournament · December 2026",
+    "title": "Infinity Pro Pickleball Tournament · January 2027",
     "sport": "Pickleball",
     "area": "Andheri",
-    "date": "2026-12-27",
-    "endDate": "2026-12-27",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
     "timeNote": "10 am–4 pm IST.",
     "venue": "Infinity Pro Pickleball, Ansa Industrial Estate, Saki Naka–Chandivali, Andheri East, Mumbai",
     "host": "SportLight India · Chirag Purii",
     "eligibility": "Beginner and intermediate singles and gender-neutral doubles. The live tickets use DUPR below 3.5 for beginner and below 3.9 for intermediate. The description gives different limits, so confirm with the organizer if your rating is near a boundary. Minimum age not published.",
     "level": "Beginner and intermediate",
-    "priceLabel": "₹700–1,500",
+    "priceLabel": "₹700–₹1,500 per entry",
     "priceNote": "Singles per player: ₹700 beginner or ₹800 intermediate. Doubles per team: ₹1,300 beginner or ₹1,500 intermediate.",
-    "description": "Four singles and doubles divisions in the organizer’s December tournament.",
+    "description": "Four singles and doubles divisions at Infinity Pro Pickleball. The organizer’s existing registration page now lists 10 January 2027.",
     "categories": [
       {
         "name": "Beginner singles",
@@ -1445,7 +1445,7 @@ export const listings = [
     "sourceName": "Hudle · organizer ticket page",
     "sourceUrl": "https://hudle.in/events/infinity-pro-pickleball-tournament-december-2026/167589",
     "registrationUrl": "https://hudle.in/events/infinity-pro-pickleball-tournament-december-2026/167589",
-    "registrationNote": "Choose the applicable ticket on Hudle. The organizer description says up to 3.5 and 3.99, while the live ticket labels use below 3.5 and below 3.9."
+    "registrationNote": "The organizer’s existing Hudle registration page now lists 10 January 2027. All four entries were selectable on 24 December. Confirm eligibility at the boundary with the organizer. A registration cutoff is not published."
   },
   {
     "type": "Tournament",
