@@ -2195,5 +2195,51 @@ export const listings = [
     "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf9QfuX86hkzGNMquo8Xdnq_bFXIIFL5MtivmfdUTOadr3Yaw/viewform",
     "registrationNote": "The association links to the live participant entry form. Enter the name of your club. Check the association website for the draw and any further dates.",
     "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "aamchi-mumbai-marathon-ghatkopar-2027-01-03",
+    "title": "Aamchi Mumbai Marathon 2027",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar East",
+    "date": "2027-01-03",
+    "endDate": "2027-01-03",
+    "timeNote": "Published reporting and start times, respectively, are 5 am and 5:30 am for 21.1 km, 5:30 am and 6 am for 10 km, and 6 am and 6:15 am for 5 km. All times IST. Confirm fun run timing with the organizer.",
+    "venue": "Godrej Mangroves Area, Eastern Express Highway service road, Ghatkopar East, Mumbai",
+    "host": "Omega Events",
+    "eligibility": "Public individual entry. Published male and female brackets are ages 10–44, 45–59 and 60+. BookMyShow shows a general age limit of 3+. Distance-specific minimum ages are not published.",
+    "level": "Chip-timed races and fun runs",
+    "priceLabel": "₹790–₹1,250 per runner",
+    "priceNote": "All listed India Running entry fees include taxes.",
+    "description": "A timed half marathon, 10 km and 5 km on the Ghatkopar service road, with separate 3 km and 5 km fun runs.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km fun run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "5 km timed",
+        "fee": "₹1,090 per runner"
+      },
+      {
+        "name": "10 km timed",
+        "fee": "₹1,190 per runner"
+      },
+      {
+        "name": "21.1 km timed half marathon",
+        "fee": "₹1,250 per runner"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "India Running · official participant checkout and event details",
+    "sourceUrl": "https://www.indiarunning.com/events/aamchimumbaimarathon03012027-28729",
+    "registrationUrl": "https://registrations.indiarunning.com/aamchimumbaimarathon03012027-28729",
+    "registrationNote": "Choose from the five selectable entries. The official entry page does not publish a cutoff. Third-party calendars give different dates.",
+    "checkedOn": "2026-12-25"
   }
 ];
