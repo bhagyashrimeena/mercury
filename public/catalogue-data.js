@@ -2195,5 +2195,215 @@ export const listings = [
     "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf9QfuX86hkzGNMquo8Xdnq_bFXIIFL5MtivmfdUTOadr3Yaw/viewform",
     "registrationNote": "The association links to the live participant entry form. Enter the name of your club. Check the association website for the draw and any further dates.",
     "checkedOn": "2026-12-23"
+  },
+  {
+    "id": "aj-tennis-utr-andheri-2027-01-31",
+    "title": "UTR Andheri",
+    "sport": "Tennis",
+    "type": "Tournament",
+    "area": "Andheri West",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "Not published",
+    "venue": "Leo Tennis Academy, Four Bungalows, Andheri West, Mumbai",
+    "host": "AJ Tennis Academy",
+    "eligibility": "Boys U10, U12, U14 and U16 singles, girls U10, U12 and U14 singles, men’s Open singles, Open singles and Open doubles.",
+    "level": "UTR-rated junior and open draws",
+    "priceLabel": "₹1,500 per singles player · ₹2,500 per doubles pair",
+    "priceNote": "₹1,500 per player for any singles draw and ₹2,500 per pair for Open doubles.",
+    "description": "A one-day UTR-rated tournament with junior and open draws.",
+    "categories": [
+      {
+        "name": "Boys U10 singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Boys U12 singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Boys U14 singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Boys U16 singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Girls U10 singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Girls U12 singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Girls U14 singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Men’s Open singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Open singles",
+        "fee": "₹1,500 per singles player"
+      },
+      {
+        "name": "Open doubles",
+        "fee": "₹2,500 per doubles pair"
+      }
+    ],
+    "deadline": "2027-01-29T21:00:00+05:30",
+    "deadlineLabel": "29 January 2027, 9 pm IST",
+    "sourceName": "AJ Tennis Academy · official tournament factsheet",
+    "sourceUrl": "https://ajtennis.academy/#event-aj-tennis-tournament-2027-01-31",
+    "registrationUrl": "https://ajtennis.academy/#enter-aj-tennis-tournament-2027-01-31",
+    "registrationNote": "Sign in to AJ Tennis Academy and pay by the deadline, then enter the UTR Sports event 414288. Unpaid entries are removed before the draw.",
+    "checkedOn": "2026-12-25"
+  },
+  {
+    "id": "kompte-mumbai-badminton-2027-01-17",
+    "title": "Kompte Mumbai Badminton Tournament",
+    "sport": "Badminton",
+    "type": "Tournament",
+    "area": "Borivali West",
+    "date": "2027-01-17",
+    "endDate": "2027-01-17",
+    "timeNote": "Not published",
+    "venue": "Badminton Rush Sports Complex, New Link Road, Eksar, Borivali West, Mumbai",
+    "host": "Kompte",
+    "eligibility": "Boys and girls U9 singles and U13, U15 and U17 singles and doubles, men’s and women’s open singles and doubles, open mixed doubles, and men’s 35+, 45+ and 55+ singles.",
+    "level": "Junior, open and masters draws",
+    "priceLabel": "₹750 per singles player · ₹1,350 per doubles pair",
+    "priceNote": "Organizer lists early-bird fees of ₹650 per singles player and ₹1,250 per doubles pair. The early-bird cutoff is not published.",
+    "description": "A one-day Kompte badminton tournament with junior, open and masters draws.",
+    "categories": [
+      {
+        "name": "Boys U9 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Girls U9 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Boys U13 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Girls U13 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Boys U15 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Girls U15 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Boys U17 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Girls U17 singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Men’s Open singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Women’s Open singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Men’s 35+ singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Men’s 45+ singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Men’s 55+ singles",
+        "fee": "₹750 per player · ₹650 early bird"
+      },
+      {
+        "name": "Boys U13 doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Girls U13 doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Boys U15 doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Girls U15 doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Boys U17 doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Girls U17 doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Men’s Open doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Women’s Open doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      },
+      {
+        "name": "Open mixed doubles",
+        "fee": "₹1,350 per pair · ₹1,250 early bird"
+      }
+    ],
+    "deadline": "2027-01-15",
+    "deadlineLabel": "15 January 2027",
+    "sourceName": "Kompte · official event and participant registration",
+    "sourceUrl": "https://www.kompte.com/events/kompte-mumbai-badminton-tournament-2027",
+    "registrationUrl": "https://www.kompte.com/events/kompte-mumbai-badminton-tournament-2027",
+    "registrationNote": "Select a division in the organizer’s participant entry form. The organizer publishes a closing date, with no closing time.",
+    "checkedOn": "2026-12-25"
+  },
+  {
+    "id": "soccer-link-tsl-corporate-cup-2027-01-16",
+    "title": "TSL Corporate Cup 2027",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Santacruz West",
+    "date": "2027-01-16",
+    "endDate": "2027-01-16",
+    "timeNote": "Not published",
+    "venue": "All India Balkan-Ji-Bari, 25 Juhu Road, Santacruz West, Mumbai 400054",
+    "host": "The Soccer Link Foundation",
+    "eligibility": "Corporate teams representing their organizations. Five players on the field plus three substitutes.",
+    "level": "Corporate five-a-side teams",
+    "priceLabel": "₹16,000 + 18% GST per team",
+    "priceNote": "One team entry costs ₹16,000 before GST.",
+    "description": "Corporate five-a-side football with four pools, a knockout stage and a minimum of three matches per team. The organizer lists 16 team slots.",
+    "categories": [
+      {
+        "name": "Corporate five-a-side team",
+        "fee": "₹16,000 + 18% GST per team"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "The Soccer Link · organizer’s public registration announcement",
+    "sourceUrl": "https://in.linkedin.com/in/thesoccerlink/en",
+    "registrationUrl": "https://in.linkedin.com/in/thesoccerlink/en",
+    "registrationNote": "The organizer’s announcement directs teams to contact +91 96997 97783 for registration.",
+    "checkedOn": "2026-12-25"
   }
 ];
