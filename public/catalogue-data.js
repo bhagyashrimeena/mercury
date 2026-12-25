@@ -1118,6 +1118,64 @@ export const listings = [
     "checkedOn": "2026-12-08"
   },
   {
+    "id": "sfl-football-league-mumbai-s3-goregaon-2026-27",
+    "title": "SFL Football League Mumbai · Season 3",
+    "sport": "Football",
+    "type": "League",
+    "area": "Goregaon East",
+    "date": "2026-10-17",
+    "endDate": "2027-05-31",
+    "timeNote": "Organizer lists the season start at 10 am IST. Remaining fixture dates and times are not published.",
+    "venue": "St. Pius X College, Aarey Road, Vishveshwar Nagar, Goregaon East, Mumbai 400063",
+    "host": "Sports for Life",
+    "eligibility": "Youth team entry. U8, U10 and U12 teams, boys’ U14, U16 and U18 teams, and girls’ U14 and U17 teams.",
+    "level": "Grassroots youth age-group league",
+    "priceLabel": "₹4,720–₹10,030 per team",
+    "priceNote": "U8 ₹4,720, U10 ₹7,670, U12 ₹8,260, boys’ U14/U16/U18 ₹10,030 each, and girls’ U14/U17 ₹7,670 each. Each fee is per team.",
+    "description": "The Mumbai season of Sports for Life’s grassroots football league at St. Pius X College.",
+    "categories": [
+      {
+        "name": "U8 Team",
+        "fee": "₹4,720 per team"
+      },
+      {
+        "name": "U10 Team",
+        "fee": "₹7,670 per team"
+      },
+      {
+        "name": "U12 Team",
+        "fee": "₹8,260 per team"
+      },
+      {
+        "name": "U14 Boys Team",
+        "fee": "₹10,030 per team"
+      },
+      {
+        "name": "U16 Boys Team",
+        "fee": "₹10,030 per team"
+      },
+      {
+        "name": "U18 Boys Team",
+        "fee": "₹10,030 per team"
+      },
+      {
+        "name": "U14 Girls Team",
+        "fee": "₹7,670 per team"
+      },
+      {
+        "name": "U17 Girls Team",
+        "fee": "₹7,670 per team"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Sports for Life · official league page and team entry",
+    "sourceUrl": "https://www.sportsforlife.in/events/sfl-football-league-mumbai-s3",
+    "registrationUrl": "https://www.sportsforlife.in/events/sfl-football-league-mumbai-s3/book",
+    "registrationNote": "The organizer lists an ongoing season. All eight team age brackets were selectable when checked.",
+    "checkedOn": "2026-12-25"
+  },
+  {
     "id": "ucan-sunday-night-league-bandra-jan-2027",
     "title": "UCAN Sunday Night League 8v8 · Bandra",
     "sport": "Football",
