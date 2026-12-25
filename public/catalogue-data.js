@@ -2141,10 +2141,10 @@ export const listings = [
     "sport": "Running",
     "type": "Race",
     "area": "Worli",
-    "date": "2027-01-03",
-    "endDate": "2027-01-03",
-    "timeNote": "Reporting from 5 am IST. Flag-offs at 5:30 am (21.1 km), 6 am (10 km) and 6:30 am (5 km).",
-    "venue": "Worli Seaface Promenade, Coastal Road Worli section, Worli, Mumbai",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "Reporting and flag-off, respectively, at 5 am and 5:30 am for 21.1 km, 5:30 am and 6 am for 10 km, and 6 am and 6:30 am for 5 km. All times IST.",
+    "venue": "Worli Seaface Promenade, Worli, Mumbai 400030",
     "host": "BookMyRun",
     "eligibility": "Public individual timed entries for all ability levels. Minimum ages are not published.",
     "level": "Timed 5 km, 10 km and half marathon",
@@ -2165,12 +2165,12 @@ export const listings = [
         "fee": "₹1,499 per runner"
       }
     ],
-    "deadline": "2027-01-02T18:00:00+05:30",
-    "deadlineLabel": "2 January 2027, 6 pm IST",
+    "deadline": "2027-01-09T18:00:00+05:30",
+    "deadlineLabel": "9 January 2027, 6 pm IST",
     "sourceName": "BookMyRun · official organizer and race entry",
     "sourceUrl": "https://bookmyrun.com/event/worli-classic-run-jan-2027-224494",
     "registrationUrl": "https://bookmyrun.com/event-tickets/worli-classic-run-jan-2027-224494",
     "registrationNote": "Select a timed race distance in the official participant checkout. The published booking cutoff applies to all three distances.",
-    "checkedOn": "2026-12-20"
+    "checkedOn": "2026-12-25"
   }
 ];
