@@ -1118,6 +1118,72 @@ export const listings = [
     "checkedOn": "2026-12-08"
   },
   {
+    "id": "jito-ghatkopar-khel-utsav-2-2027-03-07",
+    "title": "JITO Ghatkopar Khel Utsav 2.0",
+    "sport": "Multi-sport",
+    "type": "Tournament",
+    "area": "Ghatkopar East",
+    "date": "2027-03-07",
+    "endDate": "2027-03-07",
+    "timeNote": "Matches run from 8 am to 9 pm IST.",
+    "venue": "Hurdles Turf, inside Shivaji Technical School, Pant Nagar, Ghatkopar East, Mumbai",
+    "host": "JITO Ghatkopar · JITO Youth Ghatkopar",
+    "eligibility": "Public registrations for Jain participants. Men’s and women’s cricket squads of 10, five open doubles competitions and individual chess. All confirmed participants need photo ID. Separate skill divisions are not published.",
+    "level": "Men’s and women’s teams, open doubles and individual chess",
+    "priceLabel": "₹500 per player to ₹11,000 per team",
+    "priceNote": "Free for confirmed JITO Ghatkopar members. Cricket teams pay ₹11,000 upfront and receive ₹1,100 back per confirmed member. Doubles fees are per pair, with each confirmed member’s share waived.",
+    "description": "Second edition of the JITO Ghatkopar sports festival with eight entry divisions across seven sports.",
+    "categories": [
+      {
+        "name": "Men’s cricket",
+        "fee": "₹11,000 per team of 10",
+        "notes": "₹1,100 refunded per confirmed member."
+      },
+      {
+        "name": "Women’s cricket",
+        "fee": "₹11,000 per team of 10",
+        "notes": "All-women squads. ₹1,100 refunded per confirmed member."
+      },
+      {
+        "name": "Pickleball doubles",
+        "fee": "₹1,000 per pair",
+        "notes": "₹500 per player. A confirmed member’s share is waived."
+      },
+      {
+        "name": "Padel doubles",
+        "fee": "₹2,000 per pair",
+        "notes": "₹1,000 per player. A confirmed member’s share is waived."
+      },
+      {
+        "name": "Badminton doubles",
+        "fee": "₹1,000 per pair",
+        "notes": "₹500 per player. A confirmed member’s share is waived."
+      },
+      {
+        "name": "Table tennis doubles",
+        "fee": "₹1,000 per pair",
+        "notes": "₹500 per player. A confirmed member’s share is waived."
+      },
+      {
+        "name": "Carrom doubles",
+        "fee": "₹1,000 per pair",
+        "notes": "₹500 per player. A confirmed member’s share is waived."
+      },
+      {
+        "name": "Chess individual",
+        "fee": "₹500 per player",
+        "notes": "All ages. Free for confirmed JITO Ghatkopar members."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published. Each division closes when full.",
+    "sourceName": "JITO Ghatkopar Khel Utsav · official event and entry form",
+    "sourceUrl": "https://www.jitoghatkoparkhelutsav.in/",
+    "registrationUrl": "https://jitoghatkoparkhelutsav.in/register",
+    "registrationNote": "Sports registration opened on 25 December 2026. Choose a sport before entering participant details. Cricket captains register the squad.",
+    "checkedOn": "2026-12-29"
+  },
+  {
     "id": "ucan-sunday-night-league-bandra-jan-2027",
     "title": "UCAN Sunday Night League 8v8 · Bandra",
     "sport": "Football",
