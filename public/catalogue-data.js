@@ -683,23 +683,45 @@ export const listings = [
     "sport": "Pickleball",
     "type": "Tournament",
     "area": "Borivali",
-    "date": "2027-01-31",
-    "endDate": "2027-01-31",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
     "timeNote": "4 pm onwards IST",
     "venue": "AT Arena, Link Road, Eksar Village, Borivali West, Mumbai 400091",
     "host": "Mumbai Pickleball Cup",
-    "eligibility": "All playing levels. Singles, doubles and mixed doubles. A mixed pair consists of one man and one woman.",
+    "eligibility": "All playing levels. Men’s singles, women’s singles, men’s doubles, women’s doubles and mixed doubles. A mixed pair comprises one man and one woman.",
     "level": "All levels",
-    "priceLabel": "₹1,200–1,500",
-    "priceNote": "Per category entry. ₹1,200 early bird until nine days before play, then ₹1,500. One doubles entry covers both players.",
+    "priceLabel": "₹1,200–₹1,500 per category entry",
+    "priceNote": "₹1,200 per category entry through 29 January 2027 and ₹1,500 thereafter. A singles entry is for one player. A doubles entry covers both players.",
     "description": "Pickleball group matches followed by knockouts. Enter singles or bring a partner for doubles or mixed doubles.",
-    "deadline": "2027-01-29T16:00:00+05:30",
-    "deadlineLabel": "29 January 2027, 4 pm IST, or earlier if the category fills",
+    "deadline": "2027-02-05T16:00:00+05:30",
+    "deadlineLabel": "5 February 2027, 4 pm IST, or earlier if the category fills",
     "sourceName": "Mumbai Pickleball Cup",
     "sourceUrl": "https://www.mumbaipickleballcup.com/",
     "registrationUrl": "https://www.mumbaipickleballcup.com/",
-    "registrationNote": "Choose Season 4 in the organizer’s registration form and select your category.",
-    "checkedOn": "2026-12-04"
+    "registrationNote": "Choose Season 4 (7 February) on the organizer’s entry form and select a category.",
+    "checkedOn": "2026-12-29",
+    "categories": [
+      {
+        "name": "Men’s singles",
+        "fee": "₹1,200 early bird or ₹1,500 per singles player"
+      },
+      {
+        "name": "Women’s singles",
+        "fee": "₹1,200 early bird or ₹1,500 per singles player"
+      },
+      {
+        "name": "Men’s doubles",
+        "fee": "₹1,200 early bird or ₹1,500 per doubles pair"
+      },
+      {
+        "name": "Women’s doubles",
+        "fee": "₹1,200 early bird or ₹1,500 per doubles pair"
+      },
+      {
+        "name": "Mixed doubles",
+        "fee": "₹1,200 early bird or ₹1,500 per doubles pair"
+      }
+    ]
   },
   {
     "id": "mumbai-pickleball-cup-s5",
@@ -2405,5 +2427,51 @@ export const listings = [
     "registrationUrl": "https://in.linkedin.com/in/thesoccerlink/en",
     "registrationNote": "The organizer’s announcement directs teams to contact +91 96997 97783 for registration.",
     "checkedOn": "2026-12-25"
+  },
+  {
+    "id": "psk-carrom-chess-table-tennis-worli-2027-01-10",
+    "title": "PSK Carrom, Chess and Table Tennis Tournament",
+    "sport": "Multi-sport",
+    "type": "Tournament",
+    "area": "Worli",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "Not published",
+    "venue": "National Sports Club of India, Lala Lajpatrai Marg, Worli, Mumbai 400018",
+    "host": "Palanpur Samaj Kendra Sports Committee",
+    "eligibility": "The organizer publicly invites interested participants. Age and skill divisions are not published. Enter chess, carrom singles or doubles, or table tennis singles or doubles.",
+    "level": "Individual and pair entries",
+    "priceLabel": "₹300–₹1,000 by division",
+    "priceNote": "Chess ₹300 per player. Carrom ₹300 per singles player or ₹600 per doubles pair. Table tennis ₹500 per singles player or ₹1,000 per doubles pair.",
+    "description": "One edition of the Palanpur Samaj Kendra sports tournament, with separate sign-up forms for each sport.",
+    "categories": [
+      {
+        "name": "Chess",
+        "fee": "₹300 per player"
+      },
+      {
+        "name": "Carrom singles",
+        "fee": "₹300 per player"
+      },
+      {
+        "name": "Carrom doubles",
+        "fee": "₹600 per pair"
+      },
+      {
+        "name": "Table tennis singles",
+        "fee": "₹500 per player"
+      },
+      {
+        "name": "Table tennis doubles",
+        "fee": "₹1,000 per pair"
+      }
+    ],
+    "deadline": "2026-12-30",
+    "deadlineLabel": "30 December 2026",
+    "sourceName": "Palanpur Samaj Kendra Sports Committee · official registration announcement",
+    "sourceUrl": "https://palanpuronline.com/ShowListing_New.aspx?From=Events&ListingID=+iV6t+dlzEYQsxEPD3vUHw%3D%3D",
+    "registrationUrl": "https://palanpuronline.com/ShowListing_New.aspx?From=Events&ListingID=+iV6t+dlzEYQsxEPD3vUHw%3D%3D",
+    "registrationNote": "The organizer’s announcement links to the separate chess, carrom and table tennis entry forms. The closing time is not published.",
+    "checkedOn": "2026-12-29"
   }
 ];
