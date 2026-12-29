@@ -241,6 +241,44 @@ export const listings = [
     "checkedOn": "2026-11-09"
   },
   {
+    "id": "kompte-mumbai-pickleball-borivali-2027-01-24",
+    "title": "Kompte Mumbai Pickleball Tournament",
+    "sport": "Pickleball",
+    "type": "Tournament",
+    "area": "Borivali West",
+    "date": "2027-01-24",
+    "endDate": "2027-01-24",
+    "timeNote": "Not published",
+    "venue": "The Court Pavilion, Garden Plot, Bhatt Lane, Mulji Nagar, Borivali West, Mumbai",
+    "host": "Kompte",
+    "eligibility": "Open men’s doubles, open women’s doubles and open mixed doubles. Minimum age and separate skill divisions are not published.",
+    "level": "Open doubles",
+    "priceLabel": "₹2,360 per pair including GST",
+    "priceNote": "₹2,000 per doubles pair plus ₹360 GST in the organizer’s Team / Doubles checkout.",
+    "description": "One-day Kompte pickleball tournament with three open doubles divisions.",
+    "categories": [
+      {
+        "name": "Open men’s doubles",
+        "fee": "₹2,000 + 18% GST per pair"
+      },
+      {
+        "name": "Open women’s doubles",
+        "fee": "₹2,000 + 18% GST per pair"
+      },
+      {
+        "name": "Open mixed doubles",
+        "fee": "₹2,000 + 18% GST per pair"
+      }
+    ],
+    "deadline": "2027-01-22",
+    "deadlineLabel": "22 January 2027",
+    "sourceName": "Kompte · official event page and participant checkout",
+    "sourceUrl": "https://www.kompte.com/events/kompte-mumbai-pickleball-tournament-thane",
+    "registrationUrl": "https://www.kompte.com/events/kompte-mumbai-pickleball-tournament-thane",
+    "registrationNote": "Select an open bracket and use Team / Doubles to enter the partners’ names. The organizer lists the closing date without a time.",
+    "checkedOn": "2026-12-29"
+  },
+  {
     "id": "mumbai-pickleball-cup-s3",
     "title": "Mumbai Pickleball Cup · Season 3",
     "sport": "Pickleball",
