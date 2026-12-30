@@ -1245,38 +1245,39 @@ export const listings = [
   },
   {
     "id": "ucan-sunday-night-league-bandra-jan-2027",
-    "title": "UCAN Sunday Night League 7v7 · Andheri West",
+    "title": "UCAN Sunday Night League 8v8 · Bandra",
     "sport": "Football",
     "type": "League",
-    "area": "Andheri West",
-    "date": "2027-02-07",
-    "endDate": "2027-02-07",
-    "timeNote": "Kickoff on 7 February, with matches on Sundays. Final fixture date not published.",
-    "venue": "Celebrations Sports Club, Lokhandwala Complex, Andheri West, Mumbai",
+    "area": "Bandra",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "Kickoff on 31 January, with Sunday matches from 6 to 10 pm IST. Final fixture date not published.",
+    "venue": "Astro Turf, Bandra West, Mumbai",
     "host": "UCAN Sports",
-    "eligibility": "Open category for players over 16. Individuals may enter and request to play with friends. Team squads can include up to 12 players. Teams are graded for skill divisions.",
-    "level": "Open individual and team entries, with graded divisions",
-    "priceLabel": "₹2,200 per player or ₹22,000 per team",
-    "priceNote": "₹2,200 per player or ₹22,000 per team",
-    "description": "Seven-a-side football, with two 25-minute matches per Sunday, grading and playoffs.",
+    "eligibility": "Open category for players over 16 under the published rules. Enter as an individual or as a team of up to 12. Teams are graded for skill divisions.",
+    "level": "Open, with graded divisions",
+    "priceLabel": "₹2,200–22,000",
+    "priceNote": "₹2,200 per individual player or ₹22,000 per team.",
+    "description": "An 8-a-side football league with two 25-minute matches per Sunday and eight games listed by the organizer.",
     "categories": [
       {
         "name": "Individual",
-        "fee": "₹2,200 per player"
+        "fee": "₹2,200 per player",
+        "notes": "UCAN assigns individual registrants to teams."
       },
       {
         "name": "Team",
-        "fee": "₹22,000 per team of up to 12"
+        "fee": "₹22,000 per team",
+        "notes": "Enter a squad of up to 12. UCAN assigns teams to skill divisions after grading."
       }
     ],
     "deadline": null,
     "deadlineLabel": "Not published",
-    "sourceName": "UCAN Sports official program and registration",
+    "sourceName": "UCAN Sports · Bandra Sunday Night League",
     "sourceUrl": "https://www.ucanfootball.in/programs/22/details",
-    "registrationUrl": "https://www.ucanfootball.in/?program_id=22&type=team",
-    "registrationNote": "Choose team or individual entry. Jersey details are due on 31 January at 11:59 pm IST and rosters lock on 6 February at 11:59 pm IST. The organizer gives no separate signup cutoff.",
-    "checkedOn": "2026-12-30",
-    "reviewNote": "UCAN changed program 22 from 8v8 in Bandra on 31 January to 7v7 in Andheri West starting 7 February. The catalogue ID is preserved."
+    "registrationUrl": "https://www.ucanfootball.in/#register",
+    "registrationNote": "Select Sunday Night League 8v8 — Bandra and choose team or individual entry. The organizer’s Key dates tab shows current registration as open. Confirm remaining fixtures and roster dates with UCAN.",
+    "checkedOn": "2026-12-08"
   },
   {
     "id": "ucan-andheri-pickleball-dec-2026",
@@ -2743,72 +2744,6 @@ export const listings = [
     "sourceUrl": "https://www.endorfin.run/running-events/babasaheb_ambedkar_tribute_run_for_equality_79922",
     "registrationUrl": "https://registrations.indiarunning.com/babasaheb_ambedkar_tribute_run_for_equality_79922",
     "registrationNote": "Choose an available distance on the India Running participant entry page.",
-    "checkedOn": "2026-12-30"
-  },
-  {
-    "id": "ic-sporting-ucan-veterans-7v7-borivali-2027-01-16",
-    "title": "IC Sporting × UCAN Veterans League 7v7",
-    "sport": "Football",
-    "type": "League",
-    "area": "Borivali West",
-    "date": "2027-01-16",
-    "endDate": "2027-01-16",
-    "timeNote": "Kickoff on 16 January, then matches on Saturdays. Final fixture date not published.",
-    "venue": "St. Francis Turf, Borivali West, Mumbai",
-    "host": "IC Sporting and UCAN Sports",
-    "eligibility": "Team entry for squads of up to 10. The 35+ division is for players born in 1992 or earlier. The 40+ division is for those born in 1987 or earlier. UCAN grades teams for skill divisions.",
-    "level": "35+ and 40+ teams, with graded divisions",
-    "priceLabel": "₹15,000 per team",
-    "priceNote": "₹15,000 per team",
-    "description": "Saturday 7-a-side league with grading games, knockout rounds and eight matches guaranteed per team.",
-    "categories": [
-      {
-        "name": "35+ teams",
-        "fee": "₹15,000 per team",
-        "notes": "Born in 1992 or earlier. Use the 35+ registration link."
-      },
-      {
-        "name": "40+ teams",
-        "fee": "₹15,000 per team",
-        "notes": "Born in 1987 or earlier. Choose the 40+ program on the organizer page."
-      }
-    ],
-    "deadline": null,
-    "deadlineLabel": "Not published",
-    "sourceName": "UCAN Sports official program and registration",
-    "sourceUrl": "https://www.ucanfootball.in/programs",
-    "registrationUrl": "https://www.ucanfootball.in/?program_id=38&type=team",
-    "registrationNote": "Both age divisions have team entry links on the official program page. Rosters lock on 15 January at 11:59 pm IST. The organizer gives no separate signup cutoff.",
-    "checkedOn": "2026-12-30"
-  },
-  {
-    "id": "ucan-wednesday-7v7-borivali-2027-01-20",
-    "title": "UCAN Wednesday Night 7v7 Tournament · Borivali",
-    "sport": "Football",
-    "type": "Tournament",
-    "area": "Borivali West",
-    "date": "2027-01-20",
-    "endDate": "2027-01-20",
-    "timeNote": "Wednesday evening. Exact kickoff time not published.",
-    "venue": "St. Francis Turf, Borivali West, Mumbai",
-    "host": "UCAN Sports",
-    "eligibility": "Open category for teams of up to 12 players, including seven on the field and five rolling substitutes. Age cutoffs and separate skill divisions are not published.",
-    "level": "Open 7-a-side teams",
-    "priceLabel": "₹6,000 per team",
-    "priceNote": "₹6,000 per team",
-    "description": "Two groups of four play 20-minute games, with three matches guaranteed and knockouts for the top teams.",
-    "categories": [
-      {
-        "name": "Open team",
-        "fee": "₹6,000 per team"
-      }
-    ],
-    "deadline": null,
-    "deadlineLabel": "Not published",
-    "sourceName": "UCAN Sports official program and registration",
-    "sourceUrl": "https://www.ucanfootball.in/programs/37/details",
-    "registrationUrl": "https://www.ucanfootball.in/?program_id=37&type=team",
-    "registrationNote": "The organizer opened team entry on 26 December 2026. Rosters lock on 19 January at 11:59 pm IST. The organizer gives no separate signup cutoff.",
     "checkedOn": "2026-12-30"
   }
 ];
