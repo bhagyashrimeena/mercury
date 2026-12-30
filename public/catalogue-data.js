@@ -1245,39 +1245,38 @@ export const listings = [
   },
   {
     "id": "ucan-sunday-night-league-bandra-jan-2027",
-    "title": "UCAN Sunday Night League 8v8 · Bandra",
+    "title": "UCAN Sunday Night League 7v7 · Andheri West",
     "sport": "Football",
     "type": "League",
-    "area": "Bandra",
-    "date": "2027-01-31",
-    "endDate": "2027-01-31",
-    "timeNote": "Kickoff on 31 January, with Sunday matches from 6 to 10 pm IST. Final fixture date not published.",
-    "venue": "Astro Turf, Bandra West, Mumbai",
+    "area": "Andheri West",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
+    "timeNote": "Kickoff on 7 February, with matches on Sundays. Final fixture date not published.",
+    "venue": "Celebrations Sports Club, Lokhandwala Complex, Andheri West, Mumbai",
     "host": "UCAN Sports",
-    "eligibility": "Open category for players over 16 under the published rules. Enter as an individual or as a team of up to 12. Teams are graded for skill divisions.",
-    "level": "Open, with graded divisions",
-    "priceLabel": "₹2,200–22,000",
-    "priceNote": "₹2,200 per individual player or ₹22,000 per team.",
-    "description": "An 8-a-side football league with two 25-minute matches per Sunday and eight games listed by the organizer.",
+    "eligibility": "Open category for players over 16. Individuals may enter and request to play with friends. Team squads can include up to 12 players. Teams are graded for skill divisions.",
+    "level": "Open individual and team entries, with graded divisions",
+    "priceLabel": "₹2,200 per player or ₹22,000 per team",
+    "priceNote": "₹2,200 per player or ₹22,000 per team",
+    "description": "Seven-a-side football, with two 25-minute matches per Sunday, grading and playoffs.",
     "categories": [
       {
         "name": "Individual",
-        "fee": "₹2,200 per player",
-        "notes": "UCAN assigns individual registrants to teams."
+        "fee": "₹2,200 per player"
       },
       {
         "name": "Team",
-        "fee": "₹22,000 per team",
-        "notes": "Enter a squad of up to 12. UCAN assigns teams to skill divisions after grading."
+        "fee": "₹22,000 per team of up to 12"
       }
     ],
     "deadline": null,
     "deadlineLabel": "Not published",
-    "sourceName": "UCAN Sports · Bandra Sunday Night League",
+    "sourceName": "UCAN Sports official program and registration",
     "sourceUrl": "https://www.ucanfootball.in/programs/22/details",
-    "registrationUrl": "https://www.ucanfootball.in/#register",
-    "registrationNote": "Select Sunday Night League 8v8 — Bandra and choose team or individual entry. The organizer’s Key dates tab shows current registration as open. Confirm remaining fixtures and roster dates with UCAN.",
-    "checkedOn": "2026-12-08"
+    "registrationUrl": "https://www.ucanfootball.in/?program_id=22&type=team",
+    "registrationNote": "Choose team or individual entry. Jersey details are due on 31 January at 11:59 pm IST and rosters lock on 6 February at 11:59 pm IST. The organizer gives no separate signup cutoff.",
+    "checkedOn": "2026-12-30",
+    "reviewNote": "UCAN changed program 22 from 8v8 in Bandra on 31 January to 7v7 in Andheri West starting 7 February. The catalogue ID is preserved."
   },
   {
     "id": "ucan-andheri-pickleball-dec-2026",
@@ -2577,5 +2576,239 @@ export const listings = [
     "registrationUrl": "https://palanpuronline.com/ShowListing_New.aspx?From=Events&ListingID=+iV6t+dlzEYQsxEPD3vUHw%3D%3D",
     "registrationNote": "The organizer’s announcement links to the separate chess, carrom and table tennis entry forms. The closing time is not published.",
     "checkedOn": "2026-12-29"
+  },
+  {
+    "id": "mumbai-10-km-run-ghatkopar-east-2027-02-21",
+    "title": "Mumbai 10 KM Run – Ghatkopar East",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar East",
+    "date": "2027-02-21",
+    "endDate": "2027-02-21",
+    "timeNote": "Start times vary by distance.",
+    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
+    "host": "Sukarma Events",
+    "eligibility": "Public individual entries. Minimum ages and skill requirements are not published.",
+    "level": "Timed races and fun runs",
+    "priceLabel": "₹690–950 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Four participant categories share the start and finish on the Eastern Express Highway Service Road.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹690 per runner"
+      },
+      {
+        "name": "5 km fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹950 per runner"
+      }
+    ],
+    "deadline": "2027-02-18",
+    "deadlineLabel": "18 February 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/mumbai10kmrunghatkopareast-61151",
+    "registrationUrl": "https://registrations.indiarunning.com/mumbai10kmrunghatkopareast-61151",
+    "registrationNote": "Choose an available distance on the India Running participant entry page.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "ca-thon-3-kalina-2027-02-28",
+    "title": "CA-THON 2027 – 3rd Edition",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Santacruz East",
+    "date": "2027-02-28",
+    "endDate": "2027-02-28",
+    "timeNote": "Start times vary by distance.",
+    "venue": "University of Mumbai, Kalina Campus, Vidya Nagari, Santacruz East, Mumbai",
+    "host": "4Memories Event LLP, in association with Bombay Chartered Accountants’ Society",
+    "eligibility": "Public individual entries, including a 2 km family category. 5 km timed awards for men and women aged 18–30, 31–40, 41–50, 51–60 and 61–70. Other entry age limits and skill requirements are not published.",
+    "level": "Timed races and untimed run or walk entries",
+    "priceLabel": "₹699–1,399 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Five timed and untimed running or walking entries. The 5 km timed race has men’s and women’s awards in five age groups.",
+    "categories": [
+      {
+        "name": "2 km untimed family walk or jog",
+        "fee": "₹699 per runner"
+      },
+      {
+        "name": "5 km untimed walk or jog",
+        "fee": "₹799 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹899 per runner"
+      },
+      {
+        "name": "10 km untimed run",
+        "fee": "₹1,299 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹1,399 per runner"
+      }
+    ],
+    "deadline": "2027-02-26",
+    "deadlineLabel": "26 February 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/cathon_2027_3rd_edition_45303",
+    "registrationUrl": "https://registrations.indiarunning.com/cathon_2027_3rd_edition_45303",
+    "registrationNote": "Choose one of the five India Running categories. The participant page and organizer event description give 28 February. Endorfin provides the booking deadline.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "holi-utsav-fitness-run-ghatkopar-2027-03-21",
+    "title": "Holi Utsav Fitness Run",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar East",
+    "date": "2027-03-21",
+    "endDate": "2027-03-21",
+    "timeNote": "Start listed at 5:30 am IST.",
+    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
+    "host": "Sukarma Events",
+    "eligibility": "Public individual entries and a 1 km kids’ division. Age cutoffs and skill requirements are not published.",
+    "level": "Timed races, fun run and kids’ race",
+    "priceLabel": "₹790–990 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Two timed distances, an open fun run and a 1 km children’s fun run.",
+    "categories": [
+      {
+        "name": "1 km kids’ fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "3 km fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹990 per runner"
+      }
+    ],
+    "deadline": "2027-03-19",
+    "deadlineLabel": "19 March 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/holi_utsav_fitness_run_71605",
+    "registrationUrl": "https://registrations.indiarunning.com/holi_utsav_fitness_run_71605",
+    "registrationNote": "Choose an available distance on the India Running participant entry page.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "babasaheb-ambedkar-tribute-run-ghatkopar-2027-04-11",
+    "title": "Babasaheb Ambedkar Tribute Run for Equality",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar East",
+    "date": "2027-04-11",
+    "endDate": "2027-04-11",
+    "timeNote": "Start listed at 5:30 am IST.",
+    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
+    "host": "Sukarma Events",
+    "eligibility": "Public individual entries. Minimum ages and skill requirements are not published.",
+    "level": "Timed races and fun run",
+    "priceLabel": "₹790–990 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Two timed distances and a 3 km fun run at the Godrej Mangroves Area.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹990 per runner"
+      }
+    ],
+    "deadline": "2027-04-09",
+    "deadlineLabel": "9 April 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/babasaheb_ambedkar_tribute_run_for_equality_79922",
+    "registrationUrl": "https://registrations.indiarunning.com/babasaheb_ambedkar_tribute_run_for_equality_79922",
+    "registrationNote": "Choose an available distance on the India Running participant entry page.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "ic-sporting-ucan-veterans-7v7-borivali-2027-01-16",
+    "title": "IC Sporting × UCAN Veterans League 7v7",
+    "sport": "Football",
+    "type": "League",
+    "area": "Borivali West",
+    "date": "2027-01-16",
+    "endDate": "2027-01-16",
+    "timeNote": "Kickoff on 16 January, then matches on Saturdays. Final fixture date not published.",
+    "venue": "St. Francis Turf, Borivali West, Mumbai",
+    "host": "IC Sporting and UCAN Sports",
+    "eligibility": "Team entry for squads of up to 10. The 35+ division is for players born in 1992 or earlier. The 40+ division is for those born in 1987 or earlier. UCAN grades teams for skill divisions.",
+    "level": "35+ and 40+ teams, with graded divisions",
+    "priceLabel": "₹15,000 per team",
+    "priceNote": "₹15,000 per team",
+    "description": "Saturday 7-a-side league with grading games, knockout rounds and eight matches guaranteed per team.",
+    "categories": [
+      {
+        "name": "35+ teams",
+        "fee": "₹15,000 per team",
+        "notes": "Born in 1992 or earlier. Use the 35+ registration link."
+      },
+      {
+        "name": "40+ teams",
+        "fee": "₹15,000 per team",
+        "notes": "Born in 1987 or earlier. Choose the 40+ program on the organizer page."
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "UCAN Sports official program and registration",
+    "sourceUrl": "https://www.ucanfootball.in/programs",
+    "registrationUrl": "https://www.ucanfootball.in/?program_id=38&type=team",
+    "registrationNote": "Both age divisions have team entry links on the official program page. Rosters lock on 15 January at 11:59 pm IST. The organizer gives no separate signup cutoff.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "ucan-wednesday-7v7-borivali-2027-01-20",
+    "title": "UCAN Wednesday Night 7v7 Tournament · Borivali",
+    "sport": "Football",
+    "type": "Tournament",
+    "area": "Borivali West",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "timeNote": "Wednesday evening. Exact kickoff time not published.",
+    "venue": "St. Francis Turf, Borivali West, Mumbai",
+    "host": "UCAN Sports",
+    "eligibility": "Open category for teams of up to 12 players, including seven on the field and five rolling substitutes. Age cutoffs and separate skill divisions are not published.",
+    "level": "Open 7-a-side teams",
+    "priceLabel": "₹6,000 per team",
+    "priceNote": "₹6,000 per team",
+    "description": "Two groups of four play 20-minute games, with three matches guaranteed and knockouts for the top teams.",
+    "categories": [
+      {
+        "name": "Open team",
+        "fee": "₹6,000 per team"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "UCAN Sports official program and registration",
+    "sourceUrl": "https://www.ucanfootball.in/programs/37/details",
+    "registrationUrl": "https://www.ucanfootball.in/?program_id=37&type=team",
+    "registrationNote": "The organizer opened team entry on 26 December 2026. Rosters lock on 19 January at 11:59 pm IST. The organizer gives no separate signup cutoff.",
+    "checkedOn": "2026-12-30"
   }
 ];
