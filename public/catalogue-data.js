@@ -1,174 +1,6 @@
 // Reviewed event records. Update with scripts/import-listings.mjs.
 export const listings = [
   {
-    "id": "mumbai-10-km-run-ghatkopar-east-2027-02-21",
-    "title": "Mumbai 10 KM Run – Ghatkopar East",
-    "sport": "Running",
-    "type": "Race",
-    "area": "Ghatkopar East",
-    "date": "2027-02-21",
-    "endDate": "2027-02-21",
-    "timeNote": "Start times vary by distance.",
-    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
-    "host": "Sukarma Events",
-    "eligibility": "Public individual entries. Minimum ages and skill requirements are not published.",
-    "level": "Timed races and fun runs",
-    "priceLabel": "₹690–950 per runner",
-    "priceNote": "Per runner. Listed prices include all taxes.",
-    "description": "Four participant categories share the start and finish on the Eastern Express Highway Service Road.",
-    "categories": [
-      {
-        "name": "3 km fun run",
-        "fee": "₹690 per runner"
-      },
-      {
-        "name": "5 km fun run",
-        "fee": "₹790 per runner"
-      },
-      {
-        "name": "5 km timed run",
-        "fee": "₹950 per runner"
-      },
-      {
-        "name": "10 km timed run",
-        "fee": "₹950 per runner"
-      }
-    ],
-    "deadline": "2027-02-18",
-    "deadlineLabel": "18 February 2027. Time not published.",
-    "sourceName": "Endorfin race details and India Running participant registration",
-    "sourceUrl": "https://www.endorfin.run/running-events/mumbai10kmrunghatkopareast-61151",
-    "registrationUrl": "https://registrations.indiarunning.com/mumbai10kmrunghatkopareast-61151",
-    "registrationNote": "Choose an available distance on the India Running participant entry page.",
-    "checkedOn": "2026-12-30"
-  },
-  {
-    "id": "ca-thon-3-kalina-2027-02-28",
-    "title": "CA-THON 2027 – 3rd Edition",
-    "sport": "Running",
-    "type": "Race",
-    "area": "Santacruz East",
-    "date": "2027-02-28",
-    "endDate": "2027-02-28",
-    "timeNote": "Start times vary by distance.",
-    "venue": "University of Mumbai, Kalina Campus, Vidya Nagari, Santacruz East, Mumbai",
-    "host": "4Memories Event LLP, in association with Bombay Chartered Accountants’ Society",
-    "eligibility": "Public individual entries, including a 2 km family category. 5 km timed awards for men and women aged 18–30, 31–40, 41–50, 51–60 and 61–70. Other entry age limits and skill requirements are not published.",
-    "level": "Timed races and untimed run or walk entries",
-    "priceLabel": "₹699–1,399 per runner",
-    "priceNote": "Per runner. Listed prices include all taxes.",
-    "description": "Five timed and untimed running or walking entries. The 5 km timed race has men’s and women’s awards in five age groups.",
-    "categories": [
-      {
-        "name": "2 km untimed family walk or jog",
-        "fee": "₹699 per runner"
-      },
-      {
-        "name": "5 km untimed walk or jog",
-        "fee": "₹799 per runner"
-      },
-      {
-        "name": "5 km timed run",
-        "fee": "₹899 per runner"
-      },
-      {
-        "name": "10 km untimed run",
-        "fee": "₹1,299 per runner"
-      },
-      {
-        "name": "10 km timed run",
-        "fee": "₹1,399 per runner"
-      }
-    ],
-    "deadline": "2027-02-26",
-    "deadlineLabel": "26 February 2027. Time not published.",
-    "sourceName": "Endorfin race details and India Running participant registration",
-    "sourceUrl": "https://www.endorfin.run/running-events/cathon_2027_3rd_edition_45303",
-    "registrationUrl": "https://registrations.indiarunning.com/cathon_2027_3rd_edition_45303",
-    "registrationNote": "Choose one of the five India Running categories. The participant page and organizer event description give 28 February. Endorfin provides the booking deadline.",
-    "checkedOn": "2026-12-30"
-  },
-  {
-    "id": "holi-utsav-fitness-run-ghatkopar-2027-03-21",
-    "title": "Holi Utsav Fitness Run",
-    "sport": "Running",
-    "type": "Race",
-    "area": "Ghatkopar East",
-    "date": "2027-03-21",
-    "endDate": "2027-03-21",
-    "timeNote": "Start listed at 5:30 am IST.",
-    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
-    "host": "Sukarma Events",
-    "eligibility": "Public individual entries and a 1 km kids’ division. Age cutoffs and skill requirements are not published.",
-    "level": "Timed races, fun run and kids’ race",
-    "priceLabel": "₹790–990 per runner",
-    "priceNote": "Per runner. Listed prices include all taxes.",
-    "description": "Two timed distances, an open fun run and a 1 km children’s fun run.",
-    "categories": [
-      {
-        "name": "1 km kids’ fun run",
-        "fee": "₹790 per runner"
-      },
-      {
-        "name": "3 km fun run",
-        "fee": "₹790 per runner"
-      },
-      {
-        "name": "5 km timed run",
-        "fee": "₹950 per runner"
-      },
-      {
-        "name": "10 km timed run",
-        "fee": "₹990 per runner"
-      }
-    ],
-    "deadline": "2027-03-19",
-    "deadlineLabel": "19 March 2027. Time not published.",
-    "sourceName": "Endorfin race details and India Running participant registration",
-    "sourceUrl": "https://www.endorfin.run/running-events/holi_utsav_fitness_run_71605",
-    "registrationUrl": "https://registrations.indiarunning.com/holi_utsav_fitness_run_71605",
-    "registrationNote": "Choose an available distance on the India Running participant entry page.",
-    "checkedOn": "2026-12-30"
-  },
-  {
-    "id": "babasaheb-ambedkar-tribute-run-ghatkopar-2027-04-11",
-    "title": "Babasaheb Ambedkar Tribute Run for Equality",
-    "sport": "Running",
-    "type": "Race",
-    "area": "Ghatkopar East",
-    "date": "2027-04-11",
-    "endDate": "2027-04-11",
-    "timeNote": "Start listed at 5:30 am IST.",
-    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
-    "host": "Sukarma Events",
-    "eligibility": "Public individual entries. Minimum ages and skill requirements are not published.",
-    "level": "Timed races and fun run",
-    "priceLabel": "₹790–990 per runner",
-    "priceNote": "Per runner. Listed prices include all taxes.",
-    "description": "Two timed distances and a 3 km fun run at the Godrej Mangroves Area.",
-    "categories": [
-      {
-        "name": "3 km fun run",
-        "fee": "₹790 per runner"
-      },
-      {
-        "name": "5 km timed run",
-        "fee": "₹950 per runner"
-      },
-      {
-        "name": "10 km timed run",
-        "fee": "₹990 per runner"
-      }
-    ],
-    "deadline": "2027-04-09",
-    "deadlineLabel": "9 April 2027. Time not published.",
-    "sourceName": "Endorfin race details and India Running participant registration",
-    "sourceUrl": "https://www.endorfin.run/running-events/babasaheb_ambedkar_tribute_run_for_equality_79922",
-    "registrationUrl": "https://registrations.indiarunning.com/babasaheb_ambedkar_tribute_run_for_equality_79922",
-    "registrationNote": "Choose an available distance on the India Running participant entry page.",
-    "checkedOn": "2026-12-30"
-  },
-  {
     "id": "bombay-gymkhana-state-2026",
     "title": "Bombay Gymkhana Maharashtra Open State Badminton Tournament",
     "sport": "Badminton",
@@ -1289,6 +1121,174 @@ export const listings = [
     "registrationUrl": "https://hudle.in/events/sio-mixed-doubles-tournament/450877",
     "registrationNote": "Choose the Mixed Doubles participant ticket on Hudle.",
     "checkedOn": "2026-12-05"
+  },
+  {
+    "id": "mumbai-10-km-run-ghatkopar-east-2027-02-21",
+    "title": "Mumbai 10 KM Run – Ghatkopar East",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar East",
+    "date": "2027-02-21",
+    "endDate": "2027-02-21",
+    "timeNote": "Start times vary by distance.",
+    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
+    "host": "Sukarma Events",
+    "eligibility": "Public individual entries. Minimum ages and skill requirements are not published.",
+    "level": "Timed races and fun runs",
+    "priceLabel": "₹690–950 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Four participant categories share the start and finish on the Eastern Express Highway Service Road.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹690 per runner"
+      },
+      {
+        "name": "5 km fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹950 per runner"
+      }
+    ],
+    "deadline": "2027-02-18",
+    "deadlineLabel": "18 February 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/mumbai10kmrunghatkopareast-61151",
+    "registrationUrl": "https://registrations.indiarunning.com/mumbai10kmrunghatkopareast-61151",
+    "registrationNote": "Choose an available distance on the India Running participant entry page.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "ca-thon-3-kalina-2027-02-28",
+    "title": "CA-THON 2027 – 3rd Edition",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Santacruz East",
+    "date": "2027-02-28",
+    "endDate": "2027-02-28",
+    "timeNote": "Start times vary by distance.",
+    "venue": "University of Mumbai, Kalina Campus, Vidya Nagari, Santacruz East, Mumbai",
+    "host": "4Memories Event LLP, in association with Bombay Chartered Accountants’ Society",
+    "eligibility": "Public individual entries, including a 2 km family category. 5 km timed awards for men and women aged 18–30, 31–40, 41–50, 51–60 and 61–70. Other entry age limits and skill requirements are not published.",
+    "level": "Timed races and untimed run or walk entries",
+    "priceLabel": "₹699–1,399 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Five timed and untimed running or walking entries. The 5 km timed race has men’s and women’s awards in five age groups.",
+    "categories": [
+      {
+        "name": "2 km untimed family walk or jog",
+        "fee": "₹699 per runner"
+      },
+      {
+        "name": "5 km untimed walk or jog",
+        "fee": "₹799 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹899 per runner"
+      },
+      {
+        "name": "10 km untimed run",
+        "fee": "₹1,299 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹1,399 per runner"
+      }
+    ],
+    "deadline": "2027-02-26",
+    "deadlineLabel": "26 February 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/cathon_2027_3rd_edition_45303",
+    "registrationUrl": "https://registrations.indiarunning.com/cathon_2027_3rd_edition_45303",
+    "registrationNote": "Choose one of the five India Running categories. The participant page and organizer event description give 28 February. Endorfin provides the booking deadline.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "holi-utsav-fitness-run-ghatkopar-2027-03-21",
+    "title": "Holi Utsav Fitness Run",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar East",
+    "date": "2027-03-21",
+    "endDate": "2027-03-21",
+    "timeNote": "Start listed at 5:30 am IST.",
+    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
+    "host": "Sukarma Events",
+    "eligibility": "Public individual entries and a 1 km kids’ division. Age cutoffs and skill requirements are not published.",
+    "level": "Timed races, fun run and kids’ race",
+    "priceLabel": "₹790–990 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Two timed distances, an open fun run and a 1 km children’s fun run.",
+    "categories": [
+      {
+        "name": "1 km kids’ fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "3 km fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹990 per runner"
+      }
+    ],
+    "deadline": "2027-03-19",
+    "deadlineLabel": "19 March 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/holi_utsav_fitness_run_71605",
+    "registrationUrl": "https://registrations.indiarunning.com/holi_utsav_fitness_run_71605",
+    "registrationNote": "Choose an available distance on the India Running participant entry page.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "babasaheb-ambedkar-tribute-run-ghatkopar-2027-04-11",
+    "title": "Babasaheb Ambedkar Tribute Run for Equality",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Ghatkopar East",
+    "date": "2027-04-11",
+    "endDate": "2027-04-11",
+    "timeNote": "Start listed at 5:30 am IST.",
+    "venue": "Godrej Mangroves Area, Eastern Express Highway Service Road, Ghatkopar East, Mumbai",
+    "host": "Sukarma Events",
+    "eligibility": "Public individual entries. Minimum ages and skill requirements are not published.",
+    "level": "Timed races and fun run",
+    "priceLabel": "₹790–990 per runner",
+    "priceNote": "Per runner. Listed prices include all taxes.",
+    "description": "Two timed distances and a 3 km fun run at the Godrej Mangroves Area.",
+    "categories": [
+      {
+        "name": "3 km fun run",
+        "fee": "₹790 per runner"
+      },
+      {
+        "name": "5 km timed run",
+        "fee": "₹950 per runner"
+      },
+      {
+        "name": "10 km timed run",
+        "fee": "₹990 per runner"
+      }
+    ],
+    "deadline": "2027-04-09",
+    "deadlineLabel": "9 April 2027. Time not published.",
+    "sourceName": "Endorfin race details and India Running participant registration",
+    "sourceUrl": "https://www.endorfin.run/running-events/babasaheb_ambedkar_tribute_run_for_equality_79922",
+    "registrationUrl": "https://registrations.indiarunning.com/babasaheb_ambedkar_tribute_run_for_equality_79922",
+    "registrationNote": "Choose an available distance on the India Running participant entry page.",
+    "checkedOn": "2026-12-30"
   },
   {
     "id": "ucan-andheri-wednesday-5v5-2027-01-13",
