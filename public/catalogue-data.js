@@ -1374,6 +1374,44 @@ export const listings = [
     "checkedOn": "2026-12-05"
   },
   {
+    "id": "aashray-walkathon-5-kandivali-2027-02-07",
+    "title": "Aashray Walkathon 5.0",
+    "sport": "Running",
+    "type": "Race",
+    "area": "Kandivali West",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
+    "timeNote": "Start times not published.",
+    "venue": "BMC Ground (Sapta Ground), opposite Kamal Vihar Sports Club, Mahavir Nagar, Kandivali West, Mumbai",
+    "host": "Aashray Seva Kendra",
+    "eligibility": "Public individual entries. A parent or guardian must consent for minors. Minimum age and formal qualifying standards not published.",
+    "level": "3 km fun, 6 km dream and 9 km pro walks",
+    "priceLabel": "₹399–599 per walker",
+    "priceNote": "Per walker. Listed prices include all taxes.",
+    "description": "Aashray Seva Kendra’s fifth annual walkathon has three distance divisions.",
+    "categories": [
+      {
+        "name": "3 km Fun Walk",
+        "fee": "₹399 per walker"
+      },
+      {
+        "name": "6 km Dream Walk",
+        "fee": "₹499 per walker"
+      },
+      {
+        "name": "9 km Pro Walk",
+        "fee": "₹599 per walker"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Aashray Walkathon details on RaceMart",
+    "sourceUrl": "https://racemart.in/events/aashray-walkathon-50",
+    "registrationUrl": "https://racesregistrations.com/checkout/608",
+    "registrationNote": "Use Guest Login if needed and choose a distance. The participant checkout showed all three categories on 31 December 2026.",
+    "checkedOn": "2026-12-31"
+  },
+  {
     "id": "sail-india-yai-senior-nationals-2027",
     "title": "Sail India 2027 · YAI Senior National Championship",
     "sport": "Sailing",
