@@ -2641,5 +2641,39 @@ export const listings = [
     "registrationUrl": "https://www.ucanfootball.in/?program_id=37&type=team",
     "registrationNote": "The organizer opened team entry on 26 December 2026. Rosters lock on 19 January at 11:59 pm IST. The organizer gives no separate signup cutoff.",
     "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "court-and-co-pickleball-andheri-2027-01-03",
+    "title": "Court & Co Pickleball Tournament",
+    "sport": "Pickleball",
+    "type": "Tournament",
+    "area": "Andheri West",
+    "date": "2027-01-03",
+    "endDate": "2027-01-03",
+    "timeNote": "4–10 pm IST.",
+    "venue": "Court & Co, Country Club, Veera Desai Road, Andheri West, Mumbai",
+    "host": "Court & Co",
+    "eligibility": "Men’s doubles and mixed doubles pairs. Age cutoffs and skill requirements not published.",
+    "level": "Men’s and mixed doubles",
+    "priceLabel": "₹700 per doubles entry",
+    "priceNote": "Hudle lists ₹700 for one entry in either doubles category.",
+    "description": "An evening doubles pickleball tournament at Country Club in Andheri West.",
+    "categories": [
+      {
+        "name": "Men’s doubles",
+        "fee": "₹700 per doubles entry"
+      },
+      {
+        "name": "Mixed doubles",
+        "fee": "₹700 per doubles entry"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Court & Co official participant entry on Hudle",
+    "sourceUrl": "https://hudle.in/events/court-co-pickleball-tournament/858119",
+    "registrationUrl": "https://hudle.in/events/court-co-pickleball-tournament/858119",
+    "registrationNote": "Use Select Tickets to choose one of the two doubles categories. Both were selectable on 31 December 2026.",
+    "checkedOn": "2026-12-31"
   }
 ];
