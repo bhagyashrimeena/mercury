@@ -1830,6 +1830,138 @@ export const listings = [
     "registrationNote": "Choose the 24 January division in the UCAN team entry form. The eight division pages show registration opened 9 December 2026 and remains open."
   },
   {
+    "id": "checkmate-champs-s2-tardeo-2027-01-10",
+    "title": "Checkmate Champs Chess Championship · Season 2",
+    "sport": "Chess",
+    "type": "Tournament",
+    "area": "Tardeo",
+    "date": "2027-01-10",
+    "endDate": "2027-01-10",
+    "timeNote": "Reporting and start times not published.",
+    "venue": "Mumbai Chess Centre, Russian House, Peddar Road, Tardeo, Mumbai",
+    "host": "Mumbai Chess Centre",
+    "eligibility": "Public individual entry, with under-5 through under-16 categories and open morning and afternoon sessions. All ratings and genders.",
+    "level": "Youth age categories and open individual entry",
+    "priceLabel": "Not published",
+    "priceNote": "Entry fee per player not published.",
+    "description": "Over-the-board rapid chess. The tournament details list a 15-minute game clock plus 3 seconds per move.",
+    "categories": [
+      {
+        "name": "U5",
+        "fee": "Not published"
+      },
+      {
+        "name": "U6",
+        "fee": "Not published"
+      },
+      {
+        "name": "U7",
+        "fee": "Not published"
+      },
+      {
+        "name": "U8",
+        "fee": "Not published"
+      },
+      {
+        "name": "U9",
+        "fee": "Not published"
+      },
+      {
+        "name": "U10",
+        "fee": "Not published"
+      },
+      {
+        "name": "U11",
+        "fee": "Not published"
+      },
+      {
+        "name": "U12",
+        "fee": "Not published"
+      },
+      {
+        "name": "U13",
+        "fee": "Not published"
+      },
+      {
+        "name": "U14",
+        "fee": "Not published"
+      },
+      {
+        "name": "U15",
+        "fee": "Not published"
+      },
+      {
+        "name": "U16",
+        "fee": "Not published"
+      },
+      {
+        "name": "Open morning",
+        "fee": "Not published"
+      },
+      {
+        "name": "Open afternoon",
+        "fee": "Not published"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Mumbai Chess Centre entry announcement on Chess-Results",
+    "sourceUrl": "https://s2.chess-results.com/tnr1575775.aspx?SNode=S0&lan=1",
+    "registrationUrl": "https://s2.chess-results.com/tnr1575775.aspx?SNode=S0&lan=1",
+    "registrationNote": "The organizer’s dated announcement invites players to enroll by contacting 9820095356 or 9136607125.",
+    "checkedOn": "2026-12-31"
+  },
+  {
+    "id": "grand-strategy-chess-tardeo-2027-01-24",
+    "title": "Grand Strategy Classical Chess Championship",
+    "sport": "Chess",
+    "type": "Tournament",
+    "area": "Tardeo",
+    "date": "2027-01-24",
+    "endDate": "2027-01-24",
+    "timeNote": "Reporting and start times not published.",
+    "venue": "Mumbai Chess Centre, Russian House, Peddar Road, Tardeo, Mumbai",
+    "host": "Mumbai Chess Centre",
+    "eligibility": "Public individual entry for U6, U8, U10, U12, U14 and Open. All ratings and genders.",
+    "level": "Youth age categories and open individual entry",
+    "priceLabel": "Not published",
+    "priceNote": "Entry fee per player not published.",
+    "description": "Over-the-board chess. The tournament details list a 30-minute game clock plus 10 seconds per move.",
+    "categories": [
+      {
+        "name": "U6",
+        "fee": "Not published"
+      },
+      {
+        "name": "U8",
+        "fee": "Not published"
+      },
+      {
+        "name": "U10",
+        "fee": "Not published"
+      },
+      {
+        "name": "U12",
+        "fee": "Not published"
+      },
+      {
+        "name": "U14",
+        "fee": "Not published"
+      },
+      {
+        "name": "Open",
+        "fee": "Not published"
+      }
+    ],
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Mumbai Chess Centre entry announcement on Chess-Results",
+    "sourceUrl": "https://s2.chess-results.com/tnr1576223.aspx?SNode=S0&lan=1",
+    "registrationUrl": "https://s2.chess-results.com/tnr1576223.aspx?SNode=S0&lan=1",
+    "registrationNote": "The organizer’s dated announcement invites players to enroll by contacting 9833804315 or 9820095356.",
+    "checkedOn": "2026-12-31"
+  },
+  {
     "sport": "Cricket",
     "type": "Tournament",
     "timeNote": "Match reporting time not published.",
