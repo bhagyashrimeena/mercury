@@ -1388,7 +1388,7 @@ export const listings = [
     "level": "National championship and non-ranking classes",
     "priceLabel": "Free–₹20,000",
     "priceNote": "Standard entry per boat: free for Optimist and Wing Foil, ₹10,000 for a one-person boat and ₹20,000 for a two-person boat. Women’s classes receive a 50% standard-fee concession. Late rates are ₹12,000 per one-person boat, ₹24,000 per two-person boat and ₹2,000 per Optimist or Wing Foil entry. Support staff and team leaders pay ₹5,000 per person, or ₹7,000 late.",
-    "description": "A fleet-racing regatta at Girgaon Chowpatty with men’s, women’s, mixed and non-ranking classes.",
+    "description": "A fleet-racing regatta with men’s, women’s, mixed and non-ranking classes. Check-in and measurement run 27 January, 9 am–6 pm IST, and 28 January, 9 am–3 pm IST. Racing runs 29 January–2 February. Use the organizer’s amendment for the current payment instructions before sending your entry.",
     "categories": [
       {
         "name": "Men",
@@ -1412,8 +1412,8 @@ export const listings = [
     "deadlineLabel": "9 Jan 2027",
     "sourceName": "Yachting Association of India · Notice of Race Amendment No. 1",
     "sourceUrl": "https://www.yai.org.in/news/other-news/item/279-amendment-1-to-the-notice-of-race-for-the-sail-india-2027-yai-senior-nationals-2027-scheduled-from-27-jan-02-feb-2027-at-girgaon-chowpatty-mumbai.html",
-    "registrationUrl": "https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf",
-    "registrationNote": "Complete Addendum A of the Notice of Race and send it to the organizer. Use Amendment No. 1 for the current entry-fee payment instructions and race schedule. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January.",
+    "registrationUrl": "https://www.yai.org.in/news/other-news/item/279-amendment-1-to-the-notice-of-race-for-the-sail-india-2027-yai-senior-nationals-2027-scheduled-from-27-jan-02-feb-2027-at-girgaon-chowpatty-mumbai.html",
+    "registrationNote": "Use Amendment No. 1 for the current payment instructions. The organizer’s amendment page also links to the original Notice of Race, where you can find the Addendum A entry form. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January. Original form at https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf",
     "checkedOn": "2027-01-01"
   },
   {
