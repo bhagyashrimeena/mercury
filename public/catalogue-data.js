@@ -1333,33 +1333,21 @@ export const listings = [
     "area": "Tardeo",
     "date": "2027-01-25",
     "endDate": "2027-01-27",
-    "timeNote": "Play starts 25 January at 1 pm IST and 26–27 January at 9:30 am IST.",
-    "venue": "Main Lawn, Willingdon Sports Club, Arya Nagar, Tulsiwadi, Tardeo, Mumbai 400034",
+    "timeNote": "Confirm the round timetable with the tournament office.",
+    "venue": "Willingdon Sports Club, Arya Nagar, Tulsiwadi, Tardeo, Mumbai 400034",
     "host": "Willingdon Sports Club",
-    "eligibility": "Open entries for pairs of two or trios of three. Enter each player’s Bridge Federation of India ID or find them by name in the entry form.",
-    "level": "Open Swiss IMP pairs and trios",
-    "priceLabel": "₹8,000 per pair · ₹10,000 per trio",
-    "priceNote": "₹8,000 per two-player entry or ₹10,000 per three-player entry.",
-    "description": "The 13th Willingdon Sports Club national bridge tournament accepts two-player and three-player entries. Swiss IMP play takes place on the club’s Main Lawn.",
-    "categories": [
-      {
-        "name": "Swiss Pairs",
-        "fee": "₹8,000 per pair",
-        "notes": "Two players."
-      },
-      {
-        "name": "Swiss Trios",
-        "fee": "₹10,000 per trio",
-        "notes": "Three players."
-      }
-    ],
-    "deadline": "2027-01-15",
-    "deadlineLabel": "15 Jan 2027",
+    "eligibility": "Open IMP pairs. Enter two players with Bridge Federation of India player records.",
+    "level": "Open pairs",
+    "priceLabel": "See organizer",
+    "priceNote": "Entry fee not published. The tournament office confirms the amount, payable at the venue.",
+    "description": "A three-day Swiss Pairs contract bridge tournament under the Bridge Federation of India.",
+    "deadline": null,
+    "deadlineLabel": "Not published",
     "sourceName": "Bridge Federation of India",
     "sourceUrl": "https://bfi.net.in/championships/willingdon-swiss-pairs-mumbai-2027",
     "registrationUrl": "https://bfi.net.in/championships/willingdon-swiss-pairs-mumbai-2027/register",
-    "registrationNote": "Use the federation’s official registration form. Choose Swiss Pairs or Swiss Trios, enter each player’s BFI ID or name, and follow the payment instructions on the form.",
-    "checkedOn": "2027-01-01"
+    "registrationNote": "Register the pair on the federation’s event form. Use each player’s BFI ID or look up their name.",
+    "checkedOn": "2026-12-06"
   },
   {
     "id": "indian-padel-tour-mumbai-grand-slam-13-2027",
