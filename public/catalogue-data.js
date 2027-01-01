@@ -1381,7 +1381,7 @@ export const listings = [
     "area": "South Mumbai",
     "date": "2027-01-27",
     "endDate": "2027-02-02",
-    "timeNote": "Check the Notice of Race for measurement and racing schedules. The official notice board carries updates.",
+    "timeNote": "On-site registration and measurement: 27 January, 9 am–6 pm IST, and 28 January, 9 am–3 pm IST. Racing is scheduled for 29 January–2 February. See Amendment No. 1 for briefing times.",
     "venue": "Girgaon Chowpatty, Marine Drive, Mumbai 400004. Racing is off Raj Bhavan.",
     "host": "Army Yachting Node, Mumbai · Yachting Association of India",
     "eligibility": "YAI membership or club affiliation as specified in the Notice of Race. The entry form requires a club stamp and signature. Bring a class-legal boat and proof of membership. One event per sailor. Under-18 sailors must submit parental consent.",
@@ -1410,11 +1410,11 @@ export const listings = [
     ],
     "deadline": "2027-01-09",
     "deadlineLabel": "9 Jan 2027",
-    "sourceName": "Yachting Association of India · Notice of Race",
-    "sourceUrl": "https://www.yai.org.in/news/other-news/item/274-notice-of-race-for-the-sail-india-2027-yai-senior-nationals-2027-scheduled-from-27-jan-02-feb-2027-at-girgaon-chowpatty-mumbai.html",
+    "sourceName": "Yachting Association of India · Notice of Race Amendment No. 1",
+    "sourceUrl": "https://www.yai.org.in/news/other-news/item/279-amendment-1-to-the-notice-of-race-for-the-sail-india-2027-yai-senior-nationals-2027-scheduled-from-27-jan-02-feb-2027-at-girgaon-chowpatty-mumbai.html",
     "registrationUrl": "https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf",
-    "registrationNote": "Complete Addendum A and send it to the Army Yachting Node at the email published in section 4.2. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January.",
-    "checkedOn": "2026-12-09"
+    "registrationNote": "Complete Addendum A of the Notice of Race and send it to the organizer. Use Amendment No. 1 for the current entry-fee payment instructions and race schedule. Late entries are at the organizer’s discretion from 10 January and close at 6 pm IST on 26 January.",
+    "checkedOn": "2027-01-01"
   },
   {
     "id": "last-one-standing-mumbai-2026",
