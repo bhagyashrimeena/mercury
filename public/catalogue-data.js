@@ -1767,67 +1767,67 @@ export const listings = [
     "type": "Tournament",
     "deadline": null,
     "deadlineLabel": "Not published",
-    "checkedOn": "2026-12-14",
+    "checkedOn": "2027-01-02",
     "id": "ucan-pickleboss-pickleball-andheri-2027-01-24",
     "title": "UCAN × Pickleboss Pickleball Tournament · January 2027",
     "sport": "Pickleball",
-    "area": "Andheri",
-    "date": "2027-01-24",
-    "endDate": "2027-01-24",
-    "timeNote": "Division start times not published.",
-    "venue": "Andheri Sports Complex, J.P. Road, Andheri West, Mumbai",
+    "area": "Malad West",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "From 8 am IST. See the organizer for draw-specific match times.",
+    "venue": "Global Sports Pickleball Centre, Eaze Zone Mall, Malad West, Mumbai",
     "host": "UCAN Sports · Pickleboss",
-    "eligibility": "Eight doubles divisions. Beginner men’s, women’s and mixed teams require both players below 3.6 DUPR. Intermediate men’s and mixed teams require both players below 4.3. Intermediate 35 Split requires a DUPR below 4.3 with at least one player aged 35+. Open men’s and mixed age divisions require both players aged 40+.",
-    "level": "Beginner, intermediate and 40+ open",
-    "priceLabel": "₹1,800",
-    "priceNote": "Per doubles team in all eight divisions.",
-    "description": "One January event with eight separate doubles draws at Andheri Sports Complex.",
+    "eligibility": "Both players rated 3.6 DUPR or below for beginner men’s, women’s and mixed doubles, or 4.2 or below for intermediate men’s, mixed and 35 Split doubles. The 35 Split division requires one player aged 35+. The open 30+ and 45+ draws allow any gender combination, with both players meeting the age minimum.",
+    "level": "Beginner, intermediate and 30+ / 45+ open",
+    "priceLabel": "₹1,800 per pair",
+    "priceNote": "₹1,800 per doubles pair. The organizer lists jersey charges separately.",
+    "description": "The UCAN × Pickleboss January tournament has moved to 31 January at Eaze Zone Mall in Malad West. Eight doubles divisions are open.",
     "categories": [
       {
         "name": "Beginner men’s doubles",
-        "fee": "₹1,800 per team",
-        "notes": "Both players below 3.6 DUPR."
+        "notes": "Both players rated 3.6 DUPR or below.",
+        "fee": "₹1,800 per pair"
       },
       {
         "name": "Beginner women’s doubles",
-        "fee": "₹1,800 per team",
-        "notes": "Both players below 3.6 DUPR."
+        "notes": "Both players rated 3.6 DUPR or below.",
+        "fee": "₹1,800 per pair"
       },
       {
         "name": "Beginner mixed doubles",
-        "fee": "₹1,800 per team",
-        "notes": "Both players below 3.6 DUPR."
+        "notes": "Both players rated 3.6 DUPR or below.",
+        "fee": "₹1,800 per pair"
       },
       {
         "name": "Intermediate men’s doubles",
-        "fee": "₹1,800 per team",
-        "notes": "Both players below 4.3 DUPR."
+        "notes": "Both players rated 4.2 DUPR or below.",
+        "fee": "₹1,800 per pair"
       },
       {
         "name": "Intermediate mixed doubles",
-        "fee": "₹1,800 per team",
-        "notes": "Both players below 4.3 DUPR."
+        "notes": "Both players rated 4.2 DUPR or below.",
+        "fee": "₹1,800 per pair"
       },
       {
         "name": "Intermediate 35 Split doubles",
-        "fee": "₹1,800 per team",
-        "notes": "DUPR below 4.3. At least one player aged 35 or older."
+        "notes": "At least one player aged 35+. Each player rated 4.2 DUPR or below.",
+        "fee": "₹1,800 per pair"
       },
       {
-        "name": "40+ open men’s doubles",
-        "fee": "₹1,800 per team",
-        "notes": "Both players 40+. Open rating."
+        "name": "30+ gender-neutral doubles",
+        "notes": "Both players aged 30+. No rating limit.",
+        "fee": "₹1,800 per pair"
       },
       {
-        "name": "40+ open mixed doubles",
-        "fee": "₹1,800 per team",
-        "notes": "Both players 40+. Open rating."
+        "name": "45+ gender-neutral doubles",
+        "notes": "Both players aged 45+. No rating limit.",
+        "fee": "₹1,800 per pair"
       }
     ],
     "sourceName": "UCAN Sports Racket · January competition and division pages",
     "sourceUrl": "https://ucanracket.in/",
     "registrationUrl": "https://ucanracket.in/#register",
-    "registrationNote": "Choose the 24 January division in the UCAN team entry form. The eight division pages show registration opened 9 December 2026 and remains open."
+    "registrationNote": "Select a 31 January division on UCAN’s team entry page. The organizer lists a 24 January 11:59 pm IST jersey deadline separately from participant registration."
   },
   {
     "sport": "Cricket",
@@ -2618,16 +2618,16 @@ export const listings = [
     "sport": "Football",
     "type": "Tournament",
     "area": "Borivali West",
-    "date": "2027-01-20",
-    "endDate": "2027-01-20",
-    "timeNote": "Wednesday evening. Exact kickoff time not published.",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "timeNote": "8–11 pm IST.",
     "venue": "St. Francis Turf, Borivali West, Mumbai",
     "host": "UCAN Sports",
     "eligibility": "Open category for teams of up to 12 players, including seven on the field and five rolling substitutes. Age cutoffs and separate skill divisions are not published.",
     "level": "Open 7-a-side teams",
     "priceLabel": "₹6,000 per team",
     "priceNote": "₹6,000 per team",
-    "description": "Two groups of four play 20-minute games, with three matches guaranteed and knockouts for the top teams.",
+    "description": "This edition now plays on 27 January. Two groups of four play 20-minute matches, with three matches guaranteed.",
     "categories": [
       {
         "name": "Open team",
@@ -2639,8 +2639,8 @@ export const listings = [
     "sourceName": "UCAN Sports official program and registration",
     "sourceUrl": "https://www.ucanfootball.in/programs/37/details",
     "registrationUrl": "https://www.ucanfootball.in/?program_id=37&type=team",
-    "registrationNote": "The organizer opened team entry on 26 December 2026. Rosters lock on 19 January at 11:59 pm IST. The organizer gives no separate signup cutoff.",
-    "checkedOn": "2026-12-30"
+    "registrationNote": "UCAN shows team registration open and no team waitlist. The rules still list a roster lock of 19 January at 11:59 pm IST. Confirm roster timing with UCAN before paying. A separate participant registration deadline is not published.",
+    "checkedOn": "2027-01-02"
   },
   {
     "id": "court-and-co-pickleball-andheri-2027-01-03",
@@ -2675,5 +2675,115 @@ export const listings = [
     "registrationUrl": "https://hudle.in/events/court-co-pickleball-tournament/858119",
     "registrationNote": "Use Select Tickets to choose one of the two doubles categories. Both were selectable on 31 December 2026.",
     "checkedOn": "2026-12-31"
+  },
+  {
+    "sport": "Padel",
+    "type": "Tournament",
+    "area": "Cuffe Parade",
+    "venue": "7Padel WTC, Garden, Gate 2, World Trade Centre, Cuffe Parade, Mumbai 400005",
+    "host": "Padel Park India",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Padel Park India · District participant entry",
+    "checkedOn": "2027-01-02",
+    "id": "bis-parents-inter-house-padel-cuffe-parade-2027-01-31",
+    "title": "BIS Parents Inter-House Padel Championship",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "4–9 pm IST.",
+    "eligibility": "Open to BIS parents in their child’s house. Alpha men and women, Beta women, and Gamma men and women had entries available when checked.",
+    "level": "School-parent house teams",
+    "priceLabel": "₹3,250 per player",
+    "priceNote": "₹3,250 per player. Parents register individually.",
+    "description": "Parents enter by house. House captains form six-player teams for doubles ties. Entries close by division when capacity is reached.",
+    "categories": [
+      {
+        "name": "Alpha men",
+        "fee": "₹3,250 per player"
+      },
+      {
+        "name": "Alpha women",
+        "fee": "₹3,250 per player"
+      },
+      {
+        "name": "Beta women",
+        "fee": "₹3,250 per player"
+      },
+      {
+        "name": "Gamma men",
+        "fee": "₹3,250 per player"
+      },
+      {
+        "name": "Gamma women",
+        "fee": "₹3,250 per player"
+      }
+    ],
+    "registrationNote": "Choose an available participant ticket matching your child’s house. The listed fee is per parent.",
+    "sourceUrl": "https://www.district.in/events/bis-parents-interhouse-padel-championship-jan31-2027-buy-tickets",
+    "registrationUrl": "https://www.district.in/events/bis-parents-interhouse-padel-championship-jan31-2027-buy-tickets"
+  },
+  {
+    "sport": "Padel",
+    "type": "Tournament",
+    "area": "Cuffe Parade",
+    "venue": "7Padel WTC, Garden, Gate 2, World Trade Centre, Cuffe Parade, Mumbai 400005",
+    "host": "Padel Park India",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Padel Park India · District participant entry",
+    "checkedOn": "2027-01-02",
+    "id": "bis-kids-americano-padel-cuffe-parade-2027-01-31",
+    "title": "7Padel × BIS Kids Americano",
+    "date": "2027-01-31",
+    "endDate": "2027-01-31",
+    "timeNote": "10 am–noon IST.",
+    "eligibility": "BIS students in grades 5–7. Open to boys and girls.",
+    "level": "Junior school players",
+    "priceLabel": "₹2,950 per player",
+    "priceNote": "₹2,950 per player.",
+    "description": "An individual Americano with rotating doubles partners and a 13-player capacity.",
+    "categories": [
+      {
+        "name": "BIS grades 5–7",
+        "fee": "₹2,950 per player"
+      }
+    ],
+    "registrationNote": "Select the participant ticket for one eligible BIS student.",
+    "sourceUrl": "https://www.district.in/events/7padel-x-bis-kids-americano-jan31-2027-buy-tickets",
+    "registrationUrl": "https://www.district.in/events/7padel-x-bis-kids-americano-jan31-2027-buy-tickets"
+  },
+  {
+    "sport": "Padel",
+    "type": "Tournament",
+    "area": "Cuffe Parade",
+    "venue": "7Padel WTC, Garden, Gate 2, World Trade Centre, Cuffe Parade, Mumbai 400005",
+    "host": "Padel Park India",
+    "deadline": null,
+    "deadlineLabel": "Not published",
+    "sourceName": "Padel Park India · District participant entry",
+    "checkedOn": "2027-01-02",
+    "id": "bis-asb-moms-padel-challenge-cuffe-parade-2027-02-14",
+    "title": "7Padel × Moms’ Padel Challenge · BIS vs ASB",
+    "date": "2027-02-14",
+    "endDate": "2027-02-14",
+    "timeNote": "4–8 pm IST.",
+    "eligibility": "Mothers from BIS or ASB. Enter individually, with no partner required. Limited to 12 players per school.",
+    "level": "School-parent doubles",
+    "priceLabel": "₹3,540 per player",
+    "priceNote": "₹3,540 per player.",
+    "description": "Two schools compete across doubles sets. The organizer guarantees each player three full sets.",
+    "categories": [
+      {
+        "name": "BIS mothers",
+        "fee": "₹3,540 per player"
+      },
+      {
+        "name": "ASB mothers",
+        "fee": "₹3,540 per player"
+      }
+    ],
+    "registrationNote": "Select the participant ticket for the school you represent.",
+    "sourceUrl": "https://www.district.in/events/7padel-x-moms-padel-challenge-bis-vs-asb-feb14-2027-buy-tickets",
+    "registrationUrl": "https://www.district.in/events/7padel-x-moms-padel-challenge-bis-vs-asb-feb14-2027-buy-tickets"
   }
 ];
